@@ -108,7 +108,7 @@ const P=[{"a":"西成区 北津守2丁目","k":"中古戸建","p":"4,080万円",
 const ST=[["天下茶屋",34.63716,135.49666],["岸里玉出",34.62956,135.49475],["玉出",34.62378,135.4904],["花園町",34.64428,135.49658],["岸里",34.63442,135.49386],["西天下茶屋",34.63887,135.48915],["萩ノ茶屋",34.64584,135.49913],["今池",34.64557,135.50225],["新今宮",34.65014,135.50022],["動物園前",34.64837,135.50536],["大国町",34.65624,135.49787],["難波",34.66366,135.50178],["桜川",34.66838,135.48636],["住之江公園",34.60874,135.4731],["住ノ江",34.60556,135.48722],["住吉大社",34.6129,135.49031],["粉浜",34.61823,135.49178],["木津川",34.65476,135.48318],["津守",34.64667,135.48353],["北加賀屋",34.62131,135.47941],["今宮戎",34.65506,135.50157],["芦原橋",34.6587,135.48916],["恵美須町",34.6556,135.50566],["四天王寺前夕陽ヶ丘",34.65882,135.51425],["北天下茶屋",34.63668,135.50026],["帝塚山",34.62149,135.49824],["今宮",34.65395,135.49303],["日本橋",34.66679,135.50739],["汐見橋",34.66822,135.48617],["南港口",34.61382,135.44596],["平林",34.61067,135.45863],["天王寺",34.64905,135.5132],["大阪上本町",34.66558,135.52015],["鶴橋",34.66598,135.52906],["寺田町",34.64777,135.52332],["昭和町",34.63313,135.51693],["西田辺",34.62155,135.51516],["阿倍野",34.64249,135.51199],["河堀口",34.64117,135.52414],["玉造",34.67151,135.53307],["南田辺",34.62536,135.52064],["桃谷",34.65875,135.52806],["鶴ケ丘",34.61778,135.51672],["文の里",34.63616,135.518],["美章園",34.63822,135.52377]];
 const OF={"y": 34.639969, "x": 135.494232};
 const mob=matchMedia('(max-width:480px)').matches;
-const m=L.map('map',{tap:true});
+const m=L.map('map',{tap:true});m.on('popupopen',function(ev){var pp=ev.popup;requestAnimationFrame(function(){var el=pp.getElement();if(!el)return;var w=el.querySelector('.leaflet-popup-content-wrapper');if(!w)return;var sz=m.getSize(),pt=m.latLngToContainerPoint(pp.getLatLng());w.style.maxHeight=Math.min(sz.y*0.9,Math.max(180,pt.y-58))+'px';pp.update();var r=el.getBoundingClientRect(),c=m.getContainer().getBoundingClientRect(),dx=0,dy=0;if(r.left<c.left+8)dx=r.left-c.left-8;else if(r.right>c.right-8)dx=r.right-c.right+8;if(r.top<c.top+8)dy=r.top-c.top-8;if(dx||dy)m.panBy([dx,dy]);});});
 L.tileLayer('https://cyberjapandata.gsi.go.jp/xyz/pale/{z}/{x}/{y}.png',{attribution:'<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank">国土地理院</a>',maxZoom:18}).addTo(m);
 const w=mob?30:28,h=mob?35:33;
 const G={
@@ -148,7 +148,7 @@ P.forEach(p=>{
  const body=p.r?'<ul class="dl">'+p.rows.map(x=>'<li>'+e(x)+'</li>').join('')+'</ul><a class="go" href="'+e(U(p))+'" target="_blank" rel="noopener">この物件を問い合わせる →</a><div class="u2">情報更新日 2026年11月29日／次回更新予定日 2026年12月1日</div>'
   :'<div class="m">'+[/テラス|区分/.test(p.k)?p.k:'',p.l,p.s].filter(Boolean).map(e).join('<br>')+'</div>'+(p.rf?'<div class="rf">リフォーム：'+e(p.rf)+'</div>':'')+'<a class="go" href="'+e(U(p))+'" target="_blank" rel="noopener">詳しく見る →</a>';
  const html='<div class="card">'+(p.i?'<img src="'+e(p.i)+'" alt="'+e(p.a+' '+p.k)+'" loading="lazy">':'')+'<div class="b"><div class="k">'+tags+' '+e(p.a)+'</div><div class="p">'+e(p.p)+'</div>'+body+'</div></div>';
- MK.push({p:p,g:g,n:!!p.n,rv:p.b==='リノベ',mk:L.marker([p.y,p.x],{icon:icon(g,p.n,p.b),title:G[g].n+' '+p.a,zIndexOffset:p.n?200:0}).bindPopup(html,{maxWidth:300,autoPanPadding:[16,60]})});
+ MK.push({p:p,g:g,n:!!p.n,rv:p.b==='リノベ',mk:L.marker([p.y,p.x],{icon:icon(g,p.n,p.b),title:G[g].n+' '+p.a,zIndexOffset:p.n?200:0}).bindPopup(html,{maxWidth:300,autoPan:false})});
 });
 redraw();
 // 事務所
