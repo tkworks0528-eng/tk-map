@@ -47,7 +47,7 @@ details.grp[open]>summary i{display:none}
 /* ボタン */
 .btn{display:flex;align-items:center;justify-content:center;min-height:54px;padding:12px 20px;border:1px solid var(--ink);border-radius:6px;background:var(--ink);color:#fff;font-weight:700;font-size:17px;line-height:1.5;text-align:center;text-decoration:none}
 .btn.sub{background:none;color:var(--ink)}.jump{width:100%;margin-top:24px;min-height:62px;font-size:18px}
-#askany,#line{background:#06c755;border-color:#06c755;color:#fff}
+#askany,#line{background:#06c755;border-color:#06c755;color:#2a1e14}
 .bar{display:grid;gap:10px;margin-top:16px}#clear{border-color:transparent;text-decoration:underline;text-underline-offset:5px;font-weight:400;font-size:16px}
 /* いまやる1つ */
 .next{background:var(--ink);color:#fff;border-radius:10px;padding:22px 20px 20px;margin:0 0 26px}
@@ -107,13 +107,13 @@ body{background:#fff;padding:0;color:#000;font-size:9.6pt;line-height:1.45}
 #sheet{display:block}
 #sheet h2{font-size:15pt;margin:0}
 #sheet h3{font-size:11pt;margin:3mm 0 1mm}
-#sheet table{font-size:8.6pt;line-height:1.35}
+#sheet table{font-size:9.5pt;line-height:1.4}#sheet tr.ph{break-after:avoid}
 #sheet th,#sheet td{border-bottom:.4pt solid #888;padding:.7mm 1.2mm;vertical-align:top;color:#000}
 #sheet tr{break-inside:avoid}
 #sheet .meta{margin:1mm 0 2mm}
 #sheet p{margin:1mm 0}
-#sheet .note{color:#000;font-size:8.6pt}
-#sheet .foot{font-size:8.2pt;margin-top:3mm}
+#sheet .note{color:#000;font-size:9.5pt}
+#sheet .foot{font-size:9.2pt;margin-top:3mm}
 }
 details.tr>summary,.halt{word-break:auto-phrase;text-wrap:pretty}</style>
 </head>
@@ -697,10 +697,10 @@ function drawMoney(){
   $('ml').textContent='まず、売れる価格だけ入れてください。今の時点で言えるところまでを出します。';
   $('spt').textContent='800万円以下（税抜）の特例を使う。上限は税込33万円（課税事業者の場合）。媒介契約の前に説明し、合意した場合だけです';$('bft').textContent='買取にも仲介手数料がかかる（買取業者へ直接売るときは外す）';
   h='<thead><tr><th>項目</th><th>仲介で売る</th><th>業者が買取</th></tr></thead><tbody>'+row('売れる価格（税抜き）','仲介は査定書の額（その額で売れる約束ではありません）、買取は業者の書面の額。建物に消費税がかかるときは税抜で',inp('price',0,v.price[0],'仲介で売る価格')+inp('price',1,v.price[1],'買取の価格'));
-  buildItems(c).forEach(function(i){var x=v.items[i.id]||[null,null];h+=row(i.n,i.w,inp(i.id,0,x[0],i.n+' 仲介')+inp(i.id,1,x[1],i.n+' 買取')).replace('<tr>','<tr class="more">')});
+  buildItems(c).forEach(function(i){var x=v.items[i.id]||[null,null];h+=row(i.n,i.w,inp(i.id,0,x[0],i.n+' 仲介')+inp(i.id,1,x[1],i.n+' 買取')).replace('<tr>',i.id==='zan'?'<tr>':'<tr class="more">')});
   h+=(row('仲介手数料（上限・税込）','自動','<td class="auto" id="f0"></td><td class="auto" id="f1"></td>')+row('契約書の印紙','自動。令和9年3月31日までに作る契約書の額'+(c.lease?'。借地権だけの契約書は、税務署に確かめる':''),'<td class="auto" id="s0"></td><td class="auto" id="s1"></td>')).replace(/<tr>/g,'<tr class="more">')+'</tbody>';
  }
- if(who==='home'&&S.mode==='sell'){$('mh').textContent='手元に残るお金';$('ml').textContent='まず、売れそうな価格だけ入れてください。今の時点で言えるところまでを出します。「仲介」は買う人を探して売る形、「買取」は業者が買う形です。';$('spt').textContent='800万円以下（税抜）の家や土地で、手数料の上限を税込33万円にする特例を使う（不動産会社から契約の前に説明を受けて、合意したときだけ）';$('bft').textContent='業者に買い取ってもらうときも、仲介手数料がかかる'}
+ if(who==='home'&&S.mode==='sell'){$('mh').textContent='手元に残るお金';$('ml').textContent=(c.loan?'まず、売れそうな価格と、ローンの残りを入れてください。':'まず、売れそうな価格だけ入れてください。')+'今の時点で言えるところまでを出します。「仲介」は買う人を探して売る形、「買取」は業者が買う形です。';$('spt').textContent='800万円以下（税抜）の家や土地で、手数料の上限を税込33万円にする特例を使う（不動産会社から契約の前に説明を受けて、合意したときだけ）';$('bft').textContent='業者に買い取ってもらうときも、仲介手数料がかかる'}
  $('money').innerHTML=h;$('feebtn').hidden=false;shut();$('sp').checked=o.sp;$('bfee').checked=o.bf;$('basis').value=o.ba;$('cname').value=o.cn;
 }
 /* 買う側：細かい費用は畳んでおく */
@@ -785,10 +785,10 @@ $('print').onclick=function(){sheet();track('order_print');window.print()};
 function sheet(){
  var o=cur(),m=buildMix(o.c),ph=-1,n=0,co='';
  var h='<h2>やる順番'+(o.cn.trim()?'：'+esc(o.cn.trim()):'')+'</h2><div class="meta">'+today()+'　'+esc(co)+'<br>条件：'+label()+'</div><table><thead><tr><th>済</th><th>順</th><th>やること</th><th>飛ばすと</th><th>誰に</th></tr></thead><tbody>';
- steps().forEach(function(s){n++;if(s.ph!==ph){ph=s.ph;h+='<tr><td colspan="5"><b>'+phs()[ph]+'</b></td></tr>'}h+='<tr><td>'+(o.done[s.id]?'☑':'□')+'</td><td>'+n+'</td><td>'+s.t+'</td><td>'+s.s+'</td><td>'+s.x+'</td></tr>'});
+ steps().forEach(function(s){n++;if(s.ph!==ph){ph=s.ph;h+='<tr class="ph"><td colspan="5"><b>'+phs()[ph]+'</b></td></tr>'}h+='<tr><td>'+(o.done[s.id]?'☑':'□')+'</td><td>'+n+'</td><td>'+s.t+'</td><td>'+s.s+'</td><td>'+s.x+'</td></tr>'});
  h+='</tbody></table>';if(m.length)h+='<h3>気をつける所</h3>'+m.map(function(x){return'・'+hm(x)}).join('<br>');
  var has=S.mode==='buy'?o.vals.price!==null:(o.vals.price[0]!==null||o.vals.price[1]!==null);if(has)h+='<h3>お金</h3>'+resHtml();
- $('sheet').innerHTML=h+'<div class="foot">2026年12月24日時点の一般的な順番です。使えるか・できるかは、役所・税務署・銀行・裁判所や、それぞれの専門家が決めます。<br>「'+TT()+'」TKグランクス株式会社／不動産レンタル上司</div>';
+ $('sheet').innerHTML=h+'<div class="foot">2026年12月24日時点の一般的な順番です。使えるか・できるかは、役所・税務署・銀行・裁判所や、それぞれの専門家が決めます。<br>「'+TT()+'」TKグランクス株式会社</div>';
 }
 window.addEventListener('beforeprint',function(){if(S.mode&&cur().c.kind)sheet()});
 
