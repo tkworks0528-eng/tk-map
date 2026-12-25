@@ -1,0 +1,815 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta property="og:title" content="家を売る・買う、まず何から？">
+<meta property="og:description" content="近いものを押していくと、まずやることが1つ出ます。TKグランクス株式会社">
+<title>家を売る・買う、まず何から？｜やることの順番</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@700"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700"><style>/* 色の役割は3つだけ：白＝押せる所／焦げ茶の面＝いまやる1つ／緑＝LINE。文字は17px、押す所は48px以上 */
+:root{--bg:#f6f0e4;--ink:#3b2a1c;--sub:#66543f;--gold:#7d6125;--line:#d9ccb2;--panel:#ece2cd;--red:#9b2c2c}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.85 "Noto Sans JP","Hiragino Sans","Yu Gothic",sans-serif;-webkit-text-size-adjust:100%}
+button,input,textarea{font:inherit;color:inherit}button{cursor:pointer}
+h2,h3,.next strong{font-family:"Shippori Mincho B1","Hiragino Mincho ProN","Yu Mincho",serif;font-weight:700;word-break:auto-phrase;text-wrap:balance}
+h3:focus{outline:none}:focus-visible{outline:3px solid #a8873f;outline-offset:2px}
+summary{cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}
+.wrap{max-width:680px;margin:0 auto;padding:30px 20px 40px}
+.head h2{font-size:clamp(29px,6vw,42px);line-height:1.45;margin:0 0 8px}.head p{margin:0;color:var(--sub);font-size:16px}
+.body{padding-top:26px}
+h3{font-size:23px;line-height:1.5;margin:0 0 12px}.lead{margin:-4px 0 16px;font-size:16px;line-height:1.8;color:var(--sub)}
+/* 選んだ答え */
+.ans{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:12px 0;margin:0 0 28px;display:flex;flex-wrap:wrap;gap:4px 16px;align-items:center}
+.ans small{width:100%;font-size:14px;line-height:1.5;color:var(--sub)}
+.ans button{border:0;background:none;padding:8px 0;min-height:44px;font-weight:700;font-size:16px;line-height:1.5;text-decoration:underline;text-decoration-color:#a8873f;text-decoration-thickness:2px;text-underline-offset:6px}
+/* 質問：1画面に1つ */
+.segs{display:grid;gap:10px}
+.seg{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:64px;padding:14px 18px;text-align:left;font-weight:700;font-size:18px;line-height:1.5;background:#fff;border:1px solid #bfae8f;border-radius:6px}
+.seg:after{content:"";flex:none;width:10px;height:10px;border-top:2px solid var(--gold);border-right:2px solid var(--gold);transform:rotate(45deg);margin-right:4px}
+.seg[aria-pressed=true]{border:2px solid var(--ink)}
+/* 事情・困りごと・時期：開く行 */
+details.grp,details.phase,details.tr{border-top:1px solid var(--line)}
+#chips>div,#steps,#trlist{border-bottom:1px solid var(--line)}
+details.grp>summary,details.phase>summary,details.tr>summary{display:grid;grid-template-columns:1fr auto 14px;gap:0 12px;align-items:center;min-height:60px;padding:11px 0;line-height:1.55}
+details.grp>summary b,details.phase>summary b,details.tr>summary{font-weight:700;font-size:17px}
+details.grp>summary span,details.phase>summary span{font-size:14px;color:var(--sub);white-space:nowrap}details.grp>summary span.on{background:var(--ink);color:#fff;border-radius:4px;padding:1px 9px}
+details.grp>summary i{grid-column:1;grid-row:2;font-style:normal;font-size:14px;color:var(--sub);line-height:1.5}
+details.tr>summary{grid-template-columns:1fr 14px}
+details.grp>summary:after,details.phase>summary:after,details.tr>summary:after{content:"";width:10px;height:10px;border-right:2px solid var(--gold);border-bottom:2px solid var(--gold);transform:rotate(45deg) translate(-2px,-2px)}
+details.grp>summary:after{grid-column:3;grid-row:1}
+details.grp[open]>summary:after,details.phase[open]>summary:after,details.tr[open]>summary:after{transform:rotate(225deg) translate(-2px,-2px)}
+details.grp[open]>summary i{display:none}
+.chips{display:grid;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:6px;overflow:hidden;margin:0 0 18px}
+.chip{display:grid;grid-template-columns:26px 1fr;gap:12px;align-items:center;min-height:52px;padding:11px 14px;border:0;background:#fff;text-align:left;font-size:16px;line-height:1.55}
+.chip:before{content:"";width:24px;height:24px;border:2px solid #8d7a5e;border-radius:4px;background:#fff}
+.chip[aria-pressed=true]{font-weight:700;background:var(--panel)}.chip[aria-pressed=true]:before{background:var(--ink) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='white' stroke-width='3'%3E%3Cpath d='M4 10.5l4 4 8-9'/%3E%3C/svg%3E") center/18px no-repeat;border-color:var(--ink)}
+/* ボタン */
+.btn{display:flex;align-items:center;justify-content:center;min-height:54px;padding:12px 20px;border:1px solid var(--ink);border-radius:6px;background:var(--ink);color:#fff;font-weight:700;font-size:17px;line-height:1.5;text-align:center;text-decoration:none}
+.btn.sub{background:none;color:var(--ink)}.jump{width:100%;margin-top:24px;min-height:62px;font-size:18px}
+#askany,#line{background:#06c755;border-color:#06c755;color:#fff}
+.bar{display:grid;gap:10px;margin-top:16px}#clear{border-color:transparent;text-decoration:underline;text-underline-offset:5px;font-weight:400;font-size:16px}
+/* いまやる1つ */
+.next{background:var(--ink);color:#fff;border-radius:10px;padding:22px 20px 20px;margin:0 0 26px}
+.pg{height:4px;background:#6b5645;margin:0 0 6px}.pg i{display:block;height:4px;background:#e7c873}
+.next small{display:block;font-size:14px;line-height:1.6;color:#eadfc9}.next .pgt{margin-bottom:16px}
+.next strong{display:block;font-size:26px;line-height:1.5;margin:2px 0 14px;text-wrap:wrap}
+.next p{margin:0 0 12px;font-size:16.5px;line-height:1.85}.next p b{display:block;font-size:14px;line-height:1.6;color:#e7c873}
+.next p.calm{font-size:16px;margin-bottom:18px;padding-bottom:16px;border-bottom:1px solid #6b5645}
+.next details{border-top:1px solid #6b5645;margin:0 0 12px}.next summary{min-height:48px;display:flex;align-items:center;font-size:16px;text-decoration:underline;text-underline-offset:5px}.next dl{margin:0 0 12px}.next dt{display:none}.next dd{margin:0;font-size:16px;line-height:1.8}
+.next .par{border-top:1px solid #6b5645;padding:12px 0 0;font-size:16px;line-height:1.8}.next .par b{display:block;font-size:14px;color:#e7c873}.next .par span{display:block}
+.next .btn{border-color:#fff}.next .btn.lite{background:#fff;color:var(--ink);min-height:60px;font-size:18px}.next .btn.ghost{background:none}
+.next ul{padding-left:1.2em}
+/* 気をつけること */
+.mix{background:var(--panel);border-radius:6px;padding:18px 18px 16px;margin:0 0 30px}.mix b{font-size:17px}.mix ul{margin:6px 0 0;padding-left:1.2em;font-size:16px;line-height:1.8}.mix li{margin:6px 0}
+/* 順番の表 */
+details.phase>.step{display:grid;grid-template-columns:50px 1fr;gap:0 12px;padding:14px 0;border-top:1px solid var(--line)}
+.done{order:-1;display:flex;flex-direction:column;align-items:center;gap:3px;min-height:56px;font-size:13px;line-height:1.4;color:var(--sub);cursor:pointer}
+.done input{width:30px;height:30px;margin:0;accent-color:var(--ink)}
+.step h4{margin:0;font-size:17px;line-height:1.6;font-weight:700}.step .no{font-weight:700;color:var(--gold);margin-right:.5em}
+.step summary:after{content:"理由と、聞く相手を見る";display:inline-block;padding:8px 0;font-size:15px;line-height:1.6;color:var(--gold);text-decoration:underline;text-underline-offset:5px}.step details[open]>summary:after{content:"閉じる"}
+.step .stop{margin:4px 0 0;font-size:15px;line-height:1.7;color:var(--red)}
+.step dl{margin:4px 0 0}.step dt,.tb dt{font-weight:700;font-size:14px;line-height:1.6;color:var(--gold);margin-top:12px}.step dd,.tb dd{margin:0;font-size:16px;line-height:1.85}.say{font-weight:700}
+.tag{display:table;font-size:14px;line-height:1.6;font-weight:400;color:var(--sub)}.tag.g{color:var(--red);font-weight:700}
+.step.ok h4{color:var(--sub);font-weight:400}.step.ok .stop,.step.ok .tag{display:none}
+.askb,.allok{border:0;background:none;padding:10px 0;min-height:48px;text-align:left;font-size:16px;line-height:1.6;color:var(--ink);text-decoration:underline;text-underline-offset:5px}.askb{text-decoration-color:#06c755;text-decoration-thickness:3px}.step .askb{font-size:15px;padding-right:0}
+/* 困っている */
+#trlist .th{margin:26px 0 8px;font-size:15px;color:var(--gold)}#trlist .th:first-child{margin-top:0}
+.halt{background:var(--ink);color:#fff;border-radius:10px;padding:18px 20px;font-weight:700;font-size:19px;line-height:1.7;margin:4px 0 16px}.halt small{display:block;font-size:14px;font-weight:400;color:#e7c873}
+.tb{padding:0 0 18px}.tb ol{margin:0;padding-left:1.5em}.tb li{margin:0 0 10px;padding-left:.2em}.tb li::marker{font-weight:700;color:var(--gold)}
+/* お金・紙・LINE */
+.sec+.sec,.cta{border-top:1px solid var(--line);margin-top:40px;padding-top:36px}
+.ck{display:grid;grid-template-columns:28px 1fr;gap:12px;font-size:16px;line-height:1.75;margin:0 0 14px;cursor:pointer}.ck input{width:26px;height:26px;margin:2px 0 0;accent-color:var(--ink)}
+table{width:100%;border-collapse:collapse;font-size:16px;line-height:1.6}th,td{border-bottom:1px solid var(--line);padding:12px 6px;text-align:left;vertical-align:middle}th{font-size:14px;color:var(--sub)}td:first-child,th:first-child{padding-left:0}
+td.num{white-space:nowrap;width:150px}td input{width:96px;min-height:48px;padding:8px 10px;border:1px solid #8d7a5e;border-radius:4px;background:#fff;text-align:right;font-size:18px}
+.who{display:block;font-size:14px;line-height:1.65;color:var(--sub)}.auto{font-weight:700;white-space:nowrap}#money.shut tr.more{display:none}
+.f{display:block;margin:0 0 18px;font-size:16px}.f input,#one{display:block;width:100%;min-height:52px;margin-top:6px;padding:10px 14px;border:1px solid #8d7a5e;border-radius:4px;background:#fff;font-size:17px;line-height:1.7}
+.res{background:#fff;border-radius:6px;padding:20px;margin-top:20px}.res p{margin:0 0 8px}.res strong{font-size:25px;line-height:1.5}.unk summary{font-weight:700;padding:10px 0;text-decoration:underline;text-underline-offset:5px}.unk ul{margin:0 0 8px;padding-left:1.3em}.bad{color:var(--red)}
+.note{font-size:14px;line-height:1.8;color:var(--sub)}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);width:max-content;max-width:90vw;background:var(--ink);color:#fff;border-radius:6px;padding:12px 18px;font-size:16px;opacity:0;pointer-events:none;transition:opacity .2s}.toast.on{opacity:1}
+#sheet{display:none}
+@media(min-width:600px){.segs{grid-template-columns:1fr 1fr}#who{grid-template-columns:1fr}.next{padding:30px 32px 28px}.bar{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}}
+@media(max-width:599px){
+#money,#money tbody{display:block}#money thead{display:none}
+#money tr{display:grid;grid-template-columns:1fr 1fr;gap:8px 14px;padding:16px 0;border-bottom:1px solid var(--line)}#money td{border:0;padding:0;width:auto}#money td:first-child{grid-column:1/-1}#money td.num{display:flex;align-items:center;gap:6px;flex-wrap:wrap}#money td input{flex:1;width:0;min-width:0}
+#money.two td:nth-child(2):before{content:"仲介で売る"}#money.two td:nth-child(3):before{content:"業者が買取"}#money.two td:not(:first-child):before{display:block;width:100%;font-size:14px;font-weight:400;color:var(--sub)}}
+
+.due{border:2px solid var(--red);border-radius:8px;padding:16px 18px;margin:0 0 16px;font-size:17px;line-height:1.85}.due b{display:block;color:var(--red);font-size:16px}.due p{margin:0}.due p+p{margin-top:10px}.due strong{font-size:23px;color:var(--red);padding:0 .1em}
+.next p.wait{background:#fff;color:var(--red);font-weight:700;border-radius:4px;padding:8px 12px}
+.ans button.now{background:var(--ink);color:#fff;padding:4px 10px;border-radius:4px;text-decoration:none}
+.step summary:after{font-size:16px;color:var(--ink);text-decoration-color:#a8873f;text-decoration-thickness:2px}.done{font-size:14px;color:var(--ink)}
+#askany,#line{font-size:19px}
+.chip,.step h4,.next strong{word-break:auto-phrase;text-wrap:pretty}#res strong{white-space:nowrap}
+@media print{
+@page{size:A4;margin:9mm 11mm}
+body{background:#fff;padding:0;color:#000;font-size:9.6pt;line-height:1.45}
+.wrap,.toast{display:none!important}
+#sheet{display:block}
+#sheet h2{font-size:15pt;margin:0}
+#sheet h3{font-size:11pt;margin:3mm 0 1mm}
+#sheet table{font-size:8.6pt;line-height:1.35}
+#sheet th,#sheet td{border-bottom:.4pt solid #888;padding:.7mm 1.2mm;vertical-align:top;color:#000}
+#sheet tr{break-inside:avoid}
+#sheet .meta{margin:1mm 0 2mm}
+#sheet p{margin:1mm 0}
+#sheet .note{color:#000;font-size:8.6pt}
+#sheet .foot{font-size:8.2pt;margin-top:3mm}
+}
+details.tr>summary,.halt{word-break:auto-phrase;text-wrap:pretty}</style>
+</head>
+<body>
+<div class="wrap" id="top">
+ <div class="head">
+  <h2 id="ttl">家を売る・買う、まず何から？</h2>
+  <p>家を売る・買うときに、何からやればよいかの順番が出ます。近いものを押していくだけです。途中で困ったときにも使えます。</p>
+ </div>
+ <div class="body">
+  <div class="ans" id="ans" hidden></div>
+  <div class="q" id="q2"><h3>売る話ですか、買う話ですか</h3><div class="segs" id="mode"></div></div>
+  <div id="q3" hidden>
+   <div class="q" id="qv"><h3>知りたいのは、どちらですか</h3><div class="segs" id="view"></div></div>
+   <div id="trouble" hidden><h3>今、何が起きていますか</h3><p class="lead">近いものを押すと、まず止めることと、次にやることが出ます。</p><div id="trlist"></div></div>
+   <div id="qs">
+    <div class="q" id="qk"><h3 id="kindh"></h3><div class="segs" id="kind"></div></div>
+    <div class="q" id="nowbox" hidden><h3>今の様子は</h3><div class="segs" id="now"></div></div>
+    <div class="q" id="condbox" hidden><h3>当てはまる事情があれば、押してください</h3><p class="lead">無ければ、押さなくて大丈夫です。ふつうの順番が出ます。「そうかもしれない」と思ったものも、押してください。</p><div id="chips"></div></div>
+    <button class="btn jump" id="jump" type="button" hidden></button>
+    <div id="out" hidden>
+     <div class="sec"><div class="due" id="due" hidden></div><div class="next" id="next" aria-live="polite"></div><div class="mix" id="mix" hidden></div>
+      <h3>最初から最後までの順番</h3><p class="lead">時期を押すと、開きます。終わったら「済んだ」に印を付けると、次にやることが上に出ます。</p><div id="steps"></div></div>
+     <div class="sec"><h3 id="mh"></h3><p class="lead" id="ml"></p>
+      <div class="tw"><table id="money"></table></div>
+      <div id="cks"><label class="ck"><input type="checkbox" id="sp"><span id="spt"></span></label><label class="ck"><input type="checkbox" id="bfee"><span id="bft"></span></label></div>
+      <button type="button" class="allok" id="feebtn" style="margin:10px 0 0" hidden></button>
+      <label class="f" id="basisbox" style="margin-top:14px">その価格は、何で知りましたか（査定書・近所で売れた例・買取業者の書面など）<input type="text" id="basis" maxlength="80" placeholder="例：査定書、近所で売れた例3件"></label>
+      <div class="res" id="res" aria-live="polite"></div></div>
+     <div class="sec"><h3>紙にする</h3><label class="f"><span id="cnl"></span><input type="text" id="cname" maxlength="40"></label>
+      <div class="bar"><button class="btn" id="print" type="button">印刷・PDFにする</button><button class="btn sub" id="copy" type="button">順番を文章でコピー</button></div></div>
+    </div>
+   </div>
+  </div>
+  <div id="foot" hidden>
+   <div class="cta"><h3>分からなければ、LINEで聞いてください</h3><p style="margin:0" id="footp"></p>
+    <div class="bar"><button class="btn" id="askany" type="button">LINEで聞く文を作る</button></div>
+    <div id="askbox" hidden><p style="margin:14px 0 6px" id="askp"></p><textarea id="one" rows="7" style="height:auto;min-height:190px" aria-label="LINEで送る文"></textarea>
+     <div class="bar"><button class="btn" id="copy1" type="button">この文をコピー</button><a class="btn sub" id="line" target="_blank" rel="noopener" href="https://lin.ee/8wVUuCW"></a><button class="btn sub" id="askclose" type="button">閉じる</button></div></div></div>
+   <div class="bar" style="margin-top:16px"><button class="btn sub" id="clear" type="button">最初からやり直す</button></div>
+  </div>
+  <p class="note" style="margin:22px 0 0">入れた金額と、選んだ事情は、外へ送られません。この端末に残ります。2026年12月24日時点の一般的な順番で、ご事情によって変わります。使えるか・できるかは、役所・税務署・銀行・裁判所や、それぞれの専門家が決めます。成約や手残り額を保証するものではありません。</p>
+ </div>
+</div>
+<div id="sheet"></div><div class="toast" id="toast" role="status"></div>
+<script id="core">
+/* 売る側の事情。3つ目は、出さない「何を」（man=マンション tochi=土地 kashi=貸家） */
+var SELL_GROUPS=[
+ ['名義・人',[['dead','名義が亡くなった方のまま'],['many','相続人・共有者が複数'],['mi','相続人に未成年・行方の分からない人がいる'],['proxy','相談に来たのが本人でない・本人にまだ会えていない'],['handan','認知症など、判断する力が心配'],['rikon','離婚・夫婦の共有'],['kaigai','売主が海外に住んでいる'],['hojin','売主が会社'],['miuchi','親子・きょうだいなど身内に売る']]],
+ ['お金・税金',[['loan','ローンが残っている'],['sasi','滞納・差押え・競売の通知がある'],['akiya','空き家の税の特例を使いたい'],['sumikae','次の家も買う（住み替え）']]],
+ ['急ぎ・頼み方',[['rush','急いでいる・遠方・手間をかけられない'],['himitsu','近所に知られずに売りたい'],['tasha','ほかの会社に預けている'],['jisha','自社や知り合いの業者が買い取る']]],
+ ['登記・書類',[['kenri','権利証が見つからない'],['jusho','登記の住所・名前が今と違う'],['furui','古い抵当権・仮登記などが残っている'],['mito','登記のない建物・増築がある','man tochi'],['kensa','検査済証が無い・大きさの制限を超えていそう','man tochi']]],
+ ['建物',[['naga','長屋・隣とつながっている','man tochi'],['kyutai','1981年ごろより前の建物','tochi'],['amamori','雨漏り・シロアリ・傾きがある','tochi'],['demo','古い家を壊すか迷っている','man tochi'],['stuff','家財・仏壇が残っている','tochi'],['keizoku','太陽光・プロパンガスなど、続いている契約がある','man tochi']]],
+ ['土地・道路',[['road','前の道が細い・建て替えできるか不明','man'],['shido','私道・水道管が他人の土地を通っている','man'],['edge','境界の印や確認書が見当たらない','man'],['over','隣との越境がありそう','man'],['gake','がけ・擁壁がある','man'],['ido','井戸・浄化槽・くみ取り・古い埋設物がある','man'],['lease','土地を借りている（借地）'],['chosei','市街化調整区域','man'],['nouchi','畑・田んぼ（登記か、今の使い方）','man'],['keikaku','都市計画道路・遺跡・区画整理の区域','man'],['bun','土地の一部だけ売る','man']]],
+ ['話しにくいこと',[['jiko','家で亡くなった方がいる'],['kinjo','近所とのもめごと・音・においがある']]]
+];
+var BUY_GROUPS=[
+ ['お金',[['b_atama','頭金が無い・少ない'],['b_kariire','車のローンなど、借入れがある'],['b_genkin','現金で買う'],['b_oya','親からお金をもらう']]],
+ ['人・仕事',[['b_jiei','自営業・転職したばかり'],['b_futari','夫婦や親子で一緒に買う'],['b_kenkou','健康に不安がある'],['b_gaikoku','外国籍・永住権なし'],['b_uru','今の家を売って買う'],['b_tasha','ほかの会社でも探している']]],
+ ['物件',[['b_gyosha','売主が不動産業者（新築・買取再販）'],['b_reno','中古を直して住む','tochi'],['b_kyu','1981年より前に建った家','tochi'],['b_road','前の道が細い・建て替えできるか不明','man'],['b_naga','長屋・隣とつながっている','man tochi'],['b_lease','借地'],['b_chosei','市街化調整区域','man'],['b_kyoju','今、人が住んでいる・借りている']]]
+];
+var KINDS={sell:[['ko','戸建'],['man','マンション'],['tochi','土地（更地）'],['kashi','貸家・アパート']],buy:[['ko','戸建'],['man','マンション'],['tochi','土地（家を建てる）'],['kashi','貸すための物件']]};
+var NOWS=[['live','住みながら売る'],['empty','空いている'],['rent','人に貸している']];
+var PH={sell:['最初の日','売り方を決める前','預かる日','売り出してから契約まで','引渡しまで','引渡しのあと'],buy:['最初の相談','お金を固める','探す・見る','申込みから契約まで','契約から決済まで','引渡しのあと']};
+function groups(c){
+ return (c.mode==='buy'?BUY_GROUPS:SELL_GROUPS).map(function(g){return [g[0],g[1].filter(function(x){return !(x[2]&&c.kind&&x[2].split(' ').indexOf(c.kind)>=0)})]}).filter(function(g){return g[1].length});
+}
+/* 「何を」と合わない事情は、押してあっても使わない */
+function norm(c){
+ var o={mode:c.mode,kind:c.kind,now:c.now};
+ groups(c).forEach(function(g){g[1].forEach(function(x){o[x[0]]=!!c[x[0]]})});
+ if(c.mode!=='buy'){
+  if(c.kind==='tochi')o.now=null;
+  if(c.kind==='kashi'&&!o.now)o.now='rent';
+  o.rent=o.now==='rent';
+ }
+ return o;
+}
+/* t:やること w:なぜ先か s:飛ばすと x:誰に p:前の段を待たずに始めてよい b:どの案件にも出る段 g:片付くまで売り出さない r:条件の札 */
+function sellSteps(c){
+ var r=[],man=c.kind==='man',tochi=c.kind==='tochi';function a(id,ph,on,o){if(on){o.id=id;o.ph=ph;r.push(o)}}
+ a('kiku',0,true,{b:1,t:'売る理由と「いつまでに」を聞く',w:'期限と理由で、売り方も、次に会う相手も変わるから。価格の話は、そのあとでよい。',s:'売り出したあとで「実は来月までに」と出て、売り方からやり直しになる',x:'売主'});
+ a('himitsu',0,c.himitsu,{t:'誰に知られたくないか、どこまで出してよいかを決める',w:'現地に行く車・服装・写真、近所への聞き取りをしてよいかも、ここで決める。看板・チラシ・ネット・レインズも同じ。専任・専属専任は、売主に頼まれても、レインズに載せない約束は無効。載せたくないなら、一般媒介か買取になる。買主が見つかりにくい、安くなる面も先に言う。',s:'現地を見に行っただけで近所に知られ、売主の信用を失う',x:'売主。決めたことは書面に残す'});
+ a('jisha',0,c.jisha,{t:'買主なのか、仲介なのか、自分の立場を先に言う',w:'売る人は、味方だと思って値段を聞くから。仲介で売った場合の見込み額も並べて、比べられるようにする。',s:'あとで「安く買いたたかれた」と言われる',x:'売主'});
+ a('tasha',0,c.tasha,{t:'いま預かっている会社との契約書を、先に見せてもらう',w:'専属専任・専任の期間中は、売主はほかの会社に重ねて頼めないから。種類・満了日・違約金の決まりを見る。期間中に、こちらから切り替えを勧めない。',s:'ほかの会社で決めると、売主が違約金を請求される話になる',x:'売主。買主を紹介する形なら、預かっている会社を通す',g:1});
+ a('touki',0,true,{b:1,t:'登記簿を、土地と建物の両方で取る',w:'名義・担保（抵当権）・面積が、ここで分かるから。'+(c.naga?'長屋は、1戸ずつの登記か、1棟まるごとの共有かも見る。':''),s:'名義や担保が聞いていた話と違うと、査定も売り方もやり直しになる',x:'法務局の窓口かオンライン'});
+ a('sasi',0,c.sasi,{t:'差押えや競売を外す条件と、期限を聞く',w:'担保を付けている全員と、差し押さえた役所や債権者が外さないと、きれいな形で引き渡せないから。競売は、入札が入ったあとだと、取り下げに、落札した人などの同意が原則要る。',s:'買主が決まっても、差押えが消えず、引き渡せない',x:'差し押さえた役所・お金を貸している銀行など・金融機関。借金を減らす交渉は弁護士',g:1});
+ a('koseki',0,c.dead,{t:'相続人が誰かを戸籍で確かめ、放棄したい人がいないかを聞く',w:'売る・壊す・家財を処分すると、相続の放棄ができなくなることがあるから。放棄の期限は、原則、相続を知ってから3か月。遺言書があるかも、ここで聞く。',s:'相続人が一人抜けていると、話し合いからやり直しになる',x:'司法書士。放棄の相談は弁護士・家庭裁判所',g:1});
+ a('mi',0,c.mi,{t:'分け方の話より先に、代わりに話し合う人が要るかを聞く',w:'親と子がどちらも相続人のときなど、家庭裁判所で特別代理人を選んでもらうことがあるから。行方の分からない人がいるときも、別の手続きが要る。',s:'話し合いがまとまっても、効力を認められず、登記に進めないことがある',x:'司法書士・家庭裁判所',g:1});
+ a('proxy',0,c.proxy,{t:c.dead?'売主になる相続人の本人に会う日を決める':'所有者本人に会う日を決める',w:'委任状があっても、売る気持ちは本人に確かめるから。判断する力に不安があれば、司法書士・弁護士へ。',s:'本人に売る意思がなければ、契約が成り立たないおそれがある',x:c.dead?'相続人の本人':'所有者本人',g:1});
+ a('handan',0,c.handan,{t:'本人に会い、後見などの手続きが要るかを聞く',w:'本人に判断する力が無いと、契約が無効になるから。後見人が、本人の住まい（施設に入る前に住んでいた家も）を売るには、家庭裁判所の許可が要る。許可なしの売却は無効。売り出す前に、裁判所と司法書士へ段取りを聞く。契約するなら「許可が出たら効力が生じる」形にし、許可の前に引き渡さない。',s:'許可の前に契約や引渡しをすると、無効になるおそれがある。許可を待つ日数も読めない',x:'本人・後見人。手続きは司法書士・弁護士・家庭裁判所',g:1});
+ a('many',0,c.many,{t:'全員が売る気かを聞く',w:'家を丸ごと売るには、全員の同意が要るから。人数だけでなく「皆さん賛成ですか」まで聞く。',s:'一人でも反対すれば、丸ごと売る話はいったん止まる',x:'相続人・共有者の全員。もめていれば弁護士',g:1});
+ a('rikon',0,c.rikon,{t:'名義・ローン・住んでいる人・全員が売る気か、の4つを聞く',w:'登記の名義と、ローンを払う人・保証している人が違うことがあるから。分け方の話には入らない。',s:'名義人だけで進めて、住んでいるもう一人が出ていかず、引き渡せない',x:'名義人の全員。ローンは金融機関、分け方やもめごとは弁護士',g:1});
+ a('loan',0,c.loan,{t:'ローンの残高証明か返済予定表を出してもらう',w:'登記簿の債権額は借りたときの額で、いまの残りではないから。',s:'決済の日にお金が足りず、担保が外せないので引き渡せない',x:'売主から金融機関へ',p:1});
+ a('genchi',0,true,{b:1,t:tochi?'現地を見る。四隅・前の道・高低差を写真に残す':man?'現地を見る。部屋と、共用部・掲示板を写真に残す':'現地を見る。家の中・外・前の道を写真に残す',w:'書類と違う所は、見ないと分からないから。雨漏り・事故・近所との話も、この日に聞いておく。'+(man?'':'境界の印が全部あるかも、自分の目で見る。1つでも無ければ、事情の「境界の印や確認書が見当たらない」を押す。'),s:'あとから不具合が出て、価格も買取の金額もやり直しになる',x:'売主と一緒に回る',p:1});
+ a('shorui',1,true,{b:1,t:'家にある書類を、全部出してもらう',w:(man?'権利証・固定資産税の通知書・間取り図・管理規約・使用細則。':'権利証・固定資産税の通知書・測量図・建築確認の書類・直した記録。')+'無いものは、取り直すのに日数がかかるから。権利証は、現物を見る。',s:'契約の直前に「見つからない」と分かり、日程がずれる',x:'売主',p:1});
+ a('kenri',1,c.kenri,{t:'権利証の代わりの方法を、司法書士に決めてもらう',w:'権利証は再発行されないから。代金と引き換えに渡す売買では、司法書士の本人確認情報を使うことが多い。法務局の事前通知は、売主が2週間以内（海外は4週間）に返さないと登記が通らず、お金を払ったあとに止まるおそれがある。',s:'引渡しの日に名義を移せず、買主の銀行もお金を出せない',x:'司法書士。どちらを使うかは、買主の銀行にも聞く',p:1});
+ a('jusho',1,c.jusho,{t:'住所・名前の変わった記録をそろえ、変更の登記を頼む',w:'引渡しの登記までに要るから。2026年4月1日からは、変わった日から2年以内に登記の申請をすることが義務になった。その前に変わった人は、2028年3月31日まで。正当な理由なく怠ると、5万円以下の過料の対象。',s:'何度も引っ越していると、つながる書類を集めるのに日数がかかる',x:'司法書士。住民票や戸籍の附票は、売主から役所へ',p:1});
+ a('furui',1,c.furui,{t:'古い担保や仮登記を、外せるかを聞く',w:'払い終わっていても、消す登記をしていないと残るから。相手の会社が無くなっていることもある。',s:'契約したあとで外せないと分かり、引き渡せない',x:'司法書士。相手がいるなら金融機関など',p:1});
+ a('hojin',1,c.hojin,{t:'会社の中の決議が要るかを確かめる',w:'重要な財産の売却は、取締役会のある会社なら取締役会の決議。会社と取締役の売買は、株主総会（取締役会のある会社は取締役会）の承認が要るから。',s:'承認が無く、あとから売買の効力を争われるおそれがある',x:'会社の代表者。議事録は司法書士へ。建物の消費税は税理士へ',p:1});
+ a('kaigai',1,c.kaigai,{t:'手付を受け取る前に、税金と書類の段取りを聞く',w:'売主が海外に住んでいると、買主が代金から10.21%を差し引いて納める場合があるから（個人が自分か親族の住まいに買い、1億円以下なら不要）。印鑑証明の代わりに、署名証明・在留証明も要る。',s:'差し引かずに払うと、買主が納める義務だけが残る',x:'税金は税理士・税務署。書類は司法書士と、現地の日本大使館・領事館'});
+ a('yakusho',1,!c.road,{b:1,t:'役所で、道路・用途地域・上下水・災害の区域を調べる',w:'建て替えできるか、水道や下水がどうつながっているかで、買う人も価格も変わるから。水害ハザードマップでの位置と、土砂災害の区域も、同じ日に見る。区域の外だから安全、とは言わない。',s:'あとで建て替えや工事の条件が分かり、価格の前提が崩れる',x:'役所の建築指導・都市計画・上下水道の窓口',p:1});
+ a('road',1,c.road,{t:'前の道の扱いを役所で聞き、書面に残す',w:'「再建築できる・できない」は、こちらで決められないから。道でないと言われたら、建て替えの例外（認定・許可）の可能性まで聞く。書面が出ないときは、日付・課名・担当者・回答を自分で書き残す。用途地域と上下水も同じ日に。',s:'建て替えできる前提で売ってしまい、あとで大きなもめごとになる',x:'役所の建築指導の窓口。幅は現地で一番狭い所を測る',p:1});
+ a('kensa',1,c.kensa,{t:'役所で、台帳記載事項証明と建築計画概要書を取る',w:'確認と検査の記録が残っているかを見るから。検査済証が無くても、違法と決まったわけではない。その紙を持って、買主の融資の見込みを銀行へ聞く。',s:'買主の融資が、契約のあとに止まることがある',x:'役所の建築指導の窓口。超えているかを決めるのは、役所や建築士',p:1});
+ a('kyutai',1,c.kyutai,{t:'耐震の診断・証明・工事の記録を探す',w:'1981年5月31日までに工事を始めた建物は、耐震診断を受けていれば、その中身を重要事項説明に書くから。買主の住宅ローン控除は別の線で、1982年より前の建物は、証明などが要る。',s:'買主が「控除に間に合わない」と、引渡しのあとで気づく',x:'売主。着工日は役所、証明が取れるかは建築士',p:1});
+ a('akiya',1,c.akiya,{t:(c.dead?'誰が継ぐかを決める前に、':'')+'空き家の税の特例を税理士に聞く',w:'分け方・壊す・貸す・登記を変えることで、使えなくなったり、控除の上限が変わったりすることがあるから。売る期限と、価格の上限もある。亡くなった日・建築年・登記の形・住んでいた人・受け取る人数を持っていく。',s:'あとで使えないと分かると、売り方の前提が崩れる',x:'税理士。使えるかを決めるのは税務署'});
+ a('miuchi',1,c.miuchi,{t:'値段を決める前に、身内どうしの売買の税金を聞く',w:'買主は、著しく安いと贈与とみなされる可能性があるから。売主は、親子や夫婦に売ると、自宅の3,000万円控除が使えない。生計が一緒の親族から買うと、住宅ローン控除も使えない。',s:'値段を決めて登記したあとで、思っていない税金の話になる',x:'税理士。身内の売買に貸すかは金融機関'});
+ a('dead',1,c.dead,{t:c.many?'誰が継ぐかを決めて、相続登記の段取りを組む':'相続登記の段取りを、司法書士と決める',w:'買取でも仲介でも、買主へ名義を移す前に要るから。登記を待つ間に、調べもの・お金・売り方の話は進めてよい。'+(c.rush?'急ぐときに売り出しまで並行する形もある。相続人全員の意思を書面でそろえ、司法書士と先に組む。':''),s:c.many?'契約のあとで一人の気が変わると、契約違反の話になる':'買主が決まっても、名義を移せない',x:'司法書士。分け方でもめたら弁護士'});
+ a('chosei',1,c.chosei,{t:'壊す前・直す前に、調整区域の扱いを役所で聞く',w:'壊すと、建て替えの道を失うことがあるから。',s:'売れる相手が減り、値段の前提も変わる',x:'市区町村・府県の開発許可の窓口',p:1});
+ a('nouchi',1,c.nouchi,{t:'農地のまま売るのか、別の使い方で売るのかを、農業委員会に聞く',w:'農地のまま売るなら、市街化区域でも許可が要るから。家や駐車場にするなら許可、市街化区域なら先に届出。登記が宅地でも、畑に使っていれば対象になる。',s:'許可が無いと、所有権が移らない。契約は「許可・届出が済んだら」の条件つきにする',x:'市区町村の農業委員会。書類は行政書士',g:1});
+ a('keikaku',1,c.keikaku,{t:'計画や区域の中で、何が制限されるかを聞く',w:'建てられる大きさや、工事の前の調べ・届出が変わるから。',s:'買主が建てる段になって、工事が何か月も遅れることがある',x:'役所の都市計画課・文化財の窓口。区画整理は施行者にも',p:1});
+ a('gake',1,c.gake,{t:'擁壁の高さを測り、確認と検査の記録を役所で見る',w:'古い擁壁は、記録が無いことがあるから。大阪市は2025年4月1日から全域が盛土規制法の区域で、持ち主には安全に保つ努力義務がある。ほかの市は、市ごとに確かめる。土砂災害の区域も同じ日に。',s:'建て替えのとき、擁壁の作り直しが要ると分かり、値段が崩れる',x:'役所の窓口。安全かどうかは建築士',p:1});
+ a('shido',1,c.shido,{t:'私道の持分と、通る・掘る承諾の書面を探す',w:'銀行や工事会社が、承諾書を求めることがあるから。法律には「先に知らせて、損害の一番少ない方法で、償金を払って通せる」という定めがあるが、承諾書なしで動くかは別の話。水道管の通り道も、水道の図面で見る。',s:'買主の融資や工事が、隣の一言で止まる',x:'法務局・水道の窓口。承諾は私道の持ち主',p:1});
+ a('ido',1,c.ido,{t:'下水につながっているか、埋まっている物が無いかを調べる',w:'台帳と現地が違うことがあるから。浄化槽の使用をやめたら、30日以内の届出がある。井戸は、埋めるか残すかを売主と決める。',s:'買主が工事を始めてから見つかり、費用の押し付け合いになる',x:'下水道の窓口・売主',p:1});
+ a('lease',1,c.lease,{t:'借地の契約書を出してもらい、地主の承諾の段取りを決める',w:'売るのは建物と、土地を借りる権利だから。',s:'承諾がないまま譲ると、借地の契約を解除されるおそれがある',x:'地主。断られたら弁護士'});
+ a('rent',1,c.rent,{t:'賃貸の契約書・家賃・預かっている敷金を確かめる',w:'住んでいる人がいるまま売るのか、空けてから売るのかで、買う人が変わるから。貸主の都合だけでは、出てもらえるとは限らない。',s:'「空けて渡す」と約束したあと、明け渡しが進まず止まる',x:'売主。立ち退きの話は弁護士',p:1});
+ a('naga',1,c.naga,{t:'長屋の、隣とのつながりを現地で見る',w:'売れるか・切り離せるか・建て替えられるかは、別々の話だから。境の壁・屋根・雨樋・基礎を写真に残す。',s:'「普通の戸建」として預かると、説明も融資もやり直しになる',x:'建築士・土地家屋調査士',p:1});
+ a('mito',1,c.mito,{t:'登記の面積と、固定資産税の課税明細の面積を比べる',w:'増築や車庫が登記されていないと、ここに差が出るから。課税明細は、毎年春ごろ売主に届く紙。誰がいつ登記するかも決めておく。',s:'買主の融資が、決済の前に止まることがある',x:'土地家屋調査士',p:1});
+ a('edge',1,c.edge,{t:'境界の印を、自分の目で全部探す',w:'売主の「全部ある」だけでは、あとで食い違うから。無い所は「探したが無かった」と残す。'+(c.naga?'隣とつながっている側は、登記と図面で見る。':''),s:'契約の前になって測量が要ると分かり、日程がずれる',x:'売主。印が無ければ土地家屋調査士',p:1});
+ a('bun',1,c.bun,{t:'分けたあとの両方が、道と広さの条件を満たすかを確かめる',w:'片方が、家を建てられない土地になることがあるから。境界が決まらないと、分ける登記もできない。',s:'契約したのに分けられず、引き渡せない',x:'土地家屋調査士。条件は役所の建築指導の窓口',g:1});
+ a('over',1,c.over,{t:'家の外を一周して、上も見る',w:'屋根・雨樋・枝・室外機は、下だけ見ていると気づかないから。出ているもの、入っているものの両方を写真に。',s:'決済のあとに見つかると、売主と買主のもめごとになる',x:'売主に経緯を聞く',p:1});
+ a('chichu',1,tochi,{r:'土地',t:'前に何が建っていたかを聞き、地中の物の心当たりを残す',w:'古い基礎・浄化槽・井戸が残っていることがあるから。古い住宅地図や、閉じた登記簿も手がかりになる。',s:'買主が掘ってから見つかり、費用の話になる',x:'売主・ご近所・法務局',p:1});
+ a('jiko',1,c.jiko,{t:'いつ・どこで・どう亡くなったか、清掃の有無を聞き取る',w:'自殺・他殺は、清掃の有無に関係なく、買主へ告げる前提で進める。自然死や、家の中の転倒などの事故は、原則として告げなくてよい。ただし、特殊清掃や大規模な工事をした場合、広く知られた件、買主から聞かれた場合は告げる。売買に「3年たてばよい」は無い。価格を出すより先に聞く。',s:'買主が近所から聞き、契約のあとに大きなもめごとになる',x:'売主。迷ったら弁護士。名前や詳しい様子は書かない',p:1});
+ a('kinjo',1,c.kinjo,{t:'誰と・何で・今も続いているかを聞き、書いて残す',w:'人が亡くなった話とは別で、年数で消える決まりが無いから。こちらで大きい小さいを決めない。',s:'引渡しのあとに「知っていて黙っていた」と言われる',x:'売主',p:1});
+ a('amamori',1,c.amamori,{t:'場所と時期を聞き、直して売るか、そのまま告げて売るかを決める',w:'そのまま売るなら、告知書と重要事項説明の両方に書くから。知っていて黙ると、業者も宅建業法の違反になる。',s:'免責の約束があっても、黙っていたことの責任は残る',x:'売主。直す費用は工事会社、傷みの見立ては建築士',p:1});
+ a('keizoku',1,c.keizoku,{t:'契約書を集めて、残りの支払いと名義の変え方を聞く',w:'リースや貸与は、売主の物ではないことがあるから。外して売るか、買主に引き継ぐかを、売り出す前に決める。',s:'契約のあとで、違約金や残りの支払いが出てくる',x:'ガス会社・太陽光の会社・警備会社など',p:1});
+ a('satei',1,true,{b:1,t:'取引事例で、売れそうな価格の幅を出す',w:'ここまで調べたことを入れないと、根拠のない数字になるから。買取の価格は、買取業者に書面で出してもらう。',s:'高い数字だけが独り歩きして、あとで下げる話ができなくなる',x:'事例は自分で。買取は買取業者'});
+ a('short',1,c.loan,{t:'残っているローンと、売れそうな価格を並べる',w:'足りないなら、売り方より先に銀行の話になるから。足りない可能性は、隠さず最初に言う。足りない分を自己資金で埋めるか、住み替えのローンか、銀行の同意を得て売るかで、次の相手が変わる。',s:'買主が決まっても、担保が外せず引き渡せない',x:'金融機関。滞納する前に相談',g:1});
+ a('sumikae',1,c.sumikae,{t:'先に売るか、先に買うかを決める',w:'先に買うと、ローンが重なる月が出る。先に売ると、仮の住まいが要ることがあるから。残っているローンと、売れそうな価格を並べてから選ぶ。',s:'新しい家の契約が先に進み、今の家を安く急いで売ることになる',x:'選ぶのは売主。重なる月の返済は金融機関'});
+ a('demo',1,c.demo,{t:'壊すかを決める前に、3つの数字を取る',w:'3つは、土地の固定資産税がどうなるか・解体費・石綿の調査と除去の費用。解体の補助は、業者と契約する前に窓口へ。',s:'先に解体の契約をすると、補助を受けられないことがある。壊したあとに家は戻せない',x:'市区町村の固定資産税・補助の窓口、解体業者'});
+ a('cut',1,c.demo&&c.naga,{t:'切り離しを考える前に、隣に買ってもらう道を売主と考える',w:'隣が買えば、切り離しが要らなくなる可能性があるから。切り離すなら、建築士の確認と補修の約束をそろえ、売主から頼みに行く。隣の同意は紙でもらう。',s:'隣の同意が取れず、工事に入れない',x:'売主の了解が先。建築士・工事会社、もめそうなら弁護士'});
+ a('cost',1,true,{b:1,t:'引かれるお金を、全部並べて先に見せる',w:'売主が知りたいのは、手元にいくら残るかだから。金額が分からないものは「確認中」と書く。',s:'決済の日に「聞いていない」と言われる',x:'司法書士・金融機関・各業者の見積'});
+ a('exit',1,true,{b:1,t:'売り方を並べて、売主に選んでもらう',w:'仲介・買取・隣に声をかける・貸す・今は売らない。向かない道も、理由を書いて残す。'+(c.rush?'急ぐ・遠方・手間をかけられないなら、買取を前のほうに並べる。早い代わりに、価格は下がるのが一般的。':''),s:'一つだけ勧めると、「ほかの道を聞いていない」と言われる',x:'選ぶのは売主'});
+ a('baikai',2,true,{b:1,t:'媒介契約の前に、報酬と売り方の約束を済ませる',w:'800万円以下の報酬の特例は、先に説明して合意しておく必要があるから。契約したら、遅れずに書面を渡す。反応が無いときに、いつ・何を見直すかも、ここで決めておく。',s:'あとから特例の報酬は言い出せない',x:'売主'});
+ a('kanri',2,man,{r:'マンション',t:'管理会社から、重要事項調査報告書と規約・議事録を取る',w:'規約（ペット・工事・駐車場）、滞納、積立金の値上げや一時金、建て替えの話は、ここでしか分からないから。滞納した管理費は、買った人にも請求できる。売主の依頼を受けてから、書面で頼む。',s:'「ペット可と聞いた」「値上げは聞いていない」と、契約のあとにもめる',x:'管理会社・管理組合',p:1});
+ a('sokuryo',2,c.edge||c.bun,{t:'測量をするか、しないで売るかを売主と決める',w:'隣の立会いは、こちらの都合で日が決まらないから。するなら、売り出す前に頼む。しないなら、契約書にどう書くかまで決める。',s:'隣と日が合わず、引渡しに間に合わない',x:'土地家屋調査士'});
+ a('kokuchi',2,true,{b:1,t:tochi?'告知書を、売主に書いてもらう':'告知書と付帯設備表を、売主に書いてもらう',w:'知っていることは、先に書くほうが売主を守るから。'+(c.dead?'住んだことのない家は「不明」もある。ただ、書類や工事の跡を探してから書く。':''),s:'責任を負わない約束（免責の特約）があっても、知りながら告げなかった事実の責任は免れない',x:'売主本人'});
+ a('shashin',2,true,{b:1,r:'仲介のとき',t:'写真と広告の文を、出す前に売主に見てもらう',w:'広告は、媒介契約を結んでから出すものだから。取引態様（媒介など）を必ず書く。住んでいる人の持ち物・表札・車のナンバーは写さない。'+(man?'面積は、登記（壁の内側）か広告（壁の中心）か、どちらかを必ず書く。':''),s:'載せてから「それは出さないで」と言われ、出し直しになる',x:'売主'});
+ a('sumi',2,c.now==='live',{t:'内見に来てよい曜日と、片付ける所を決める',w:'住みながらだと、断る日が続くほど買主が離れるから。鍵・ペット・小さなお子さんの居場所も決めておく。',s:'見たい人が来ても、予定が合わずに次の家へ行く',x:'売主・ご家族'});
+ a('rains',3,true,{b:1,r:'仲介のとき',t:'レインズに登録し、登録証明書を売主に渡す',w:'専任は契約の日から7日以内、専属専任は5日以内（休業日を除く）の決まりだから。一般媒介に、登録の義務は無い。',s:'登録が遅れると、宅建業法の違反になる',x:'レインズ・売主'});
+ a('houkoku',3,true,{b:1,r:'仲介のとき',t:'問い合わせ・内見・断られた理由を、数字で報告する',w:'専任は2週間に1回以上、専属専任は1週間に1回以上の決まりだから。見直す条件は、預かる日に決めておくと、価格の話がしやすい。',s:'売主は何が起きているか分からず、急に「下げませんか」と言われた形になる',x:'売主'});
+ a('kaitsuke',3,true,{b:1,t:'申込みが来たら、金額が安くても、まず売主へ知らせる',w:'業者の判断で止めてよいものではないから。金額・現金か融資か・事前審査・手付・引渡しの希望を並べて見せる。',s:'「なぜ黙っていた」と、売主の信用を失う',x:'決めるのは売主'});
+ a('oboe',3,c.over,{t:'はみ出しについての覚書を、契約の前に隣と交わす',w:'買主の銀行が、書面を求めることがあるから。売主の了解を取ってから隣へ話す。',s:'融資が下りず、決済が延びることがある',x:'隣の所有者。文面は司法書士・弁護士'});
+ a('nagabank',3,c.naga,{t:'長屋であることを、買主の銀行へ先に伝えてもらう',w:'切り離しの承諾や覚書を、融資の条件にする銀行があるから。',s:'審査の終わりごろに条件が出て、契約の期限に間に合わない',x:'買主と、買主の金融機関'});
+ a('setsumei',3,true,{b:1,t:'やめるときの決まりを、契約の前に売主へ説明する',w:'手付・融資特約・違約金の3つは、契約の日に初めて聞くと頭に入らないから。いつまでなら、どうなるかを、日付で見せる。',s:'買主の融資が通らず白紙になったとき、「聞いていない」と言われる',x:'売主'});
+ a('keiyaku',3,true,{b:1,t:'決めたことと、売主が責任を負う範囲を、契約書の案に入れる',w:['不具合の責任を、いつまで・どこまで負うか','許可や承諾が取れなかったときにどうするか',c.nouchi?'農地の許可・届出が済んだら効力が出ること':'',c.handan?'家庭裁判所の許可が出たら効力が出ること':'',c.edge?'測量をするか、しないか':'',c.bun?'分ける登記をいつまでに終えるか':'',c.sumikae?'引渡しを待ってもらう日数':'',c.amamori?'雨漏りなど、告げた不具合の扱い':'',c.keizoku?'続いている契約を誰が引き継ぐか':'',c.demo?'いつまでに誰が壊すか・地中から物が出たときの負担':'',c.stuff?'残す物と片付ける物':'',c.rent?'空けて渡すか、住んだまま渡すか・敷金の引き継ぎ':'',c.lease?'地主の承諾が取れなかったときにどうするか':''].filter(Boolean).join('、')+'。契約のあとでは、売主と買主の話が合わなくなるから。'+(c.hojin?'売主が会社で買主が個人なら、責任なしの約束が無効になることがある。':''),s:'口約束のまま引渡しが近づき、負担の押し付け合いになる',x:'売主・買主側の仲介。文面に迷えば弁護士'});
+ a('kisan',3,true,{b:1,t:'固定資産税などの精算を、何日から数えるかを決める',w:'起算日は地域や会社で違い、契約書で決めるものだから。空欄のまま進めない。',s:'決済の直前に、売主と買主の計算が合わない',x:'売主・買主側の仲介'});
+ a('keiyakubi',3,true,{b:1,t:'契約の日の持ち物と、読む順番を先に渡す',w:'当日に印鑑や本人確認の書類が無いと、出直しになるから。契約書の案は、前もって読んでもらう。',s:'その場で初めて読み、不安になって契約が流れる',x:'売主・買主側の仲介'});
+ a('re',3,true,{b:1,t:'契約の直前に、登記簿を取り直す',w:'最初に取ったあとで、変わっていることがあるから。',s:'差押えや名義の変化に気づかず契約してしまう',x:'法務局'});
+ a('jusetsu',3,true,{b:1,t:'本人確認をして、重要事項説明を契約の前に済ませる',w:'重要事項説明は、契約が成立するまでに宅建士がする決まりだから。',s:'重要事項説明をしないまま契約すると、宅建業法の違反になる',x:'本人確認は、自社が受け持つ側の売主・買主。重要事項説明は、買主へ'});
+ a('orosu',4,true,{b:1,r:'仲介のとき',t:'契約したら、すぐ広告を下ろし、レインズに成約を知らせる',w:'売れた家の広告を出し続けると、おとり広告と見られるから。登録した物件が成約したら、遅れずに知らせる決まりがある。',s:'問い合わせが続き、宅建業法の違反を問われることもある',x:'レインズ・広告を載せた会社'});
+ a('bunto',4,c.bun,{t:'分ける登記を、引渡しより前に終わらせる',w:'分けた土地の番号ができないと、買主の名義にできないから。担保が付いていれば、その部分を外す話も銀行と進める。',s:'引渡しの日に、渡す土地がまだ登記の上で存在しない',x:'土地家屋調査士・司法書士・金融機関'});
+ a('stuff',4,c.stuff,{t:'家財と仏壇をどうするか、売主に決めてもらう',w:'引き出しに、現金・通帳・権利書が残っていることがあるから。勝手に捨てない。'+(c.demo?'壊す前に済ませる。':''),s:'引渡しの日に荷物が残り、鍵を渡せない',x:'売主・片付けの業者。仏壇はお寺へ'});
+ a('break',4,c.demo,{t:'壊すなら、融資の特約と手付解除、両方の期限が過ぎてから',w:'融資の承認を書面で見て、手付でやめられる期限も過ぎてから。期限が契約書に無ければ、先に決める。先に壊すと、買主がいなくなったときに戻せないから。塀と境界は、壊す前に写真を撮る。'+(c.rent?'借りている人が退去するまでは壊せない。':''),s:'買主が降りると、解体費を払った更地だけが残る',x:'解体業者。壊したら1か月以内に、建物がなくなった登記（滅失登記）'});
+ a('massho',4,c.loan,{t:'一括返済と担保を外す日程を、銀行・司法書士と合わせる',w:'申込みの期限が銀行ごとに違うから。',s:'書類がそろわず、決済の日を動かすことになる',x:'金融機関・司法書士'});
+ a('sorou',4,true,{b:1,t:'引渡しの1週間前に、書類が全部そろったかを見る',w:'権利証・印鑑証明（作成から3か月以内）・実印・鍵・設備の説明書。1つ足りないだけで、その日は終わらないから。',s:'買主も銀行も集まった部屋で、登記ができない',x:'売主・司法書士'});
+ a('hikkoshi',4,c.now==='live',{t:'引っ越す日を、引渡しの日より前に置く',w:'引渡しの当日は、書類とお金で半日かかることがあるから。電気・ガス・水道も、引渡しの日に合わせて前もって申し込む。',s:'同じ日に重なり、荷物を積んだまま待つことになる',x:'売主・引越し会社'});
+ a('last',4,true,{b:1,t:'引渡しの前に、もう一度現地へ行く',w:'「全部出しました」と聞いていても、見るまで分からないから。',s:'引渡しのあとで、話が違うと言われる',x:'自分の目で'});
+ a('sai',4,true,{b:1,t:'決済の直前に、登記簿をもう一度取る',w:'契約のあとに、差押えや担保が入ることがあるから。司法書士がいつ見るかも聞いておく。',s:'差押えに気づかず、お金が動いてしまう',x:'司法書士・法務局'});
+ a('kessai',4,true,{b:1,t:'当日は、書類の確認 → お金 → 鍵の順で進める',w:'司法書士が「登記できます」と言ってから、お金を動かすものだから。',s:'先に鍵を渡すと、お金が入らなかったときに戻せない',x:'司法書士・買主の金融機関'});
+ a('tsuchi',5,c.rent,{t:'借りている人へ、家主が変わった知らせを出す',w:'新しい家主が「貸主です」と言えるのは、名義を移したあとだから。家賃の振込先は、売主と買主の連名で知らせる。滞納と保証会社の扱いは、契約の前に決めておく。',s:'家賃が前の家主に振り込まれ、催促のもめごとになる',x:'借りている人・管理会社・保証会社'});
+ a('kumiai',5,man,{r:'マンション',t:'管理組合へ、持ち主が変わった届けを出す',w:'管理費の引き落としと、総会の知らせの宛先が変わるから。',s:'売ったあとも、売主の口座から引かれ続ける',x:'管理会社・管理組合'});
+ a('hoken',5,!tochi,{b:1,t:'火災保険は、引渡しが済んでから解約する',w:'引渡しの前に火事があれば、困るのは売主だから。',s:'先に解約して、空白の数日に何かあると備えが無い',x:'売主から保険会社へ'});
+ a('shinkoku',5,true,{b:1,t:'翌年の確定申告のことを、売主に伝える',w:'3,000万円控除などは、税金がゼロになる人も申告が要るから。買ったときの契約書と、かかった費用の領収書を取っておいてもらう。',s:'使えたはずの控除が、申告しないまま過ぎる',x:'税理士・税務署'});
+ return r;
+}
+function buySteps(c){
+ var r=[],man=c.kind==='man',tochi=c.kind==='tochi',inv=c.kind==='kashi',L=!c.b_genkin;function a(id,ph,on,o){if(on){o.id=id;o.ph=ph;r.push(o)}}
+ a('b_kiku',0,true,{b:1,t:inv?'なぜ買うか、いつまでに、何年持つかを聞く':'なぜ買うか、いつまでに、誰が住むかを聞く',w:'予算から入ると、聞く機会が消えるから。理由が分かると、条件の順番が決まる。',s:'案内を重ねてから「やっぱり実家の近くで」と、振り出しに戻る',x:'買主'});
+ a('b_dare',0,true,{b:1,t:'最後に決めるのは誰かを、早めに聞く',w:'親や配偶者が、申込みの直前に出てくることがあるから。お金を出す人にも、早めに会う。',s:'申込みのあとに家族が反対し、止まる',x:'買主・ご家族'});
+ a('b_ima',0,true,{b:1,t:'今の住まいを聞く。借家か、持ち家か',w:'借家なら退去の知らせの時期、持ち家なら売る順番の話になるから。',s:'家賃とローンが、思っていない月まで重なる',x:'買主'});
+ a('b_tasha',0,c.b_tasha,{t:'ほかの会社で見た物件を、先に聞く',w:'その物件は、その会社に聞いてもらうものだから。同じ物件を横取りしない。',s:'会社どうしのもめごとに、買主を巻き込む',x:'買主'});
+ a('b_uru',1,c.b_uru,{t:'今の家の残りのローンと、売れそうな価格を並べる',w:'先に売るか、先に買うかが、これで決まるから。申込みより先。売れなかったときに白紙に戻す約束を入れるかも、ここで考える。',s:'買う契約だけが先に進み、今の家が売れずに行き詰まる',x:'金融機関。価格の幅は取引事例で',g:1});
+ a('b_nokosu',1,true,{b:1,t:'手元に残すお金を、頭金より先に決める',w:'引越し・家具・病気・失業に備えるお金だから。残す額を引いてから、頭金と諸費用に使える額を出す。',s:'入居してすぐ、急な出費で返済が苦しくなる',x:'買主が決める'});
+ a('b_atama',1,c.b_atama,{t:'諸費用まで借りられるかと、手付の額を先に相談する',w:'頭金が無くても、契約の日に手付は要るから。手付を業者が貸す、分けて受け取る、は違反になる。',s:'申込みは通ったのに、契約の日のお金が無い',x:'諸費用のローンは金融機関。手付の額は売主側の仲介'});
+ a('b_kari',1,L,{b:1,t:'今ある借入れを、全部書き出してもらう',w:'車・カード・スマホの分割・奨学金も、審査で見られるから。残りの額と、毎月の返済を、本当の数字で。',s:'書いていない借入れが審査で見つかり、信用を落とす',x:'買主。信用情報は、本人が自分で取り寄せられる'});
+ a('b_kariire',1,c.b_kariire&&L,{t:'返してから申し込むか、残したまま申し込むかを銀行に聞く',w:'先に返すと、手元のお金が減るから。どちらがよいかは銀行ごとに違う。書かないことは勧めない。',s:'あわてて返して、手付や諸費用が足りなくなる',x:'金融機関'});
+ a('b_kenkou',1,L,{b:1,t:c.b_kenkou?'健康の不安を、申込みの前に銀行へ相談する':'団体信用生命保険に入れそうかを、申込みの前に確かめる',w:'多くの住宅ローンは、この保険に入ることが条件だから。告知は、本人が、ありのまま書く。業者は代わりに書かない、「書かなくていい」と言わない。'+(inv?'貸すための融資は、条件が違う。':''),s:'契約のあとで保険に入れないと分かる。告知が違うと、保険を解除され、ローンが残るおそれがある',x:'金融機関。入れるかを決めるのは保険会社'});
+ a('b_jiei',1,c.b_jiei&&L,{t:'銀行に出す書類を、先に聞いてそろえる',w:'自営業は何年分かの確定申告書、転職したばかりなら雇用の契約書などを求められることがあるから。',s:'書類が間に合わず、融資の期限を過ぎる',x:'金融機関'});
+ a('b_futari',1,c.b_futari,{t:'誰がいくら出すかを決めて、名義の割合を合わせる',w:'出したお金と持分がずれると、贈与になる可能性があるから。一緒に借りる形も何通りかあり、万一のときに残るローンが変わる。',s:'登記のあとに、思っていない贈与の話になる',x:'借り方は金融機関、持分は司法書士・税理士'});
+ a('b_oya',1,c.b_oya,{t:'もらう前・契約の前に、贈与の税金を聞く',w:'今の法律では、住宅の資金の特例は2026年12月31日までの贈与が対象だから。2027年からの分は、延長が法律で決まったかを国税庁で確かめてから話す。翌年3月15日までに家を取得し、申告も要る。',s:'もらう順番や時期を間違え、特例が使えないことがある',x:'税理士・税務署'});
+ a('b_gaikoku',1,c.b_gaikoku&&L,{t:'在留の資格を聞き、扱っている銀行を先に探す',w:'銀行ごとに条件が違うから。国籍を理由に、こちらで断らない。',s:'物件が決まってから、申し込める銀行が無いと分かる',x:'金融機関'});
+ a('b_toushi',1,inv,{r:'貸すための物件',t:'住宅ローンは使わない。貸すための融資を銀行に聞く',w:'住むと言って借りて人に貸すと、一括で返すよう求められるおそれがあるから。「住むと言えば通る」と言わない。頼まれたら断る。',s:'業者も、うその申込みを手伝ったと見られる',x:'金融機関'});
+ a('b_tsuki',1,true,{b:1,t:L?'「借りられる額」ではなく「毎月返せる額」を決める':'買ったあと、毎月かかるお金を並べる',w:'固定資産税・'+(man?'管理費・修繕積立金・駐車場':'修繕・火災保険')+'も、毎月の支払いに乗ってくるから。',s:'買ったあとに、暮らしが苦しくなる',x:'買主が決める。借りられる額は金融機関'});
+ a('b_jizen',1,L,{b:1,t:'事前審査を、申込みの前に出してもらう',w:'通っていないと、売主が順番を待ってくれないことがあるから。1つに絞らず、2つか3つ出しておく。直して住むなら、工事の見積も一緒に。年収は、源泉徴収票を見て書く。事前審査が通っても、融資の約束ではない。',s:'気に入った家を、先に審査が通った人に取られる',x:'金融機関'});
+ a('b_jouken',2,true,{b:1,t:'条件に順番を付ける。ゆずれないものを3つまで',w:'全部を満たす家を待つと、決められなくなるから。家族で違うときは、それぞれに聞く。',s:'何件見ても決まらず、半年たつ',x:'買主・ご家族'});
+ a('b_shiryo',2,true,{b:1,t:'見に行く前に、登記・道路・災害の区域を調べる',w:'気に入ってから難が出ると、冷静に決められないから。水害・土砂の区域も、地図で一緒に見る。区域の外だから安全、とは言わない。',s:'申込みのあとに「建て替えできない」と分かる',x:'法務局・役所・ハザードマップ'});
+ a('b_kanri',2,man,{r:'マンション',t:'管理費・積立金・規約・議事録を先に見る',w:'値上げや一時金の予定、ペット・工事・駐車場の決まりは、部屋を見ても分からないから。前の持ち主の滞納は、買った人にも請求が来る。',s:'入居してから、値上げや「工事はできません」を知る',x:'売主側の仲介から管理会社へ'});
+ a('b_road',2,c.b_road,{t:'建て替えできるかを役所で、貸すかどうかを銀行で聞く',w:'2つは別の話だから。両方の返事が出るまで、申込みを急がせない。',s:'買ったあとに、建て替えも、次に売ることも難しいと知る',x:'役所の建築指導の窓口・金融機関'});
+ a('b_naga',2,c.b_naga,{t:'隣とのつながりと、建て替え・工事のときの約束を確かめる',w:'壁や屋根がつながっていると、自分の家だけでは決められないことがあるから。融資が付くかも先に聞く。',s:'直したくても、隣の同意が取れずに止まる',x:'売主側の仲介・建築士・金融機関'});
+ a('b_lease',2,c.b_lease,{t:'地主の承諾・地代・残りの年数を確かめる',w:'土地は借り物で、売る・建て替えるたびに承諾の話が出るから。貸さない銀行もある。',s:'契約のあとに、地主の承諾が取れずに止まる',x:'売主側の仲介から地主へ。融資は金融機関'});
+ a('b_chosei',2,c.b_chosei,{t:'自分が住んでよいか、建て替えてよいかを役所で聞く',w:'前の人には認められたことが、次の人にも認められるとは限らないから。',s:'買ったのに、建て替えができない',x:'市区町村・府県の開発許可の窓口'});
+ a('b_kyoju',2,c.b_kyoju,{t:'いつ空くのか、借りている人が住み続けるのかを聞く',w:'借りている人がいる家は、買っても自分が住めるとは限らないから。',s:'引渡しの日が来ても、住めない',x:'売主側の仲介。立ち退きの話は弁護士'});
+ a('b_tate',2,tochi,{r:'土地',t:'建てる会社と一緒に土地を見て、総額を出す',w:'地盤・水道や下水の引込み・高低差で、土地の値段のほかにお金がかかるから。建てる会社が決まっている土地（建築条件付き）かも見る。土地のお金を先に払うローンの形も聞く。',s:'土地を買ったあとで、建てるお金が足りない',x:'建築会社・役所・金融機関'});
+ a('b_kyu',2,c.b_kyu,{t:'耐震の証明が、引渡しの前に取れるかを建築士に聞く',w:'住宅ローン控除は、取得日の前に証明や工事の申請が要ることがあるから。引渡しのあとでは、間に合わないことがある。',s:'使えると思っていた控除が使えない',x:'建築士。使えるかは税務署'});
+ a('b_reno',2,c.b_reno,{t:'工事の見積を、申込みの前に取る',w:'工事のお金もローンに入れるなら、審査の前に見積が要るから。抜けない壁や、マンションの規約で、できない工事もある。',s:'買ってから、思っていた間取りにできないと分かる',x:'工事会社。抜いてよい壁かは建築士'});
+ a('b_genchi',2,true,{b:1,t:'時間を変えて、2回見に行く',w:'昼と夜、晴れと雨で、明るさ・音・道の様子が違うから。街の良し悪しは、こちらで答えず、自分の目で確かめてもらう。',s:'住んでから「夜はこんなに暗いのか」となる',x:'買主と一緒に。前の道と隣も見る'});
+ a('b_kokuchi',2,true,{b:1,t:'告知書と付帯設備表を、申込みの前に見せてもらう',w:'雨漏り・事故・残る設備は、売主しか知らないから。無いまま決めさせない。',s:'「エアコンは付くと思っていた」が、引渡しの日に出る',x:'売主側の仲介'});
+ a('b_gyosha',3,c.b_gyosha,{t:'売主が業者のときの、買主を守る決まりを先に伝える',w:'買主が業者でないときの決まり。手付は代金の2割まで。手付などが一定の額を超えると、保全の手続きの後でないと受け取れない。不具合を知らせる期間を、引渡しから2年より短くできない。新築の柱・基礎・雨漏りは、引渡しから10年。事務所など以外で申し込んだときは、書面で説明を受けた日から数えて8日以内なら、書面でやめられる場合がある。',s:'買主が、知らずに不利な約束へ判を押す',x:'売主の業者。迷ったら宅建協会・行政の窓口'});
+ a('b_sougaku',3,true,{b:1,t:'諸費用を全部入れた総額を、書面で見せる',w:'「買えますよね」に答えるには、全部の費用が要るから。確かめていないものは「概算」と書き、何が出れば決まるかを添える。',s:'契約のあとで「こんなにかかるとは」と言われる',x:'司法書士・金融機関・保険会社の見積'});
+ a('b_baikai',3,true,{b:1,t:'買主とも媒介契約を結び、報酬の額と払う時期を先に言う',w:'書面を渡す相手は、売主だけではないから。本人確認も、ここで済ませる。',s:'契約の直前に「手数料は聞いていない」となる',x:'買主'});
+ a('b_kaitsuke',3,true,{b:1,t:'申込書に、金額・手付・融資・引渡しの希望を書く',w:'値下げを頼むなら、理由と、通らなかったときどうするかを先に決めるから。申込みは契約ではないが、順番は重い。',s:'返事を待つ間に、別の人に決まる',x:'書くのは買主。売主側の仲介へ'});
+ a('b_nissu',3,L,{b:1,t:'本審査の日数を銀行に聞き、融資特約の2つの期限を決める',w:'承認の期限と、解除の期限があるから。銀行の日数より短い期限を書くと、間に合わない。同じ日にしない。',s:'期限を過ぎてから落ちると、手付が戻らないおそれがある',x:'金融機関・売主側の仲介'});
+ a('b_an',3,true,{b:1,t:'契約書と重要事項説明書の案を、前もって渡す',w:'契約の日に初めて読むと、分からないまま判を押すから。'+(L?'融資特約の最後の一文が「解除できる」か「解除となる」かを、一緒に読む。':'現金で買うときは、融資特約は付かない。道路・検査・災害の区域を、自分たちで確かめる。'),s:'当日に疑問が出て、契約が流れる',x:'売主側の仲介。文面に迷えば弁護士'});
+ a('b_jusetsu',3,true,{b:1,t:'重要事項説明を、契約の前に受けてもらう',w:'契約が成立するまでに、宅建士がする決まりだから。納得できない所があれば、契約しない。',s:'説明の前に契約すると、宅建業法の違反になる',x:'宅建士から買主へ'});
+ a('b_re',3,true,{b:1,t:'契約の直前に、登記簿を取り直す',w:'最初に見たあとで、名義や担保が変わっていることがあるから。',s:'売る権利のない人と契約したり、差押えに気づかなかったりする',x:'法務局。売主側の仲介'});
+ a('b_shinai',3,L,{b:1,t:'引渡しまで「しないこと」を約束してもらう',w:'車・家電の分割・新しいカード・転職・退職で、融資がひっくり返ることがあるから。するなら、先に銀行へ。',s:'自分の都合で落ちると、融資特約が使えないことがある',x:'買主・ご家族'});
+ a('b_keiyaku',3,true,{b:1,t:'契約して、手付を払う',w:'手付の意味と、やめられる期限を、もう一度日付で確かめてから。',s:'「気が変わったら返ってくる」と思ったまま払ってしまう',x:'買主・売主・両方の仲介'});
+ a('b_honshin',4,L,{b:1,t:'契約したら、すぐ本審査を出す',w:'期限は、審査の都合を待たないから。足りない書類の締切も、買主と決めておく。',s:'承認が、期限に間に合わない',x:'金融機関'});
+ a('b_kinsho',4,L,{b:1,t:'ローンの契約の日取りと、金利が決まる日を確かめる',w:'銀行の窓口は平日で、決済の日から逆に数えて予約が要るから。金利は、申し込んだ日ではなく、お金を受け取る日の率になることが多い。',s:'引渡しの日に、お金が出ない',x:'買主と金融機関'});
+ a('b_hoken',4,!tochi,{b:1,t:'火災保険を、引渡しの日から始まるように入る',w:'鍵を受け取った日から、家の心配は買主のものになるから。水害や地震を付けるかは、買主が選ぶ。',s:'引渡しの夜に何かあっても、備えが無い',x:'保険会社'});
+ a('b_sorou',4,true,{b:1,t:'引渡しの1週間前に、書類とお金がそろったかを見る',w:'住民票・印鑑証明・実印・本人確認の書類・残りのお金。振込の1日の上限も見ておく。',s:'当日にお金が動かせず、引渡しが延びる',x:'司法書士・金融機関'});
+ a('b_last',4,true,{b:1,t:'残りのお金を払う前に、もう一度現地を見る',w:'荷物・設備・約束した修理が、そのとおりかを見るから。違う所があれば、払う前に売主側へ知らせる。',s:'払ったあとでは、言いにくく、直りにくい',x:'買主と一緒に'});
+ a('b_sai',4,true,{b:1,t:'決済の直前に、登記簿をもう一度取る',w:'契約のあとに、差押えや担保が入ることがあるから。司法書士がいつ見るかも聞いておく。',s:'差押えに気づかず、お金が動いてしまう',x:'司法書士・法務局'});
+ a('b_kessai',4,true,{b:1,t:'当日は、書類の確認 → お金 → 鍵の順で進める',w:'司法書士が「登記できます」と言ってから、お金を動かすものだから。',s:'お金だけ先に出て、名義が移らないおそれがある',x:'司法書士・金融機関'});
+ a('b_koujo',5,L&&!inv,{b:1,t:'住宅ローン控除の、最初の年の確定申告を伝える',w:'会社員でも、最初の年は自分で申告が要るから。家の性能・広さ・入居の年で、額も、使えるかも変わる。',s:'申告しないまま、何年も過ぎる',x:'使えるかは税務署・税理士'});
+ a('b_shutoku',5,true,{b:1,t:'不動産取得税の知らせが、あとから届くことを伝える',w:'引渡しから何か月もたって届くことがあり、忘れたころに来るから。軽くなる場合もある。',s:'使ってしまったあとに、納付書が届く',x:'都道府県の税の窓口'});
+ a('b_fuguai',5,true,{b:1,t:'不具合があったときの、連絡の期限と相手を渡しておく',w:'契約書で期間を短くしていることが多いから。見つけたら、危ない所だけ止めて、写真を撮り、すぐ知らせる。本格的な修理はそのあと。',s:'先に直してしまい、何があったかを示せない',x:'仲介から売主へ'});
+ return r;
+}
+function buildSteps(c0){var c=norm(c0);return c.mode==='buy'?buySteps(c):sellSteps(c)}
+/* 途中で起きたこと。a:いつ stop:まず止める n:次にやる x:誰に ng:言わない・しない */
+var TROUBLES={sell:[
+ ['売り出したあと',[
+  ['t_hankyo','問い合わせも内見も無い',{stop:'すぐ値下げを言わない。まず、出ているかを見る',n:['レインズと広告を、買う人の目で開く。写真の順番・間取り図・説明文・掲載の抜けを見る','閲覧数と問い合わせの数を並べる。見られていないのか、見られて選ばれていないのかを分ける','同じ条件で今出ている家と、並べて見る','数字を持って売主へ。預かる日に決めた「見直す条件」に戻る'],x:'売主',ng:'「そのうち決まります」'}],
+  ['t_naiken','内見はあるのに決まらない',{stop:'「縁が無かった」で済ませない',n:['見た人に、買わなかった理由を1つだけ聞く','同じ理由が続くなら、価格か、直す所か、伝え方かに分ける','気になる所は、先に調べて書面にし、内見で見せる','下げるなら小刻みにしない。いつ・いくらを売主と決める'],x:'見た人の担当・売主',ng:'断られた理由を、やわらげて報告する'}],
+  ['t_nesage','大きな値下げの申込みが来た',{stop:'こちらで断らない。まず売主へ知らせる',n:['なぜその金額かを、買主側に聞く','その金額でなければ買わないのかを聞く','現金か融資か・引渡しの日も並べて、売主に見せる','受けるか、返す金額を言うか、待つかを、売主が決める'],x:'買主側の仲介・決めるのは売主',ng:'「失礼な金額なので断っておきました」'}],
+  ['t_futatsu','申込みが2件重なった',{stop:'どちらにも約束しない。どちらも断らない',n:['届いた日時と中身を、そのまま売主へ知らせる','金額・融資・手付・引渡しを並べる','決め方を売主に選んでもらい、指示を残す','選ばれなかった方へ、早く、同じ言い方で返事をする'],x:'決めるのは売主',ng:'無い申込みを「ある」と言う'}],
+  ['t_kikan','媒介の期間が切れる・やめたいと言われた',{stop:'引き止めない。広告を出したままにしない',n:['契約書の満了日と、約款を見る。専任は、売主から申し出が無ければ更新されない','続けるなら、期間が切れる前に、書面で申し出てもらう','終わるなら、広告とレインズを下ろす','途中でやめるときの費用は、契約書の約款で確かめる'],x:'売主。もめたら宅建協会・弁護士',ng:'「自動で更新されます」'}],
+  ['t_kawaru','売主の気が変わった・きょうだいが反対し始めた',{stop:'契約の話を止める',n:['契約の前か、後かを確かめる','前なら、全員の気持ちを聞き直す。理由は、値段か・思い出か・お金の分け方か','後なら、手付解除か違約の話になる。契約書を持って弁護士へ','買主側へ何を伝えるかは、契約の前なら売主と、後なら弁護士と決めてから。「売らないと言っています」と先に言わない。ただし、聞かれて、うそは言わない。契約の前なら、全員の気持ちがそろうまで、買主に契約をさせない。契約の後なら、その日のうちに弁護士へ'],x:'共有者・相続人の全員。契約の後は弁護士',ng:'「今ならやめられます」'}]
+ ]],
+ ['契約のあと',[
+  ['t_yushi','買主の融資が通らない・期限が迫っている',{stop:'期限の日付を、契約書で見る',n:['売主へ、その日のうちに知らせる','融資特約の、最後の一文を読む。「解除できる」なら、期限までに「解除します」が売主へ届くこと。あとで残るよう書面で。仲介に渡しただけで安心しない。「解除となる」なら、承認が取れないまま期限が来ると、契約が終わるのが原則。途中で延長の話をしていると変わることがあるので、もめたら弁護士へ','特約に書いた銀行・借りる額・期限と、実際の申込みが合っているかを見る。落ちた知らせは書面でもらう','延ばすなら、期限の前に、融資特約に書いてある期限を全部延ばす合意書を、売主と買主で交わす。決済の日も動くなら、同じ紙に書く。決済の日だけ延ばしても、融資特約まで延びたことにはならない','白紙なら、手付を返す段取りと、もう一度売り出す準備'],x:'買主側の仲介・金融機関。戻るかでもめたら弁護士',ng:'「もう少し待ちましょう」と、口だけで延ばす'}],
+  ['t_tonari','隣が立会い・はんこを断った',{stop:'何度も押しかけない',n:['断られた理由を聞く。昔のもめごとか、費用か、意味が分からないのか','土地家屋調査士に、理由を伝えて相談する','測らずに売る形へ変えられるか、買主側と話す','それでも決まらなければ、筆界特定。登記の線を示す制度で、誰の土地かを決めるものではない'],x:'土地家屋調査士。どこまでが誰の土地かでもめたら弁護士',ng:'「はんこだけでいいので」'}],
+  ['t_mitsuka','雨漏りや越境が、あとから見つかった',{stop:'その場でお金と鍵を動かさない。ただし、こちらだけの判断で決済の日を過ぎない',n:['写真を撮り、見つけた日と場所を書く','契約書の決済日を見て、その日のうちに買主側へ知らせる。隠さない','契約書の、不具合の条と特約を読む','直す・値引き・日を延ばすを、書面で決める','決済日までに書面がまとまらなければ、払う・止めるを決める前に弁護士へ'],x:'買主側の仲介。文面は弁護士',ng:'「引渡しまで黙っておきましょう」'}],
+  ['t_nakunaru','契約のあとに、売主が亡くなった',{stop:'お金と家財に触らない',n:['契約は、原則、相続人に引き継がれる','相続人を戸籍で確かめる','放棄を考える人がいれば、手付にも家財にも触らず弁護士へ','登記の順番と、引渡しの日を組み直す'],x:'司法書士・弁護士。買主側へも早く知らせる',ng:'「亡くなったから白紙です」'}],
+  ['t_teitsuke','どちらかが「やめたい」と言い出した',{stop:'その場で「できます」と答えない',n:['契約書で、手付解除の期限を見る','買主からなら手付を放棄、売主からなら手付の倍の額を実際に差し出す','相手が履行に取りかかったあとは、できない。過ぎていれば違約の話になる','「もう取りかかっている」かでもめたら、弁護士へ'],x:'相手側の仲介・弁護士',ng:'「手付を返せば終わりです」'}],
+  ['t_kowareta','引渡しの前に、台風・火事・凍結で壊れた',{stop:'鍵とお金を止める。火災保険を切らない。ただし、こちらだけの判断で決済の日を過ぎない',n:['写真を残す','売主の保険会社へ連絡する','買主側へ知らせる','手元の契約書の「引渡し前の滅失・損傷」の条を見て、直して渡すか、解除かを話す','決済日までにまとまらなければ、弁護士へ'],x:'保険会社・買主側の仲介。もめたら弁護士',ng:'「保険で出ますから」'}],
+  ['t_saki','買主が、先に鍵がほしい・工事を始めたいと言う',{stop:'原則、受けない',n:['なぜ急ぐかを聞く。引越しか、工事の都合か','寸法を測るだけなら、立ち会って開ける','受けるなら、火災保険・けが・契約が無くなったときの戻し方まで書面にする','名義を変えたい話なら、銀行・司法書士・税理士へ先に聞いてもらう'],x:'売主が決める。文面は弁護士',ng:'「少しだけなら」と鍵を渡す'}]
+ ]],
+ ['引渡しの前後',[
+  ['t_ma','決済の日に間に合わない',{stop:'口約束で延ばさない',n:['決済日に響くことを、その日のうちに相手側の仲介へ知らせる','何が、いつそろうかを確かめる','買主の融資の承認が、いつまで有効かを聞く','売主のローンの返済日と、次の家の予定を見る','全部が合う日で、合意書を交わす'],x:'司法書士・両方の金融機関・買主側の仲介',ng:'「数日なら大丈夫でしょう」'}],
+  ['t_sashi','登記を取り直したら、差押えが入っていた',{stop:'決済を止める。お金を動かさない',n:['いつ・誰が入れたかを登記簿で見る','決済日に響くことを、その日のうちに相手側の仲介へ知らせる','売主に事情を聞く','差し押さえた相手に、外す条件を聞く','買主の銀行へ、決済をどうするかを相談してもらう','決済日までに外れる見込みが無ければ、払う・止めるを決める前に弁護士へ'],x:'司法書士・差し押さえた役所や債権者・弁護士',ng:'「決済のお金で払えば済みます」と先に言う'}],
+  ['t_nokori','荷物が残っている・設備が壊れた、無くなった',{stop:'その場でお金と鍵を動かさない。ただし、こちらだけの判断で決済の日を過ぎない',n:['付帯設備表と見比べて、写真を撮る','契約書の決済日を見て、その日のうちに買主側へ知らせる。隠さない','片付ける日・直す費用・日を延ばすかを、書面で決める','書面ができてから、鍵とお金','決済日までに書面がまとまらなければ、払う・止めるを決める前に弁護士へ'],x:'売主・買主側の仲介',ng:'「あとで片付けさせます」'}],
+  ['t_chichu','壊したら、地中から物が出た',{stop:'工事を止める。埋め戻さない',n:['写真・場所・量を残す','契約書の、費用の負担の条を見る','売主と買主の両方に知らせる','費用の見積を取り、持ち方を書面で決めてから片付ける'],x:'解体業者・売主・買主側の仲介',ng:'先に片付けて、あとから請求する'}],
+  ['t_denai','借りている人が、出てくれない',{stop:'追い出さない。鍵を替えない。荷物を出さない',n:['空けて渡す約束をしているか、契約書を見る','決済日に響くことを、その日のうちに相手側の仲介へ知らせる','貸主から断るには正当な理由が要り、立退料だけでは決まらない','住んだまま売る形へ変えられるかを、売主と考える','話し合いは弁護士に頼む'],x:'弁護士',ng:'買主に、空けて渡せる日を約束する'}],
+  ['t_ato','引渡しのあとに、不具合の連絡が来た',{stop:'「免責なので」で切らない',n:['水漏れ・ガス・電気の危険があれば、すぐ止めてもらう','いつ・どこが・どうなったかを聞き、写真をもらう','契約書の期間と、告知書を見る','売主へ知らせ、知っていたかを聞く','工事会社に原因を見てもらう。責任の話は弁護士へ'],x:'売主・工事会社・弁護士',ng:'「もう終わった話です」'}]
+ ]]],
+ buy:[
+ ['申込みまで',[
+  ['u_jizen','事前審査が通らない',{stop:'落ちたあとに、続けて何社も出さない',n:['理由を決めつけない。銀行は、理由を教えてくれないことが多い','信用情報を、本人が自分で取り寄せる','借入れ・申し込む額・勤めの年数を、銀行の担当と見直す','物件の側に理由が無いかも聞く'],x:'金融機関。信用情報は本人',ng:'「カードの延滞ですね」'}],
+  ['u_saki','ほかの人に、先に申込みを入れられた',{stop:'あわてて金額を上げない',n:['2番手で受けてもらえるかを聞く','事前審査が通っていることを、売主に届けてもらう','いくらまでなら後悔しないかを、買主が決める','同じ条件の、別の家も並べておく'],x:'売主側の仲介',ng:'「今日決めないと取られます」'}],
+  ['u_nebiki','値下げが通らない',{stop:'もう一度同じ金額で押さない',n:['その金額でなければ買わないのかを、買主に聞く','金額のほかに、引渡しの日や残す設備で頼めるものを探す','売り出しの金額で買うか、見送るかを、買主が選ぶ'],x:'決めるのは買主',ng:'「もう少し粘れば下がります」'}],
+  ['u_kazoku','家族が反対し始めた',{stop:'説得しない',n:['何が心配かを、本人から聞く。お金か、場所か、家の傷みか','数字で答えられるものは、書面で見せる','一緒にもう一度、現地を見る','決められなければ、いったん見送る'],x:'反対している本人',ng:'「ご主人は賛成ですよ」'}],
+  ['u_hantoshi','半年たっても決まらない',{stop:'新しい家を送り続けない',n:['見た家を並べて、断った理由を書き出す','ゆずれないもの3つを、付け直す','予算・場所・広さの、どれを動かすかを選んでもらう','買わない・借り続ける道も、並べて見せる'],x:'買主・ご家族',ng:'「そろそろ決めませんか」'}]
+ ]],
+ ['契約の前後',[
+  ['u_kiite','重要事項説明で、聞いていない話が出た',{stop:'判を押さない',n:['分からない所に印を付ける','書面で答えをもらう。役所のことは役所へ','値段・工事・銀行に響くかを確かめる','納得できなければ、契約しない'],x:'説明した宅建士・役所・金融機関',ng:'「みなさん、これで契約しています」'}],
+  ['u_honshin','本審査で落ちた・減らされた',{stop:'期限の日付を、契約書で見る',n:['融資特約の、最後の一文を読む。「解除できる」なら、期限までに「解除します」が売主へ届くこと。あとで残るよう書面で。仲介に渡しただけで安心しない','「解除となる」なら、承認が取れないまま期限が来ると、契約が終わるのが原則。途中で延長の話をしていると変わることがあるので、もめたら弁護士へ','特約に書いた銀行・借りる額・期限と、実際の申込みが合っているかを見る。落ちた知らせは書面でもらう','減らされたときに特約が使えるかは「全部または一部」とあるかを見る','別の銀行へ出すなら、期限の前に、融資特約に書いてある期限を全部延ばす合意書。決済の日も動くなら、同じ紙に書く'],x:'金融機関・売主側の仲介。もめたら弁護士',ng:'「落ちたら必ず白紙です」'}],
+  ['u_yameru','契約のあとに、買うのをやめたくなった',{stop:'その場で「返ります」とも「返りません」とも答えない',n:['売主が業者で、買主が業者でないなら、申込みをした場所と、やめられることの説明書をもらった日を、今日見る。その日から数えて8日以内なら、手付も戻る形でやめられる場合がある。説明書をもらっていなければ、8日が始まっていない可能性がある','やめるなら、電話だけで終わらせず、期限の中で書面を出す。引渡しを受けて全額払ったあとは、できない。急いで宅建協会か弁護士へ','契約書で、手付解除の期限を見る','期限の中で、売主が履行に取りかかっていなければ、手付を放棄してやめる形がある','過ぎていれば、違約の話になる','売主が業者なら、買主に不利な期限の約束は、無効になる可能性がある'],x:'売主側の仲介・弁護士',ng:'「手付は戻ってきます」'}],
+  ['u_kuruma','決済の前に、車を買った・転職した',{stop:'黙って決済に進まない',n:['すぐ銀行へ言う','必要な書類を聞く','承認がどうなるかの返事を待つ','日が動きそうなら、売主側へ早く知らせる'],x:'金融機関',ng:'「言わなければ分かりません」'}]
+ ]],
+ ['引渡しの前後',[
+  ['u_genchi','最後に見に行ったら、不具合や荷物が残っていた',{stop:'その場でお金と鍵を動かさない。ただし、こちらだけの判断で決済の日を過ぎない',n:['写真を撮り、付帯設備表と見比べる','契約書の決済日を見て、その日のうちに売主側へ知らせる。隠さない','直す・値引き・日を延ばすを、書面で決める','書面ができてから、決済','決済日までに書面がまとまらなければ、払う・止めるを決める前に弁護士へ'],x:'売主側の仲介',ng:'「住んでから言いましょう」'}],
+  ['u_ato','引渡しのあとに、不具合が見つかった',{stop:'本格的な修理は、まだしない。水漏れ・ガス・電気の危険は、すぐ止める',n:['水やガスの元栓を閉めるなど、応急の手当てをする。領収書を残す','写真・日付・場所を残す','契約書の期間を見る。民法は、知った時から1年以内に知らせる決まり。契約書で短くしたり、責任なしにしたりすることが多い','すぐ、書面で売主側へ知らせる','売主が知っていて黙っていた事は、免れない。売主が業者なら、引渡しから2年より短い約束は無効'],x:'仲介・売主。もめたら弁護士',ng:'「免責なので、どうにもなりません」'}]
+ ]]
+]};
+function buildMix(c0){
+ var c=norm(c0),m=[];function a(on,t){if(on)m.push(t)}
+ if(c.mode==='buy'){
+  a(c.b_kyu&&c.b_reno,'耐震の証明と工事は、順番で控除の扱いが変わります。工事の契約より先に、建築士と税務署へ聞いてください。');
+  a(c.b_oya&&c.b_futari,'親からもらったお金は、誰がもらったかで、持分の決め方や贈与の税金が変わる可能性があります。お金を混ぜる前、持分を決める前に、税理士へ聞いてください。');
+  a(c.b_uru&&c.b_genkin,'今の家を売ったお金で買うなら、売れるまでは、不動産会社や売る人に「現金で買えます」と言わないでください。');
+  a(c.b_uru&&c.b_atama,'今の家が思った額で売れないと、頭金も手付も足りなくなります。売れそうな価格の幅は、低いほうで組んでください。');
+  a(c.b_kariire&&c.b_atama,'借入れを返すお金と、手付のお金を、同じ貯金で数えないでください。');
+  a(c.b_jiei&&c.b_kenkou,'書類にも保険にも日数がかかります。申込みの前に、両方の返事を待ってください。');
+  a(c.b_road&&c.b_reno,'建て替えできない家は、大きな工事にも手続きが要ることがあります。工事の範囲を、先に役所と建築士へ聞いてください。');
+  a(c.b_naga&&c.b_reno,'長屋の壁や屋根は、隣と一緒の部分があります。工事の前に、隣へ話が要ることがあります。');
+  a(c.b_gyosha&&c.b_kyoju,'業者が売る「入居中」の部屋は、いつ空くのか、誰が空けるのかを書面でもらってください。');
+  return m;
+ }
+ a(c.dead&&c.loan,'亡くなった方のローンが残っているなら、団体信用生命保険で返済される契約か、残る額があるかを、先に金融機関へ聞いてください。');
+ a(c.dead&&c.many&&c.rush,'急ぐほど、一人の「売りたい」で走り出しやすくなります。全員の書面がそろうまで、売買契約は待ってください。');
+ a(c.akiya&&c.rent,'相続のあとに貸していると、空き家の特例は使えない可能性があります。先に税理士へ聞いてください。');
+ a(c.akiya&&c.naga,'長屋は登記の形で、空き家の特例の扱いが変わります。登記を直す前に税理士へ聞いてください。');
+ a(c.akiya&&c.demo,'壊す時期と売る時期で、空き家の特例の前提が変わります。解体の日を決める前に税理士へ聞いてください。');
+ a(c.demo&&c.road,'建て替えできるか分からない間は壊さないでください。道路の書面を取るのが先です。');
+ a(c.demo&&c.chosei,'市街化調整区域（家を建てるのに制限がある区域）の家は、壊す前に必ず役所へ聞いてください。');
+ a(c.demo&&c.loan,'ローンの担保になっている家は、壊す前に金融機関の承諾を取ってください。');
+ a(c.demo&&c.edge,'境界の印は、解体の工事で動くことがあります。測量の相談と写真を、解体より先にしてください。');
+ a(c.demo&&c.many,'壊すことにも、共有者みんなの同意が要ります。');
+ a(c.lease&&c.demo,'借地の家を壊すと、借りる権利にも響きます。地主と弁護士に聞くまで壊さないでください。');
+ a(c.loan&&c.rush,'引越しを先にするなら、その前に金融機関へ聞いてください。ローンと新しい住まいの費用が重なる月数も数えてください。自宅の税の特例には、引っ越してからの期限があります。');
+ a(c.mito&&c.dead,'登記のない建物は、相続の話し合いに入れ忘れやすいです。司法書士に、あることを先に伝えてください。');
+ a(c.mito&&c.demo,'登記のない建物を壊すなら、先に登記が要るかを土地家屋調査士へ聞いてください。要らない登記にお金をかけないでください。');
+ a(c.lease&&c.edge,'借地の境界は、土地の持ち主である地主と一緒に確かめてください。測量を頼むのは、地主と話してからにしてください。');
+ a(c.sasi&&c.himitsu,'競売は、進むと物件の情報が公開されます。知られたくないなら、差し押さえた役所や、お金を貸している銀行などへ、早めに相談してください。早いほど、選べる方法が残りやすくなります。');
+ a(c.sasi&&c.rush,'急いで安く決めても、売ったお金で全額を払えないと、差押えや担保を外してもらえないことがあります。値段を決める前に、差し押さえた役所や、お金を貸している銀行などへ、外す条件を聞いてください。借金を減らす話は弁護士へ相談してください。');
+ a(c.handan&&c.rush,'後見の手続きと許可は、日数が読めません。買う人にも、急ぐ約束はしないでください。');
+ a(c.handan&&c.many,'相続人の中に判断する力が心配な人がいるときは、分け方の話し合いの前に、後見などの手続きが要ることがあります。先に司法書士か弁護士へ聞いてください。');
+ a(c.rikon&&c.loan,'夫婦で組んだローンは、名義や暮らし方が変わっても、払う人や保証人は自動では変わりません。金融機関へ、先に聞いてください。');
+ a(c.rikon&&c.sumikae,'次の家のローンは、今のローンが残っていると通りにくいことがあります。金融機関へ、先に聞いてください。');
+ a(c.dead&&c.kenri,'相続登記で新しい権利証（登記識別情報）が出ます。前の権利証が要るかは、司法書士に聞いてから探してください。');
+ a(c.kaigai&&c.rush,'海外との書類は、往復に日数がかかります。引渡しの日は、司法書士の返事をもらってから決めてください。');
+ a(c.kaigai&&c.dead,'相続人が海外にいると、印鑑証明の代わりの書類が要ります。分け方の話と同時に始めてください。');
+ a(c.nouchi&&c.dead,'農地を相続したら、農業委員会への届出もあります。相続登記と一緒に聞いてください。');
+ a(c.nouchi&&c.chosei,'市街化調整区域（家を建てるのに制限がある区域）の農地は、家を建てる話が難しいことが多いです。売り出す前に、農業委員会と、市や府県の開発許可の窓口の両方で、どんな使い道なら売れる可能性があるかを聞いてください。');
+ a(c.bun&&c.road,'分けると、道に接する長さが足りなくなることがあります。分ける線を引く前に役所へ聞いてください。');
+ a(c.gake&&c.demo,'家を壊すと、擁壁や土の支えが変わることがあります。壊す前に建築士へ聞いてください。');
+ a(c.shido&&c.demo,'解体の車が私道を通ることがあります。工事を頼む前に、私道の持ち主へ、通ってよいかを確かめてください。返事は書面でもらってください。');
+ a(c.jiko&&c.himitsu,'近所に知られたくなくても、買う人へ告げなければならないことは省けません。どこまで告げるかは、ご自分だけで決めず、不動産会社に全部話してから決めてください。迷ったら弁護士へ聞いてください。');
+ a(c.jiko&&c.demo,'壊して更地にしても、告げなくてよくなるとは限りません。');
+ a(c.kensa&&c.mito,'登記が無いことと、大きさの制限を超えていることは、別の話です。両方を別々に調べてください。');
+ a(c.himitsu&&c.many,'近所には知らせなくても、ほかの持ち主や相続する人には、先に話してください。家を丸ごと売るには、全員の同意が要ります。');
+ a(c.tasha&&c.rush,'急いでいても、1社だけに頼む契約（専任・専属専任）の期間中は、ほかの会社に重ねて頼まないでください。契約の種類と終わる日を、先に契約書で見てください。');
+ a(c.sumikae&&c.now==='live','引渡しを少し待ってもらう約束は、買う人の引越しと銀行の都合も要ります。申込みの段階で伝えてください。');
+ return m;
+}
+function fee(price,special){
+ if(!(price>0))return 0;
+ if(special&&price<=8000000)return 330000;
+ if(price<=2000000)return Math.floor(price*55/1000);
+ if(price<=4000000)return Math.floor(price*44/1000)+22000;
+ return Math.floor(price*33/1000)+66000;
+}
+function stamp(p){
+ if(!(p>=10000))return 0;
+ var t=[[500000,200],[1000000,500],[5000000,1000],[10000000,5000],[50000000,10000],[100000000,30000],[500000000,60000],[1000000000,160000],[5000000000,320000]];
+ for(var i=0;i<t.length;i++)if(p<=t[i][0])return t[i][1];
+ return 480000;
+}
+function buildItems(c0){
+ var c=norm(c0),r=[];function a(on,id,n,w){if(on)r.push({id:id,n:n,w:w})}
+ if(c.mode==='buy'){
+  a(true,'toki','登記（名義・ローンの担保）','司法書士の見積');
+  a(!c.b_genkin,'gin','ローンの費用（事務手数料・保証料・契約書の印紙）','金融機関');
+  a(c.kind!=='tochi','kas','火災保険・地震保険','保険会社の見積');
+  a(true,'sei','固定資産税などの精算','売る側の不動産会社。いつから数えるかは契約書');
+  a(c.kind==='man','kum','管理費・積立金の精算','管理会社');
+  a(c.b_reno,'kou','工事','工事会社の見積');
+  a(c.b_kyu,'tai','耐震の診断・証明','建築士の見積');
+  a(c.b_lease,'jis','地主へ払うもの','地主・契約書');
+  a(c.kind==='tochi','hik','水道・下水の引込み、地盤の工事','建築会社の見積');
+  a(c.kind==='tochi','tat','建物を建てるお金','建築会社の見積');
+  a(true,'hiq','引越し・家具・家電','引越し会社・家具の店');
+  a(true,'sht','不動産取得税（あとから届く）','都道府県の税の窓口');
+  a(true,'eta','そのほか（今の家賃との重なりなど）','無ければ 0');
+  return r;
+ }
+ a(c.loan,'zan','引渡しの日の、ローンの残り','返済予定表・残高証明');
+ a(c.loan,'kan','一括返済の手数料','金融機関');
+ a(c.loan,'mas','担保を外す登記','司法書士の見積');
+ a(c.dead,'sou','相続登記','司法書士の見積');
+ a(c.lease,'sho','地主へ払う承諾料など','地主・契約書');
+ a(c.mito,'hyo','登記のない建物の登記','土地家屋調査士の見積'+(c.demo?'。壊すなら要らないことがある':''));
+ a(c.edge,'sok','測量','土地家屋調査士の見積');
+ a(c.rent,'shi','預かっている敷金（買う人へ引き継ぐ・返す分）','賃貸の契約書');
+ a(c.rent,'tac','立ち退きの費用（空けて売るとき）','弁護士・話し合いの結果');
+ a(c.over,'ekk','はみ出しを直す費用','工事会社の見積');
+ a(c.demo,'kai','解体（石綿の調査・除去を含む）','解体業者の見積');
+ a(c.demo,'met','壊したあとの登記','土地家屋調査士の見積');
+ a(c.naga&&c.demo,'hos','切り離したあとの壁の補修','工事会社の見積');
+ a(c.stuff,'nok','家財の片付け・仏壇','片付け業者の見積');
+ a(c.kenri,'hon','権利証の代わりの手続き','司法書士の見積');
+ a(c.jusho,'jus','住所・名前を変える登記','司法書士の見積');
+ a(c.furui,'fur','古い担保などを消す登記','司法書士の見積');
+ a(c.sasi,'sas','差押え・滞納を外すために払う額','差し押さえた役所・お金を貸している銀行など');
+ a(c.kind==='man','kam','管理費・積立金の精算（滞納があればその額も）','管理会社');
+ a(c.keizoku,'kei','続いている契約の残り・解約の費用','ガス会社・太陽光の会社など');
+ a(c.amamori,'nao','直す費用（直して売るとき）','工事会社の見積');
+ a(c.bun,'bun','土地を分ける測量と登記','土地家屋調査士の見積');
+ a(c.nouchi,'nou','農地の手続き','行政書士の見積');
+ a(true,'iji','引渡しまでの維持費の合計','税金・管理費・火災保険など。ローンの返済は入れない');
+ a(true,'eta','そのほか、ご自分で払うもの','引越し・庭木・修理・税理士など。無ければ 0');
+ return r;
+}
+/* v:{price:[仲介,買取],items:{id:[仲介,買取]}} 万円。空欄=null */
+function calc(c,v,special,bfee){
+ return [0,1].map(function(k){
+  var p=v.price[k];if(p===null)return {none:true};
+  var yen=Math.round(p*10000),f=(k===1&&!bfee)?0:fee(yen,special),s=stamp(yen),sum=0,miss=[];
+  buildItems(c).forEach(function(i){
+   var x=(v.items[i.id]||[null,null])[k];
+   if(x===null||x===undefined)miss.push(i.n);else sum+=Math.round(x*10000);
+  });
+  return {price:yen,fee:f,stamp:s,miss:miss,net:miss.length?null:yen-f-s-sum};
+ });
+}
+/* 買う側。v:{price,base,loan,cash,keep,items:{id:額}} 万円 */
+/* 売主が業者で建物があるときは、税抜きの価格が無いと手数料の上限を出せない */
+function needBase(c0){var c=norm(c0);return !!c.b_gyosha&&c.kind!=='tochi'}
+function calcBuy(c0,v,special,nofee){
+ if(v.price===null||v.price===undefined)return {none:true};
+ var y=function(x){return Math.round(x*10000)},p=y(v.price),b=v.base?y(v.base):p,f=nofee?0:fee(b,special),s=stamp(b),sum=0,miss=[],gk=norm(c0).b_genkin;
+ var unk=[];buildItems(c0).forEach(function(i){var x=v.items[i.id];if(x===null||x===undefined){miss.push(i.n);unk.push(i)}else sum+=y(x)});
+ if(needBase(c0)&&!v.base)miss.push('税抜きの価格');
+ var loan=gk?0:v.loan;if(loan===null||loan===undefined)miss.push('借りる額');
+ if(v.cash===null||v.cash===undefined)miss.push('今ある貯金');
+ if(v.keep===null||v.keep===undefined)miss.push('手元に残すお金');
+ var o={fee:f,stamp:s,miss:miss,unk:unk,total:null,room:null,base4:miss.length===unk.length};
+ /* 4つの数字がそろえば、残りの費用に回せる額が出る */
+ if(o.base4)o.room=y(v.cash)-y(v.keep)+y(loan)-p-f-s-sum;
+ if(miss.length)return o;
+ o.total=p+f+s+sum;o.need=o.total-y(loan);o.left=y(v.cash)-o.need;o.over=o.left-y(v.keep);return o;
+}
+/* 売る側。まだ分からない費用が、合わせていくらを超えると持ち出しになるか。ローンの残りが空欄なら出さない */
+function sellRoom(c0,v,special,bfee,k){
+ var c=norm(c0),r=calc(c0,v,special,bfee)[k],z=(v.items.zan||[null,null])[k],sum=0,unk=[];
+ if(r.none||(c.loan&&(z===null||z===undefined)))return null;
+ buildItems(c0).forEach(function(i){var x=(v.items[i.id]||[null,null])[k];if(x===null||x===undefined)unk.push(i);else sum+=Math.round(x*10000)});
+ return {room:r.price-r.fee-r.stamp-sum,unk:unk};
+}
+var TALK={};
+var WORDS=[["登記簿","土地や建物の持ち主・広さ・担保が書いてある、法務局の記録。誰でも取れる"],["抵当権","ローンを貸した側が、返済されないときに家を売って回収できる権利"],["仮登記","あとで本登記をするための、順番の予約のような登記"],["相続登記","亡くなった方の名義を、継ぐ人の名義に変える登記"],["権利証","持ち主である証しの書類。今は「登記識別情報」という番号の通知"],["媒介契約","売る・買う手伝いを、不動産会社に頼む契約"],["専任","1社だけに頼む形。専属専任は、自分で見つけた相手とも直接は契約できない"],["一般媒介","何社にも同時に頼める形"],["レインズ","不動産会社どうしが物件の情報を見せ合う仕組み"],["買取","不動産会社などの業者が、自分で買う形"],["告知書","雨漏り・故障・近所のことなど、売主が知っていることを書く紙"],["付帯設備表","エアコンや給湯器など、残す物と、壊れているかを書く表"],["重要事項説明","契約の前に、宅建士が、物件と契約の大事な点を説明すること"],["手付","契約の日に、買主が売主へ先に渡すお金"],["融資特約","ローンが通らなかったとき、決めた期限と条件の中で、契約を白紙に戻す約束"],["違約金","約束を破ったときに払う、と決めておくお金"],["免責","引渡しのあとの不具合に、売主が責任を負わない約束。知っていて黙っていた事は別"],["決済","残りのお金を払い、鍵と名義を渡す日のこと"],["起算日","固定資産税などを、何日から日割りで分けるかの日"],["共有者","1つの家や土地を、一緒に持っている人"],["持分","共有しているときの、一人ひとりの割合"],["後見","判断する力が不十分な人を、家庭裁判所が選んだ人が支える仕組み"],["特別代理人","利害がぶつかるとき、本人の代わりに話し合う人。家庭裁判所が選ぶ"],["差押え","税金や借金の滞納で、勝手に売れないように登記されること"],["競売","裁判所が、家を売って借金の返済にあてる手続き"],["借地","土地は人のもので、建物だけ自分のものという形"],["市街化調整区域","家を建てることが、原則おさえられている区域"],["市街化区域","家や店を建てて街にしていく区域"],["再建築","今の家を壊して、新しく建て直すこと"],["検査済証","建てたあとに検査を受け、合格した証しの書類"],["建築計画概要書","どんな建物を建てる届けだったかが分かる、役所の書類"],["滅失登記","建物がなくなったことを届ける登記"],["越境","屋根や枝、塀などが、隣の土地にはみ出していること"],["覚書","決めたことを書いて、両方が署名する紙"],["擁壁","がけや盛り土が崩れないように支える壁"],["浄化槽","下水につながっていない家で、汚れた水をきれいにする設備"],["私道","個人や会社が持っている道"],["石綿","昔の建材に使われた材料。アスベスト。吸うと体に悪い"],["修繕積立金","マンションの大きな工事のために、毎月積み立てるお金"],["事前審査","申込みの前後に受ける、ローンの仮の審査。通っても約束ではない"],["本審査","契約のあとに受ける、ローンの正式な審査"],["団体信用生命保険","住宅ローンを借りた人が亡くなったときなどに、条件に合えば、残りのローンが払われる保険"],["信用情報","ローンやカードの、借りた・返したの記録"],["諸費用","家の値段のほかにかかるお金。手数料・登記・保険・税金など"],["住宅ローン控除","ローンで家を買った人の税金が、条件に合えば軽くなる仕組み"],["不動産取得税","家や土地を手に入れた人に、あとからかかる税金。軽くなって、かからない場合もある"],["土地家屋調査士","土地を測り、境界や建物の登記をする専門家"],["司法書士","名義や担保の登記をする専門家"],["筆界特定","登記された土地の境目を、法務局が示す制度。誰の土地かを決めるものではない"],["債権者","お金を貸している銀行や、税金を納めてもらう役所など"],["償金","人の土地や設備を使わせてもらう代わりに払うお金"],["台帳記載事項証明","建築確認や検査の記録が、役所に残っていることの証明"],["区画整理","道路や公園をつくるために、土地の形や場所を入れ替える事業"],["盛土規制法","がけや盛土の工事に、許可や届出を求める法律"],["履行","約束したことを、実際に行うこと"]];
+var HOME={"kiku":{"t":"売る理由と「いつまでに」を紙に書く","w":"理由と期限で、売り方も、次に会う相手も変わるからです。値段の話は、そのあとで大丈夫です。","s":"売り出したあとで「実は来月までに」となり、売り方からやり直しになることがあります","x":"まず、ご本人とご家族で決めてください。不動産会社がまだ決まっていなくても、ここは進められます"},"himitsu":{"t":"誰に知られたくないか、どこまで出すかを決める","w":"会社の人が家を見に来るだけで、近所に気づかれることがあるからです。決めるのは3つです。<br>①来るときの車・服装・写真<br>②近所に聞いて回ってよいか<br>③看板・チラシ・ネットに出してよいか<br>不動産会社どうしの情報網（レインズ）にも載せたくないときは、頼み方が変わります。1社だけに頼む契約（専任・専属専任）では、載せない約束は無効です。何社にも頼める契約（一般媒介）か、業者に買ってもらう形（買取）になります。買う人が見つかりにくい、安くなるという面もあります。","s":"家を見に来ただけで、近所に知られてしまうことがあります","x":"ご家族で決めて、不動産会社に書面で残してもらってください"},"jisha":{"t":"会社が「買う側」か「仲介」かを聞く","w":"会社が自分で買うときは、売る人の代わりに買主を探す仲介とは、立場が違うからです。仲介で売った場合の見込み額も並べてもらい、比べてから決めましょう。","s":"あとで「安く売ってしまった」と感じることがあります","x":"その不動産会社。「買主はどなたですか」と聞いてください"},"tasha":{"t":"いま頼んでいる会社との契約書を見る","w":"専任・専属専任（1社だけに頼む契約）の期間中は、ほかの会社に重ねて頼めないからです。契約の種類、終わる日、違約金の決まりを見てください。","s":"ほかの会社で決めると、違約金を請求される話になることがあります","x":"いま頼んでいる会社。契約書が見当たらなければ、写しをもらってください"},"touki":{"t":"登記簿（家の持ち主の記録）を、土地と建物の両方で取る","w":"今の名義と、家がローンのかたに入っていないかが、まずこの紙で分かるからです。登記簿は、法務局の記録です。取ったら3つ見てください。<br>①持ち主の名前（亡くなった方のままか）<br>②担保（抵当権）が残っているか<br>③広さ。長屋なら、1戸ずつの登記か、1棟まるごとの共有か","s":"名義や担保が思っていたものと違うと、値段も売り方もやり直しになります","x":"法務局の窓口かオンライン。土地の番号（地番）は、住所と違うことがあります。固定資産税の通知書を見ながら頼むと、探しやすいです。不動産会社に頼む形もあります"},"sasi":{"t":"差押えや競売を外す条件と、期限を聞く","w":"担保を付けている全員と、差し押さえた役所や債権者（お金を返してもらう側）に外してもらわないと、きれいな形で引き渡せないからです。競売は、入札が入ったあとだと、取り下げるのに、落札した人などの同意が原則要ります。早めに聞いてください。","s":"買う人が決まっても、差押えが消えず、引き渡せません","x":"差し押さえた役所・お金を貸している銀行など・金融機関。借金を減らす交渉は弁護士"},"koseki":{"t":"片付ける前に、相続しない人がいないか聞く","w":"先に家財の処分・取り壊し・売却をすると、相続の放棄（何も受け継がないこと）ができなくなることがあるからです。放棄の期限は、原則、相続を知ってから3か月です。まずご家族に聞き、そのあと、相続する人が誰かを戸籍で確かめましょう。遺言書があるかも見ておきます。","s":"相続する人が一人抜けていると、話し合いからやり直しになります","x":"司法書士。放棄の相談は弁護士・家庭裁判所"},"mi":{"t":"代わりに話し合う人が要るかを聞く","w":"親と子がどちらも相続人のときなどは、家庭裁判所で特別代理人（代わりに話し合う人）を選んでもらうことがあるからです。行方の分からない人がいるときも、別の手続きが要ります。分け方の話は、そのあとにしましょう。","s":"話し合いがまとまっても、効力を認められず、名義の変更に進めないことがあります","x":"司法書士・家庭裁判所"},"proxy":{"t":"持ち主ご本人が、会社の人と会う日を決める","w":"委任状があっても、売る気持ちはご本人に確かめるものだからです。持ち主が亡くなっているときは、相続する方ご本人が会ってください。判断する力に不安があれば、司法書士か弁護士に聞きましょう。","s":"ご本人に売る気持ちがなければ、契約が成り立たないおそれがあります","x":"持ち主ご本人、または相続する方ご本人。そのうえで不動産会社"},"handan":{"t":"売り出す前に、司法書士へ相談する","w":"ご本人の判断する力に心配があっても、手続きをとれば売れる場合があります。売ってよいかは、家庭裁判所が決めます。後見人（判断を支える人）が、ご本人の住まいを売るには、家庭裁判所の許可が要ります。施設に入る前に住んでいた家も同じです。判断する力が無いままの契約や、許可なしの売却は、無効になります。契約するなら「許可が出たら効力が生じる」形にし、許可の前には引き渡さないでください。","s":"許可を待つ日数は読めません。先に約束した日に、間に合わなくなります","x":"まず司法書士。そのあと家庭裁判所。もめていれば弁護士"},"many":{"t":"持ち主や相続する人、全員の気持ちを聞く","w":"家を丸ごと売るには、全員の同意が要るからです。何人いるかに加えて、「みんな賛成か」まで聞いておきましょう。","s":"一人でも反対の方がいると、丸ごと売る話はいったん止まります","x":"相続する人・共有者（一緒に持っている人）の全員。もめていれば弁護士"},"rikon":{"t":"名義・ローン・住む人・売る気持ちを確かめる","w":"登記の名義と、ローンを払う人・保証している人が違うことがあるからです。今住んでいる人と、全員が売る気かも確かめてください。お金の分け方は、ここでは決めずに弁護士に聞きましょう。","s":"名義の人だけで進めると、住んでいるもう一人が出ていかず、引き渡せないことがあります","x":"名義の入っている全員。ローンは金融機関、分け方やもめごとは弁護士"},"loan":{"t":"ローンの残高証明か返済予定表を用意する","w":"登記簿に載っている額は借りたときの額で、今の残りとは違うからです。どちらも、今いくら残っているかが分かる紙です。","s":"引渡しの日にお金が足りないと、担保が外せず、引き渡せません","x":"ローンを借りている金融機関"},"genchi":{"t":"家や土地を見て回り、写真に残す","w":"書類と違う所は、見ないと分からないからです。家なら中・外・前の道、マンションなら部屋・共用部・掲示板、土地なら四隅・前の道・高低差を撮っておきましょう。雨漏り、事故、近所との話も、この日に伝えてください。家や土地は、境界の印が全部あるかも、ご自分の目で見ます。1つでも無ければ、事情の「境界の印や確認書が見当たらない」を押してください。","s":"あとから不具合が出て、売る値段も、業者の買取の金額もやり直しになります","x":"会社が決まっていれば、一緒に回ってください。まだなら、先にご家族で写真を撮り、雨漏り・事故・近所との話を紙に書いておきましょう。会社が決まった日に、その紙を渡してください"},"shorui":{"t":"家にある書類を、全部出しておく","w":"無いものは、取り直すのに日数がかかるからです。権利証（持ち主の証しの書類）と、固定資産税の通知書。家や土地なら、測量図・建築確認の書類・直した記録も。マンションなら、間取り図・管理規約・使用細則も出してください。権利証は、しまってあるつもりでも、現物を見ておきましょう。","s":"契約の直前に「見つからない」と分かり、日程がずれます","x":"ご本人とご家族"},"kenri":{"t":"権利証の代わりの方法を、司法書士に聞く","w":"権利証は再発行されないからです。代金と引き換えに渡す売買では、司法書士の本人確認情報（本人だと司法書士が確かめた書類）を使うことが多いです。法務局の事前通知という方法は、売主が2週間以内（海外は4週間）に返さないと登記が通りません。お金を払ったあとに止まるおそれがあります。","s":"引渡しの日に名義を移せず、買主の銀行もお金を出せません","x":"司法書士。どちらを使うかは、買主の銀行にも聞いてもらってください"},"jusho":{"t":"住所・名前が変わった分の登記を頼む","w":"引渡しの登記までに要るからです。引っ越しや結婚で変わった記録をそろえてください。2026年4月1日からは、変わった日から2年以内に登記の申請をすることが義務になりました。その前に変わった人は、2028年3月31日までです。正当な理由なく怠ると、5万円以下の過料（決まりを守らないときに払うお金）の対象になります。","s":"何度も引っ越していると、つながる書類を集めるのに日数がかかります","x":"司法書士。住民票や戸籍の附票（住所の移り変わりの記録）は役所"},"furui":{"t":"古い担保や仮登記を、外せるかを聞く","w":"ローンを払い終わっていても、消す登記をしていないと記録が残るからです。仮登記は、あとの登記のための順番の予約のようなものです。相手の会社が無くなっていることもあります。","s":"契約したあとで外せないと分かり、引き渡せないことがあります","x":"司法書士。相手がいるなら金融機関など"},"hojin":{"t":"会社の中の決議が要るかを確かめる","w":"重要な財産を売るとき、取締役会のある会社なら取締役会の決議が要るからです。会社と取締役の売買は、株主総会（取締役会のある会社は取締役会）の承認が要ります。","s":"承認が無いと、あとから売買の効力を争われるおそれがあります","x":"会社の代表者。議事録は司法書士、建物の消費税は税理士"},"kaigai":{"t":"手付をもらう前に、税金と書類を聞く","w":"手付は、契約の日に買主が先に渡すお金です。売る人が海外に住んでいると、買主が代金から10.21%を差し引いて納める場合があるからです（個人が自分か親族の住まいに買い、1億円以下なら不要）。印鑑証明の代わりに、署名証明・在留証明も要ります。","s":"差し引かずに払うと、税金を納める義務だけが買主に残ります","x":"税金は税理士・税務署。書類は司法書士と、現地の日本大使館・領事館"},"yakusho":{"t":"道路・上下水・災害の区域を調べてもらう","w":"建て替えの見込みや、水道・下水のつながり方で、買う人も値段も変わるからです。用途地域（建ててよい建物の決まり）、水害ハザードマップでの位置、土砂災害の区域も見てもらいましょう。区域の外でも、安全と決まったわけではありません。","s":"あとで建て替えや工事の条件が分かり、値段の前提が崩れます","x":"不動産会社に頼んでください。元の窓口は、役所の建築指導・都市計画・上下水道"},"road":{"t":"前の道の扱いを、役所で聞いてもらう","w":"建て替えられるかどうかは、不動産会社では決められないからです。「道ではない」と言われたら、建て替えの例外（認定・許可）の可能性まで聞いてもらいましょう。書面が出ないときは、日付・課の名前・担当者・答えを書き残してもらってください。用途地域と上下水も同じ日に。","s":"建て替えられる前提で売ってしまい、あとで大きなもめごとになります","x":"不動産会社に頼んでください。窓口は役所の建築指導。道の幅は、現地で一番狭い所を測ります"},"kensa":{"t":"建てたときの記録を、役所で取ってもらう","w":"確認と検査の記録が残っているかを見るからです。取るのは、台帳記載事項証明と建築計画概要書です。検査済証（検査に合格した証し）が無くても、違法と決まったわけではありません。その紙を持って、買主のローンの見込みを銀行に聞いてもらいましょう。","s":"買主のローンが、契約のあとに止まることがあります","x":"不動産会社に頼んでください。窓口は役所の建築指導。決まりを超えているかを決めるのは、役所や建築士"},"kyutai":{"t":"耐震の診断・証明・工事の記録を探す","w":"1981年5月31日までに工事を始めた建物は、耐震診断を受けていれば、その中身を重要事項説明（契約前の大事な説明）に書くからです。買主の住宅ローン控除は別の線引きで、1982年より前の建物は、証明などが要ります。","s":"買主が「控除に間に合わない」と、引渡しのあとで気づきます","x":"家の書類を見てください。工事を始めた日は役所、証明が取れるかは建築士"},"akiya":{"t":"空き家の税の特例を、先に税理士に聞く","w":"分け方・壊す・貸す・登記を変えることで、使えなくなったり、控除の上限が変わったりすることがあるからです。相続した家なら、誰が継ぐかを決める前に聞いてください。売る期限と、値段の上限もあります。亡くなった日・建てた年・登記の形・住んでいた人・受け取る人数を書いて持っていきましょう。","s":"あとで使えないと分かると、売り方の前提が崩れます","x":"税理士。使えるかを決めるのは税務署"},"miuchi":{"t":"値段を決める前に、身内の売買の税金を聞く","w":"値段が著しく安いと、買った側が贈与を受けたとみなされる可能性があるからです。売る側は、親子や夫婦に売ると、自宅の3,000万円控除が使えません。生計が一緒の親族から買うと、住宅ローン控除も使えません。","s":"値段を決めて登記したあとで、思っていない税金の話になります","x":"税理士。身内の売買にお金を貸すかは金融機関"},"dead":{"t":"相続登記の段取りを、司法書士と決める","w":"登記が終わるのを待つ間も、できることがあります。放棄したい人がいないと分かっていれば、調べもの・お金・売り方の話は進められます。ただし、買主へ名義を移す前に、亡くなった方の名義を、継ぐ人の名義に変えておく必要があります（相続登記）。業者に買い取ってもらうときも同じです。相続する人が何人かいれば、誰が継ぐかを先に決めましょう。急ぐときは、売り出しまで並行する形もあります。そのときは、全員の気持ちを書面でそろえ、司法書士と先に組んでください。相続登記には期限もあります。原則、相続で自分のものになったと知った日から3年以内です。正当な理由なく遅れると、10万円以下の過料（罰のお金）になることがあります。","s":"買主が決まっても、名義を移せません。契約のあとで一人の気が変わると、契約違反の話になります","x":"司法書士。分け方でもめたら弁護士"},"chosei":{"t":"壊す前・直す前に、役所で扱いを聞く","w":"市街化調整区域（家を建てることが原則おさえられている区域）では、壊すと、建て替えの道を失うことがあるからです。","s":"買える人が減り、値段の前提も変わります","x":"市区町村・府県の開発許可の窓口。不動産会社に一緒に聞いてもらってください"},"nouchi":{"t":"農地の売り方を、農業委員会に聞く","w":"農地のまま売るなら、市街化区域（街にしていく区域）でも許可が要るからです。家や駐車場にするなら許可、市街化区域なら先に届出です。登記が宅地でも、畑に使っていれば対象になります。","s":"許可が無いと、持ち主が変わりません。契約は「許可・届出が済んだら」の条件つきにします","x":"市区町村の農業委員会。書類は行政書士"},"keikaku":{"t":"計画や区域で、何が制限されるかを聞く","w":"建てられる大きさや、工事の前の調べ・届出が変わるからです。","s":"買主が建てる段になって、工事が何か月も遅れることがあります","x":"役所の都市計画課・文化財の窓口。区画整理は、その事業をしている所にも。不動産会社に頼む形もあります"},"gake":{"t":"擁壁の高さと、検査の記録を見てもらう","w":"擁壁は、がけや盛り土を支える壁です。古いものは、記録が無いことがあるからです。大阪市は2025年4月1日から全域が盛土規制法の区域で、持ち主には安全に保つ努力義務があります。ほかの市は、市ごとに確かめてください。土砂災害の区域も同じ日に見ましょう。","s":"建て替えのとき、擁壁の作り直しが要ると分かり、値段が崩れます","x":"役所の窓口。不動産会社に頼んでください。安全かどうかは建築士"},"shido":{"t":"私道の持分と、承諾の書面を探す","w":"私道は、個人や会社が持っている道です。通る・掘るときの承諾書を、銀行や工事会社が求めることがあるからです。水道やガスなどの管については、法律に「先に知らせて、損害の一番少ない方法で、償金を払って通せる」という定めがあります。ただ、承諾書なしで工事できるかは別の話です。水道管の通り道も、水道の図面で見てもらいましょう。","s":"買主のローンや工事が、隣の一言で止まることがあります","x":"まず家の書類。持分は法務局、水道管は水道の窓口。承諾は私道の持ち主"},"ido":{"t":"下水と、埋まっている物を調べる","w":"役所の台帳と現地が違うことがあるからです。浄化槽（家の汚れた水をきれいにする設備）の使用をやめたら、30日以内の届出があります。井戸は、埋めるか残すかを会社と相談して決めてください。","s":"買主が工事を始めてから見つかり、費用の押し付け合いになります","x":"下水道の窓口。昔のことは、ご家族に聞いてください"},"lease":{"t":"借地の契約書を出し、地主への話し方を決める","w":"売るのは建物と、土地を借りる権利だからです。地主の承諾を、いつ、誰がもらいに行くかを、不動産会社と決めてください。","s":"承諾がないまま譲ると、借地の契約を解除されるおそれがあります","x":"地主。断られたら弁護士"},"naga":{"t":"長屋の、隣とのつながりを見る","w":"売れるか、切り離せるか、建て替えられるかは、それぞれ別の話だからです。境の壁・屋根・雨樋・基礎を写真に残しましょう。","s":"「普通の一戸建て」として売り出すと、説明も買主のローンもやり直しになります","x":"不動産会社と一緒に見てください。くわしくは建築士・土地家屋調査士"},"mito":{"t":"登記の面積と、税金の紙の面積を比べる","w":"増築や車庫が登記されていないと、ここに差が出るからです。税金の紙は、毎年春ごろ届く固定資産税の課税明細です。差があれば、誰がいつ登記するかも決めておきましょう。","s":"買主のローンが、引渡しの前に止まることがあります","x":"土地家屋調査士（土地や建物を測って登記する専門家）"},"edge":{"t":"境界の印を、自分の目で全部探す","w":"「全部あるはず」と思っていても、あとで食い違うことがあるからです。無い所は「探したが無かった」と書いておきましょう。長屋で隣とつながっている側は、登記と図面で見ます。","s":"契約の前になって測量が要ると分かり、日程がずれます","x":"不動産会社の人と一緒に。印が無ければ土地家屋調査士"},"bun":{"t":"分けた両方が、道と広さに合うかを聞く","w":"片方が、家を建てられない土地になることがあるからです。境界が決まらないと、分ける登記もできません。","s":"契約したのに分けられず、引き渡せません","x":"土地家屋調査士。条件は役所の建築指導の窓口"},"over":{"t":"家の外を一周して、上も見る","w":"屋根・雨樋・枝・室外機のはみ出しは、下だけ見ていると気づかないからです。隣へ出ているもの、隣から入っているものの両方を写真に撮りましょう。","s":"引渡しのあとに見つかると、買主とのもめごとになります","x":"いつからかをご家族に聞いて、不動産会社に伝えてください"},"jiko":{"t":"亡くなった方のことを、値段の話より先に伝える","w":"おつらいことを伺う段です。老衰や病気などの自然死や、家の中の転倒などの事故は、原則として、買主に告げなくてよいとされています。ただし、特殊清掃（専門の業者による清掃）や大規模な工事をした場合、広く知られた件、買主から聞かれた場合は告げます。自ら命を絶たれた場合や、事件で亡くなった場合は、清掃の有無に関係なく、告げる前提で進めます。売買に「3年たてばよい」という決まりはありません。<br>どれに当たるか、買主に告げるかは、ご自分だけで決めないでください。会社には、どんな亡くなり方でも話してください。伝えるのは、時期・場所・清掃をしたかどうかです。くわしい様子まで話さなくて大丈夫です。","s":"買主があとから知ると、契約をやめる話や、お金を請求される話になることがあります。ご家族がもう一度、つらい説明をすることにもなりかねません","x":"不動産会社。迷ったら弁護士。書面に、お名前や詳しい様子は書きません"},"kinjo":{"t":"誰と・何で・今も続くかを、書いておく","w":"近所とのことは、人が亡くなった話とは別で、年数で消える決まりが無いからです。「小さいことだから」と決めずに、そのまま会社に伝えてください。","s":"引渡しのあとに「知っていて黙っていた」と言われます","x":"ご本人とご家族で思い出して、不動産会社へ"},"amamori":{"t":"直して売るか、そのまま告げて売るかを決める","w":"雨漏りなどの場所と時期を、先に書き出してください。そのまま売るなら、告知書（知っていることを書く紙）と重要事項説明の両方に載せるからです。知っていることは、会社に全部伝えましょう。会社も、知っていて黙ると法律の違反になります。","s":"「引渡しのあとは責任を負わない」という約束があっても、黙っていたことの責任は残ります","x":"不動産会社。直す費用は工事会社、傷みの見立ては建築士"},"keizoku":{"t":"ガスや太陽光などの契約書を集める","w":"リースや貸与の設備は、自分の物になっていないことがあるからです。残りの支払いと、名義の変え方を聞いてください。外して売るか、買主に引き継ぐかは、売り出す前に決めましょう。","s":"契約のあとで、違約金や残りの支払いが出てきます","x":"ガス会社・太陽光の会社・警備会社など"},"rent":{"t":"賃貸の契約書・家賃・敷金を確かめる","w":"人が住んだまま売るのか、空けてから売るのかで、買う人が変わるからです。家主の都合だけでは、出てもらえるとは限りません。預かっている敷金の額も見ておきましょう。","s":"「空けて渡す」と約束したあと、明け渡しが進まず止まることがあります","x":"手元の契約書と、管理会社。立ち退きの話は弁護士"},"chichu":{"t":"前に何が建っていたかを思い出しておく","w":"土の中に、古い基礎・浄化槽・井戸が残っていることがあるからです。心当たりは書いておきましょう。古い住宅地図や、閉じた登記簿（昔の建物の記録）も手がかりになります。","s":"買主が掘ってから見つかり、費用の話になります","x":"ご家族・ご近所・法務局"},"satei":{"t":"売れそうな値段の幅を、根拠つきで聞く","w":"ここまで調べたことを入れないと、根拠のない数字になるからです。近くの取引の例を見せてもらいましょう。業者に買い取ってもらう値段は、買取業者に書面で出してもらってください。","s":"高い数字だけが頭に残り、あとで値段を見直しにくくなります","x":"不動産会社。買取は買取業者"},"short":{"t":"残っているローンと、売れそうな値段を並べる","w":"足りないなら、売り方より先に銀行の話になるからです。足りない分を自分のお金で埋めるか、住み替えのローンか、銀行の同意を得て売るか。どれにするかで、次に会う相手が変わります。足りないかもしれないことは、会社にも先に話してください。","s":"買主が決まっても、担保が外せず引き渡せません","x":"金融機関。返済が遅れる前に相談してください"},"sumikae":{"t":"先に売るか、先に買うかを決める","w":"先に買うと、ローンが重なる月が出るからです。先に売ると、仮の住まいが要ることがあります。残っているローンと、売れそうな値段を並べてから選びましょう。","s":"新しい家の契約が先に進み、今の家を安く急いで売ることになります","x":"選ぶのはご本人とご家族。重なる月の返済は金融機関"},"demo":{"t":"壊すかを決める前に、3つの数字を取る","w":"壊したあとに、家は戻せないからです。3つは、土地の固定資産税がどうなるか、解体費、石綿（昔の建材のアスベスト）の調査と除去の費用です。解体の補助は、業者と契約する前に窓口で聞いてください。","s":"先に解体の契約をすると、補助を受けられないことがあります","x":"市区町村の固定資産税・補助の窓口、解体業者"},"cut":{"t":"切り離す前に、隣に買ってもらう道を考える","w":"隣が買えば、切り離しが要らなくなる可能性があるからです。切り離すなら、建築士の確認と補修の約束をそろえて、持ち主から隣へ頼みに行きましょう。隣の同意は紙でもらってください。","s":"隣の同意が取れず、工事に入れません","x":"まず、ご家族で決めてください。建築士・工事会社、もめそうなら弁護士"},"cost":{"t":"引かれるお金を、全部並べてもらう","w":"売った代金からいろいろな費用が引かれて、手元に残る額が変わるからです。金額がまだ分からないものは「確認中」と書いてもらいましょう。","s":"引渡しの日に、聞いていないお金が出てくることがあります","x":"不動産会社に一覧を頼んでください。元の数字は、司法書士・金融機関・各業者の見積"},"exit":{"t":"売り方を並べて、ご家族で選ぶ","w":"仲介・買取・隣に声をかける・貸す・今は売らない。並べて見ないと、ほかの道に気づかないからです。向かない道も、理由を聞いて書いておきましょう。急ぐ、遠方、手間をかけられないなら、買取（業者が自分で買う形）を前のほうに置いて考えます。早い代わりに、値段は下がるのが一般的です。","s":"一つだけ聞いて決めると、あとで「ほかの道もあったのか」となります","x":"選ぶのはご本人とご家族。比べる材料は不動産会社"},"baikai":{"t":"契約の前に、手数料と売り方の説明を受ける","w":"媒介契約は、売る手伝いを不動産会社に頼む契約です。800万円以下の家や土地には、手数料の上限がふだんの計算より高くなる特例があります。使うには、先に説明を受けて、合意していることが必要だからです。問い合わせが無いときに、いつ・何を見直すかも、ここで決めておきましょう。契約したら、書面を受け取ってください。","s":"手数料の額を知らないまま、話が進んでしまいます","x":"頼む不動産会社"},"sokuryo":{"t":"測量をするか、しないで売るかを決める","w":"隣の人の立会いは、こちらの都合で日が決まらないからです。するなら、売り出す前に頼みましょう。しないなら、契約書にどう書くかまで決めておいてください。","s":"隣と日が合わず、引渡しに間に合わないことがあります","x":"不動産会社と相談して、土地家屋調査士へ"},"kokuchi":{"t":"知っていることを、告知書に書く","w":"告知書は、雨漏り・故障・近所のことなどを書く紙です。先に書くほうが、売る人を守るからです。家やマンションなら、付帯設備表（残す設備と、壊れているかの表）も書いてください。住んだことのない家なら「不明」もあります。その前に、書類や工事の跡を探してみましょう。","s":"責任を負わない約束（免責の特約）があっても、知りながら告げなかった事実の責任は免れません","x":"書くのは売主ご本人。用紙は不動産会社"},"shashin":{"t":"写真と広告の文を、出る前に見せてもらう","w":"広告は、媒介契約のあとに出るものだからです。持ち物・表札・車のナンバーが写っていないかを見てください。会社の立場（媒介など）が書いてあるかも見ておきましょう。マンションの面積は、登記（壁の内側）と広告（壁の中心）のどちらの数字かも確かめてください。","s":"載ってから「それは出さないで」となり、出し直しになります","x":"頼んでいる不動産会社"},"sumi":{"t":"見に来てよい曜日と、片付ける所を決める","w":"住みながらだと、断る日が続くほど、買う人が離れるからです。鍵・ペット・小さなお子さんの居場所も決めておきましょう。","s":"見たい人が来ても、予定が合わずに次の家へ行ってしまいます","x":"ご家族で決めて、不動産会社へ伝えてください"},"kanri":{"t":"管理会社の報告書と、規約を取ってもらう","w":"ペット・工事・駐車場の決まり、滞納、積立金の値上げや一時金、建て替えの話は、ここでしか分からないからです。滞納した管理費は、買った人にも、請求が行くことがあります。取るのは、重要事項調査報告書と規約・議事録です。会社は、売る人の依頼を受けてから、書面で頼みます。","s":"「ペット可と聞いた」「値上げは聞いていない」と、契約のあとにもめます","x":"不動産会社に頼んでください。出すのは管理会社・管理組合"},"rains":{"t":"レインズの登録証明書をもらったか確かめる","w":"レインズは、不動産会社どうしが物件の情報を見せ合う仕組みです。登録の期限が、専任は契約の日から7日以内、専属専任は5日以内（休業日を除く）と決まっているからです。何社にも頼める一般媒介に、登録の義務はありません。","s":"ほかの会社に情報が届いているか、分からないままになります","x":"頼んでいる不動産会社"},"houkoku":{"t":"問い合わせと内見の数を、報告してもらう","w":"専任は2週間に1回以上、専属専任は1週間に1回以上、報告する決まりだからです。断られた理由も聞きましょう。値段を見直す条件は、会社に頼む日に決めておくと、話がしやすくなります。","s":"何が起きているか分からないまま、急に値下げの話になります","x":"頼んでいる不動産会社"},"kaitsuke":{"t":"申込みは、安くても全部見せてもらう","w":"受けるかどうかを決めるのは、売る人だからです。金額・現金かローンか・事前審査（ローンの仮の審査）・手付・引渡しの希望を、並べて見せてもらいましょう。","s":"知らないうちに、申込みが断られていることがあります","x":"頼んでいる不動産会社。決めるのはご本人"},"oboe":{"t":"はみ出しの覚書を、契約の前に隣と交わす","w":"覚書は、決めたことを書いて、両方が署名する紙です。買主の銀行が、書面を求めることがあるからです。隣へは、不動産会社と話し方を決めてから行きましょう。","s":"買主のローンが下りず、引渡しが延びることがあります","x":"隣の持ち主。文面は司法書士・弁護士"},"nagabank":{"t":"長屋だと、買主の銀行へ先に伝えてもらう","w":"切り離しの承諾や覚書を、ローンの条件にする銀行があるからです。","s":"審査の終わりごろに条件が出て、契約の期限に間に合わないことがあります","x":"不動産会社から、買主と買主の銀行へ"},"setsumei":{"t":"やめるときの決まりを、契約の前に聞く","w":"手付、融資特約（ローンが通らなかったときの約束）、違約金の3つは、契約の日に初めて聞くと頭に入らないからです。いつまでなら、どうなるかを、日付で見せてもらいましょう。","s":"買主のローンが通らず白紙になったとき、「聞いていない」となります","x":"頼んでいる不動産会社"},"keiyaku":{"t":"決めたことが、契約書の案にあるか見る","w":"契約のあとでは、買主と話が合わなくなるからです。<br><b>どの家でも見る2つ</b><br>①不具合の責任を、いつまで・どこまで負うか<br>②許可や承諾が取れなかったときにどうするか<br><b>当てはまるものだけ見る</b><br>・土地：測量をするか。分ける登記を、いつまでに終えるか<br>・建物：告げた雨漏りなどの扱い。いつまでに誰が壊すか、地中から物が出たときの負担<br>・荷物：残す物と片付ける物。続いている契約を誰が引き継ぐか<br>・貸している家：空けて渡すか、住んだまま渡すか。敷金の引き継ぎ<br>・借地：地主の承諾が取れなかったとき<br>・農地、後見：許可や届出が済んだら効力が出ること<br>・日程：引渡しを待ってもらう日数<br>・売主が会社で買主が個人：責任なしの約束が、無効になることがある","s":"口約束のまま引渡しが近づき、負担の押し付け合いになります","x":"頼んでいる不動産会社。文面に迷えば弁護士"},"kisan":{"t":"固定資産税を、何日から分けるかを決める","w":"数え始めの日（起算日）は地域や会社で違い、契約書で決めるものだからです。空欄のまま進めないでください。","s":"引渡しの直前に、買主と計算が合わなくなります","x":"頼んでいる不動産会社を通して、買主側と"},"keiyakubi":{"t":"契約の日の持ち物を聞き、案を先に読む","w":"当日に印鑑や本人確認の書類が無いと、出直しになるからです。契約書の案は、前もってもらって、分からない所に印を付けておきましょう。","s":"その場で初めて読み、不安になって契約が流れることがあります","x":"頼んでいる不動産会社"},"re":{"t":"登記簿を取り直したか、契約の前に聞く","w":"最初に取ったあとで、中身が変わっていることがあるからです。契約の直前に取ったものを、見せてもらいましょう。","s":"差押えや名義の変化に、気づかないまま契約してしまいます","x":"頼んでいる不動産会社。取る所は法務局"},"jusetsu":{"t":"買主への説明が、契約の前に済むかを聞く","w":"重要事項説明は、物件と契約の大事な点を、宅建士（不動産取引の資格を持つ人）が買主へ話すものです。契約が成立するまでにする決まりだからです。売る人の本人確認もあるので、身分の分かる書類を用意してください。","s":"説明のないまま契約すると、不動産会社が法律の違反になります","x":"頼んでいる不動産会社"},"orosu":{"t":"契約したら、広告を下ろしたかすぐ確かめる","w":"売れた家の広告が出たままだと、おとり広告（実際には買えない家の広告）と見られるからです。レインズに登録した家は、売れたら遅れずに知らせる決まりもあります。そちらも済んだか聞きましょう。","s":"問い合わせが続きます。不動産会社が法律の違反を問われることもあります","x":"頼んでいる不動産会社"},"bunto":{"t":"分ける登記を、引渡しより前に終わらせる","w":"分けた土地の番号ができないと、買主の名義にできないからです。担保が付いていれば、その部分を外す話も銀行と進めてください。","s":"引渡しの日に、渡す土地がまだ登記の上で存在しないことになります","x":"土地家屋調査士・司法書士・金融機関"},"stuff":{"t":"家財と仏壇をどうするか、ご家族で決める","w":"相続を放棄するか考えている方がいるなら、まだ片付けないでください。放棄できなくなることがあります。片付けるときは、業者に任せる前に、引き出しを一度見てください。現金・通帳・権利書が残っていることがあります。家を壊すなら、その前に片付けを済ませましょう。","s":"引渡しの日に荷物が残り、鍵を渡せません","x":"ご家族・片付けの業者。仏壇はお寺へ"},"break":{"t":"壊すのは、2つの期限が過ぎてから","w":"先に壊すと、買主がいなくなったときに戻せないからです。2つは、融資特約（ローンが通らなかったときの約束）と、手付解除（手付のお金でやめること）の期限です。買主のローンの承認を書面で見て、手付でやめられる期限も過ぎるまで、壊さないでください。期限が契約書に無ければ、先に決めます。塀と境界は、壊す前に写真を撮りましょう。借りている人がいるなら、退去するまでは壊せません。","s":"買主が降りると、解体費を払った更地だけが残ります","x":"不動産会社に期限を確かめてから、解体業者へ。壊したら1か月以内に、建物がなくなった登記（滅失登記）をします"},"massho":{"t":"ローンの一括返済の日を、銀行と合わせる","w":"申込みの期限が、銀行ごとに違うからです。担保を外す日取りも、司法書士と合わせてもらいましょう。","s":"書類がそろわず、引渡しの日を動かすことになります","x":"借りている金融機関・司法書士"},"sorou":{"t":"引渡しの1週間前に、書類を並べて見る","w":"権利証・印鑑証明（作成から3か月以内）・実印・鍵・設備の説明書。1つ足りないだけで、その日は終わらないからです。","s":"買主も銀行も集まった部屋で、名義を移す登記ができません","x":"ご家族で確かめて、足りなければ司法書士へ"},"hikkoshi":{"t":"引っ越す日を、引渡しの日より前に置く","w":"引渡しの当日は、書類とお金で半日かかることがあるからです。電気・ガス・水道も、引渡しの日に合わせて前もって申し込んでください。","s":"同じ日に重なり、荷物を積んだまま待つことになります","x":"ご家族・引越し会社"},"last":{"t":"引渡しの前に、もう一度見に行く","w":"「全部片付いた」と思っていても、見るまで分からないからです。","s":"引渡しのあとで、話が違うと言われます","x":"ご自分の目で。不動産会社の人にも一緒に見てもらってください"},"sai":{"t":"引渡しの直前に、登記簿をもう一度見てもらう","w":"契約のあとに、差押えや担保が入ることがあるからです。司法書士がいつ見るかも聞いておきましょう。","s":"差押えに気づかず、お金が動いてしまいます","x":"司法書士・不動産会社。取る所は法務局"},"kessai":{"t":"当日は、書類の確認 → お金 → 鍵の順で","w":"司法書士が「登記できます」と言ってから、お金を動かすものだからです。お金が入る前に、鍵を渡さないでください。","s":"先に鍵を渡すと、お金が入らなかったときに戻せません","x":"司法書士・買主の金融機関"},"hoken":{"t":"火災保険は、引渡しが済んでから解約する","w":"引渡しの前に火事があれば、困るのは売る人だからです。","s":"先に解約すると、間の数日に何かあっても備えがありません","x":"入っている保険会社"},"shinkoku":{"t":"翌年の確定申告の準備をしておく","w":"3,000万円控除などは、税金がゼロになる人も申告が要るからです。買ったときの契約書と、かかった費用の領収書を取っておいてください。","s":"使えたはずの控除が、申告しないまま過ぎてしまいます","x":"税理士・税務署"},"tsuchi":{"t":"引渡しのあと、家主が変わった知らせを出す","w":"新しい家主が「貸主です」と言えるのは、名義を移したあとだからです。家賃の振込先は、売主と買主の連名で知らせましょう。滞納と保証会社の扱いは、契約の前に決めておいてください。","s":"家賃が前の家主に振り込まれ、催促のもめごとになります","x":"借りている人・管理会社・保証会社。文面は不動産会社に相談してください"},"kumiai":{"t":"管理組合へ、持ち主が変わった届けを出す","w":"管理費の引き落としと、総会の知らせの宛先が変わるからです。","s":"売ったあとも、ご自分の口座から引かれ続けます","x":"管理会社・管理組合"},"t_hankyo":{"l":"問い合わせも内見も無い","stop":"すぐに値下げを決めないでください。まず、広告が出ているかを見ましょう","n":["ネットの広告を、買う人の目で開く。写真の順番・間取り図・説明文・抜けを見る。レインズ（会社どうしの仕組み）に載っているかも聞く","見られた数と、問い合わせの数を出してもらう。見られていないのか、見られて選ばれていないのかを分ける","同じ条件で今出ている家と、並べて見る","数字を見て、会社と話す。頼んだ日に決めた「見直す条件」に戻る"],"x":"頼んでいる不動産会社","ng":"「そのうち決まる」と、理由を聞かずに待つ"},"t_naiken":{"l":"見に来る人はいるのに決まらない","stop":"「縁が無かった」で終わらせないでください","n":["買わなかった理由を、1つだけ聞いてもらう","同じ理由が続くなら、値段か、直す所か、伝え方かに分ける","気になる所は、先に調べて書面にし、見に来た人に見せる","下げるなら、小刻みにしない。いつ・いくらを会社と決める"],"x":"頼んでいる不動産会社から、見に来た人の担当へ","ng":"断られた理由を、聞かないままにする"},"t_nesage":{"l":"大きな値下げの申込みが来た","stop":"その場で断らないでください","n":["なぜその金額かを、買主側に聞いてもらう","その金額でなければ買わないのかを聞いてもらう","現金かローンか、引渡しの日も並べて見る","受けるか、返す金額を言うか、待つかを、ご自分で決める"],"x":"頼んでいる不動産会社。決めるのはご本人","ng":"「失礼な金額だ」と、中身を見ずに断る"},"t_futatsu":{"l":"申込みが2件重なった","stop":"どちらにも約束しないでください。どちらも、まだ断らないでください","n":["届いた日時と中身を、そのまま見せてもらう","金額・ローン・手付・引渡しを並べる","決め方をご自分で選び、会社に書面で伝える","選ばなかった方へ、早く、同じ言い方で返事をしてもらう"],"x":"頼んでいる不動産会社。決めるのはご本人","ng":"無い申込みを「ある」と言う"},"t_kikan":{"l":"不動産会社との契約が切れる・やめたい","stop":"返事をする前に、媒介契約（売る手伝いを頼んだ契約）の書面を出してください","n":["終わる日と、約款（細かい決まり）を見る。専任は、売主から申し出が無ければ更新されない","続けるなら、期間が切れる前に、書面で申し出る","終わるなら、広告とレインズを下ろしてもらったかを確かめる","途中でやめるときの費用は、契約書の約款で確かめる"],"x":"頼んでいる不動産会社。もめたら宅建協会・弁護士","ng":"「自動で更新される」と思って、そのままにする"},"t_kawaru":{"l":"売る気が変わった・きょうだいが反対し始めた","stop":"契約の話を、止めてもらってください","n":["契約の前か、後かを確かめる","前なら、全員の気持ちを聞き直す。理由は、値段か、思い出か、お金の分け方か。全員の気持ちがそろうまで、契約しない","後なら、手付解除（手付のお金でやめること）か違約の話になる。契約書を持って、その日のうちに弁護士へ","買主側へ何を伝えるかは、契約の前なら会社と、後なら弁護士と決めてから。「もう売りません」と先に言わない。ただし、聞かれて、うそは言わない"],"x":"共有者・相続する人の全員。契約の後は弁護士","ng":"「今ならやめられる」と、契約書を見ずに決める"},"t_yushi":{"l":"買主のローンが通らない・期限が迫っている","stop":"契約書を出して、期限の日付を見てください","n":["今どうなっているかを、その日のうちに会社から知らせてもらう","融資特約（ローンが通らなかったときの約束）の、最後の一文を読む。「解除できる」なら、期限までに買主の「解除します」が、こちらへ届くこと。書面でもらう。「解除となる」なら、承認が取れないまま期限が来ると、契約が終わるのが原則。途中で延長の話をしていると変わることがあるので、もめたら弁護士へ","特約に書いた銀行・借りる額・期限と、実際の申込みが合っているかを見てもらう。落ちた知らせは書面でもらう","延ばすなら、期限の前に、融資特約に書いてある期限を全部延ばす合意書を、売主と買主で交わす。決済の日も動くなら、同じ紙に書く。決済の日だけ延ばしても、融資特約まで延びたことにはならない","白紙なら、手付を返す段取りと、もう一度売り出す準備をする"],"x":"頼んでいる不動産会社から、買主側と金融機関へ。手付のことでもめたら弁護士","ng":"「もう少し待ちます」と、口だけで延ばす"},"t_tonari":{"l":"隣が立会い・はんこを断った","stop":"何度も押しかけないでください","n":["断られた理由を聞く。昔のもめごとか、費用か、意味が分からないのか","土地家屋調査士（土地を測る専門家）に、理由を伝えて相談する","測らずに売る形へ変えられるか、買主側と話してもらう","それでも決まらなければ、筆界特定。登記の線を示す制度で、誰の土地かは決まらない"],"x":"土地家屋調査士。どこまでが誰の土地かでもめたら弁護士","ng":"「はんこだけでいいので」と頼む"},"t_mitsuka":{"l":"雨漏りやはみ出しが、あとから見つかった","stop":"お金と鍵をまだ動かさず、今日のうちに不動産会社へ電話してください。約束した決済の日（残りのお金と鍵を渡す日）は、そのまま生きています。延ばすなら、ご自分だけで決めず、相手と書面にしてからです","n":["写真を撮り、見つけた日と場所を書く","契約書の決済の日を見て、その日のうちに会社から買主側へ知らせてもらう。隠さない","契約書の、不具合の所と特約を読む","直す・値引き・日を延ばすを、書面で決める","決済の日までに書面がまとまらなければ、進める・止めるを決める前に弁護士へ"],"x":"頼んでいる不動産会社。文面は弁護士","ng":"引渡しまで黙っておく"},"t_nakunaru":{"l":"契約のあとに、売主が亡くなった","stop":"お金と家財には、触らないでください","n":["契約は、原則、相続する人に引き継がれる","相続する人を、戸籍で確かめる","放棄（何も受け継がないこと）を考える人がいれば、手付にも家財にも触らず弁護士へ","登記の順番と、引渡しの日を組み直す"],"x":"司法書士・弁護士。不動産会社から買主側へも、早く知らせてもらってください","ng":"「亡くなったから契約は白紙だ」と決めてしまう"},"t_teitsuke":{"l":"どちらかが「やめたい」と言い出した","stop":"その場で「いいですよ」と答えないでください","n":["契約書で、手付解除（手付のお金でやめること）の期限を見る","買主からなら手付を放棄する。売主からなら、手付の倍の額を実際に差し出す","相手が履行（約束の実行）に取りかかったあとは、手付ではやめられない。期限を過ぎていれば違約の話になる","「もう取りかかっている」かどうかでもめたら、弁護士へ"],"x":"頼んでいる不動産会社・弁護士","ng":"「手付を返せば終わり」と思って進める"},"t_kowareta":{"l":"引渡しの前に、台風・火事・凍結で壊れた","stop":"お金と鍵をまだ動かさず、今日のうちに不動産会社へ電話してください。火災保険は切らないでください。約束した決済の日（残りのお金と鍵を渡す日）は、そのまま生きています。延ばすなら、ご自分だけで決めず、相手と書面にしてからです","n":["写真を残す","入っている保険会社へ連絡する","会社から、買主側へ知らせてもらう","契約書の「引渡し前の滅失・損傷」の所を見て、直して渡すか、解除かを話す","決済の日までにまとまらなければ、弁護士へ"],"x":"保険会社・頼んでいる不動産会社。もめたら弁護士","ng":"「保険で出るだろう」と、確かめずに約束する"},"t_saki":{"l":"買主が、先に鍵がほしい・工事を始めたいと言う","stop":"原則、受けないでください","n":["なぜ急ぐのかを聞いてもらう。引越しか、工事の都合か","寸法を測るだけなら、立ち会って開ける","受けるなら、火災保険、けが、契約が無くなったときの戻し方まで書面にする","名義を先に変えたいという話なら、銀行・司法書士・税理士へ先に聞いてもらう"],"x":"決めるのはご本人。文面は弁護士","ng":"「少しだけなら」と鍵を渡す"},"t_ma":{"l":"引渡しの日に間に合わない","stop":"口約束で延ばさないでください","n":["引渡しの日に響くことを、その日のうちに会社から相手側へ知らせてもらう","何が、いつそろうかを確かめる","買主のローンの承認が、いつまで有効かを聞いてもらう","ご自分のローンの返済日と、次の家の予定を見る","全部が合う日で、合意書を交わす"],"x":"頼んでいる不動産会社・司法書士・両方の金融機関","ng":"「数日なら大丈夫」と、そのままにする"},"t_sashi":{"l":"登記を取り直したら、差押えが入っていた","stop":"引渡しを止めてください。お金を動かさないでください","n":["いつ・誰が入れたかを、登記簿で見る","引渡しの日に響くことを、その日のうちに会社から相手側へ知らせてもらう","滞納などの心当たりを、隠さず会社に話す","差し押さえた相手に、外す条件を聞く","買主の銀行へ、引渡しの日をどうするかを相談してもらう","引渡しの日までに外れる見込みが無ければ、進める・止めるを決める前に弁護士へ"],"x":"司法書士・差し押さえた役所や債権者（お金を返してもらう側）・弁護士","ng":"「売ったお金で払えば済む」と、先に言ってしまう"},"t_nokori":{"l":"荷物が残っている・設備が壊れた、無くなった","stop":"お金と鍵をまだ動かさず、今日のうちに不動産会社へ電話してください。約束した決済の日（残りのお金と鍵を渡す日）は、そのまま生きています。延ばすなら、ご自分だけで決めず、相手と書面にしてからです","n":["付帯設備表（残す設備の表）と見比べて、写真を撮る","契約書の決済の日を見て、その日のうちに会社から買主側へ知らせてもらう。隠さない","片付ける日・直す費用・日を延ばすかを、書面で決める","書面ができてから、鍵とお金","決済の日までに書面がまとまらなければ、進める・止めるを決める前に弁護士へ"],"x":"頼んでいる不動産会社から、買主側へ","ng":"「あとで片付けます」と、口だけで済ませる"},"t_chichu":{"l":"壊したら、地中から物が出た","stop":"工事を止めてもらってください。埋め戻さないでください","n":["写真・場所・量を残す","契約書の、費用の負担の所を見る","会社から、買主側にも知らせてもらう","費用の見積を取り、誰が持つかを書面で決めてから片付ける"],"x":"解体業者・頼んでいる不動産会社","ng":"先に片付けて、あとから費用を請求する"},"t_denai":{"l":"借りている人が、出てくれない","stop":"追い出さないでください。鍵を替えないでください。荷物を出さないでください","n":["空けて渡す約束をしているか、契約書を見る","引渡しの日に響くことを、その日のうちに会社から相手側へ知らせてもらう","家主から断るには正当な理由が要り、立退料だけでは決まらない","住んだまま売る形へ変えられるかを、会社と考える","話し合いは弁護士に頼む"],"x":"弁護士","ng":"買主に、空けて渡せる日を約束する"},"t_ato":{"l":"引渡しのあとに、不具合の連絡が来た","stop":"「責任は負わない約束だから」と、話を切らないでください","n":["水漏れ・ガス・電気の危険があれば、すぐ止めてもらう","いつ・どこが・どうなったかを聞き、写真をもらう","契約書の期間と、告知書（知っていることを書いた紙）を見る","前から知っていたことかどうかを、会社にそのまま話す","工事会社に原因を見てもらう。責任の話は弁護士へ"],"x":"頼んでいた不動産会社・工事会社・弁護士","ng":"「もう終わった話だ」と、返事をしない"},"b_kiku":{"t":"買う理由と「いつまでに」を紙に書く","w":"予算から入ると、理由を話す機会が消えるからです。住む家なら、誰が住むか。貸すための物件なら、何年持つか。理由が分かると、条件の順番が決まります。","s":"何軒も見てから「やっぱり実家の近くで」と、振り出しに戻ることがあります","x":"ご本人とご家族で話してください。不動産会社がまだ決まっていなくても、ここは進められます"},"b_dare":{"t":"最後に決めるのは誰かを、話しておく","w":"親御さんや配偶者の意見が、申込みの直前に出てくることがあるからです。お金を出す人にも、早めに話しておきましょう。","s":"申込みのあとにご家族が反対し、止まることがあります","x":"ご家族・お金を出す人"},"b_ima":{"t":"今の住まいを、いつ出るかを確かめる","w":"借りている家なら退去を知らせる時期、持ち家なら売る順番の話になるからです。","s":"家賃とローンが、思っていない月まで重なることがあります","x":"借りている家は、賃貸の契約書と管理会社。持ち家は不動産会社"},"b_tasha":{"t":"ほかの会社で見た家を、先に伝える","w":"その家のことは、見せてくれた会社に聞くものだからです。どの家を、どの会社で見たかを書いておきましょう。","s":"会社どうしのもめごとに、巻き込まれることがあります","x":"不動産会社に伝えてください。その家のことは、見せてくれた会社へ"},"b_uru":{"t":"今の家のローンと、売れそうな値段を並べる","w":"先に売るか、先に買うかが、これで決まるからです。申込みより先にしましょう。今の家が売れなかったときに白紙に戻す約束を入れるかも、ここで考えてください。","s":"買う契約だけが先に進み、今の家が売れずに行き詰まります","x":"金融機関。値段の幅は、近くの取引の例で不動産会社に出してもらってください"},"b_nokosu":{"t":"手元に残すお金を、頭金より先に決める","w":"引越し・家具・病気・失業に備えるお金だからです。残す額を引いてから、頭金と諸費用（手数料・登記・保険など）に使う額を出しましょう。","s":"入居してすぐ、急な出費で返済が苦しくなることがあります","x":"ご本人とご家族で決めてください"},"b_atama":{"t":"諸費用のローンと、手付の額を先に聞く","w":"頭金が無くても、契約の日に手付（売主へ先に渡すお金）は要るからです。不動産会社が手付を貸したり、分けて受け取ったりするのは違反になります。","s":"申込みは通ったのに、契約の日のお金が無いことになります","x":"諸費用のローンは金融機関。手付の額は、不動産会社から売主側へ聞いてもらってください"},"b_kari":{"t":"今ある借入れを、全部書き出す","w":"車・カード・スマホの分割・奨学金も、審査で見られるからです。残りの額と、毎月の返済を、本当の数字で書いてください。","s":"書いていない借入れが審査で見つかり、信用を落とします","x":"ご本人。信用情報（借りた・返したの記録）は、本人が自分で取り寄せられます"},"b_kariire":{"t":"先に返すか、残すかを、銀行に聞く","w":"先に返すと、手元のお金が減るからです。どちらがよいかは銀行ごとに違います。借入れは、申込書に全部書いてください。","s":"あわてて返して、手付や諸費用が足りなくなることがあります","x":"金融機関"},"b_kenkou":{"t":"ローンの保険のことを、先に銀行へ相談する","w":"多くの住宅ローンは、団体信用生命保険（借りた人に万一のことがあったときの保険）に入ることが条件だからです。健康に不安があれば、申込みの前に相談しておきましょう。告知は、ご本人が、ありのまま書いてください。誰かに「書かなくていい」と言われても、そのまま書きましょう。貸すための物件のローンは、条件が違います。","s":"契約のあとで、保険に入れないと分かることがあります。告知が違うと、保険を解除され、ローンが残るおそれがあります","x":"金融機関。入れるかを決めるのは保険会社"},"b_jiei":{"t":"銀行に出す書類を、先に聞いてそろえる","w":"自営業なら何年分かの確定申告書、転職したばかりなら雇用の契約書などを求められることがあるからです。","s":"書類が間に合わず、ローンの期限を過ぎます","x":"金融機関"},"b_futari":{"t":"誰がいくら出すかを決めて、名義と合わせる","w":"出したお金と持分（一人ひとりの割合）がずれると、贈与になる可能性があるからです。一緒に借りる形も何通りかあり、万一のときに残るローンが変わります。","s":"登記のあとに、思っていない贈与の話になります","x":"借り方は金融機関、持分は司法書士・税理士"},"b_oya":{"t":"もらう前・契約の前に、贈与の税金を聞く","w":"今の法律では、住宅の資金の特例は2026年12月31日までの贈与が対象だからです。2027年からの分は、延長が法律で決まったかを、国税庁で確かめてから考えてください。もらった年の翌年3月15日までに、家を取得して、税務署への申告も要ります。間に合わないと使えないことがあるので、もらうのを急がず、先に聞いてください。","s":"もらう順番や時期を間違え、特例が使えないことがあります","x":"税理士・税務署"},"b_gaikoku":{"t":"在留の資格を伝え、扱う銀行を先に探す","w":"銀行ごとに条件が違うからです。","s":"家が決まってから、申し込める銀行が無いと分かることがあります","x":"金融機関"},"b_toushi":{"t":"貸すための物件だと、銀行に伝えて聞く","w":"住宅ローンは使わず、貸すための融資を聞いてください。住むと言って借りて人に貸すと、一括で返すよう求められるおそれがあるからです。「住むと言えば通る」と誰かに勧められても、断ってください。","s":"うその申込みをしたと見られます","x":"金融機関"},"b_tsuki":{"t":"毎月かかるお金と、払える額を決める","w":"固定資産税・修繕・火災保険も、毎月の支払いに乗ってくるからです。マンションなら、管理費・修繕積立金・駐車場もあります。ローンを使うなら、借りられる額より先に、毎月返せる額を決めましょう。","s":"買ったあとに、暮らしが苦しくなることがあります","x":"ご本人とご家族で決めてください。借りられる額は金融機関"},"b_jizen":{"t":"事前審査を、申込みの前に出しておく","w":"事前審査は、ローンの仮の審査です。通っていないと、売主が順番を待ってくれないことがあるからです。1つに絞らず、2つか3つ出しておきましょう。直して住むなら、工事の見積も一緒に出します。年収は、源泉徴収票を見て書いてください。通っても、まだ貸してもらえる約束にはなりません。","s":"気に入った家を、先に審査が通った人に取られることがあります","x":"金融機関"},"b_jouken":{"t":"ゆずれない条件を、3つまでに絞る","w":"全部を満たす家を待つと、決められなくなるからです。条件に順番を付けてみましょう。ご家族で違うときは、一人ずつ書き出してください。","s":"何軒見ても決まらず、半年たつことがあります","x":"ご本人とご家族"},"b_shiryo":{"t":"見に行く前に、登記・道路・災害の区域を聞く","w":"気に入ってから難しい点が出ると、冷静に決められないからです。水害・土砂の区域も、地図で一緒に見せてもらいましょう。区域の外でも、安全と決まったわけではありません。","s":"申込みのあとに「建て替えできない」と分かることがあります","x":"不動産会社に頼んでください。元は法務局・役所・ハザードマップ"},"b_kanri":{"t":"管理費・積立金・規約・議事録を先に見る","w":"値上げや一時金の予定、ペット・工事・駐車場の決まりは、部屋を見ても分からないからです。前の持ち主の滞納は、買った人にも、請求が来ることがあります。","s":"入居してから、値上げや「工事はできません」を知ることになります","x":"不動産会社に頼んで、管理会社から取ってもらってください"},"b_road":{"t":"建て替えは役所、ローンは銀行で聞く","w":"建て替えられるかと、銀行が貸すかは、別の話だからです。両方の返事が出るまで、申込みを急がないでください。","s":"買ったあとに、建て替えも、次に売ることも難しいと知ることがあります","x":"役所の建築指導の窓口・金融機関。不動産会社に聞いてもらう形もあります"},"b_naga":{"t":"隣とのつながりと、工事の約束を確かめる","w":"壁や屋根がつながっていると、建て替えや工事を、自分の家だけでは決められないことがあるからです。ローンが付くかも先に聞きましょう。","s":"直したくても、隣の同意が取れずに止まることがあります","x":"不動産会社から売主側へ。建築士・金融機関にも"},"b_lease":{"t":"地主の承諾・地代・残りの年数を聞く","w":"借地は、土地が借り物で、売る・建て替えるたびに承諾の話が出るからです。貸さない銀行もあります。","s":"契約のあとに、地主の承諾が取れずに止まることがあります","x":"不動産会社から売主側・地主へ。ローンは金融機関"},"b_chosei":{"t":"住んでよいか、建て替えてよいかを役所で聞く","w":"市街化調整区域（家を建てることが原則おさえられている区域）では、前の人に認められたことが、次の人にも認められるとは限らないからです。","s":"買ったのに、建て替えができないことがあります","x":"市区町村・府県の開発許可の窓口。不動産会社と一緒に聞いてください"},"b_kyoju":{"t":"いつ空くのか、借りている人がいるかを聞く","w":"借りている人がいる家は、買っても自分が住めるとは限らないからです。その人が住み続けるのかも聞いてください。","s":"引渡しの日が来ても、住めないことがあります","x":"不動産会社から売主側へ。立ち退きの話は弁護士"},"b_tate":{"t":"建てる会社と土地を見て、総額を出す","w":"地盤・水道や下水の引込み・高低差で、土地の値段のほかにお金がかかるからです。建てる会社が決まっている土地（建築条件付き）かどうかも見てください。土地のお金を先に払うローンの形も聞きましょう。","s":"土地を買ったあとで、建てるお金が足りなくなります","x":"建築会社・役所・金融機関"},"b_kyu":{"t":"耐震の証明が、引渡し前に取れるかを聞く","w":"住宅ローン控除（税金が軽くなる仕組み）は、家を取得する日の前に、証明や工事の申請が要ることがあるからです。引渡しのあとでは、間に合わないことがあります。","s":"使えると思っていた控除が、使えません","x":"建築士。使えるかは税務署"},"b_reno":{"t":"工事の見積を、申込みの前に取る","w":"工事のお金もローンに入れるなら、審査の前に見積が要るからです。抜けない壁や、マンションの規約で、できない工事もあります。","s":"買ってから、思っていた間取りにできないと分かります","x":"工事会社。抜いてよい壁かは建築士"},"b_genchi":{"t":"時間を変えて、2回見に行く","w":"昼と夜、晴れと雨で、明るさ・音・道の様子が違うからです。前の道と隣も見てください。まわりのことは、ご自分の目で確かめましょう。","s":"住んでから「夜はこんなに暗いのか」となります","x":"ご家族と、不動産会社の人と一緒に"},"b_kokuchi":{"t":"告知書と付帯設備表を、申込み前に見る","w":"告知書は売主が知っている不具合などの紙、付帯設備表は残る設備の表です。雨漏り・事故・残る設備は、売主しか知らないからです。まだ無ければ、出るのを待ってから決めましょう。","s":"「エアコンは付くと思っていた」が、引渡しの日に出ます","x":"不動産会社から売主側へ頼んでもらってください"},"b_gyosha":{"t":"売主が業者なら、契約書でこの5つを見る","w":"買う人が業者でないとき、買う人を守る決まりがあるからです。<br>①手付は、代金の2割まで<br>②手付などが一定の額を超えると、お金を守る手続き（保全）の後でないと、業者は受け取れない。「うちは保全が要る額ですか」と聞く<br>③不具合を知らせる期間は、引渡しから2年より短くできない<br>④新築の柱・基礎・雨漏りは、引渡しから10年<br>⑤事務所など以外で申し込んだときは、書面で説明を受けた日から数えて8日以内なら、書面でやめられる場合がある","s":"知らないまま、不利な約束に判を押してしまいます","x":"売主の業者。迷ったら宅建協会・行政の窓口"},"b_sougaku":{"t":"諸費用を全部入れた総額を、紙でもらう","w":"「買えるかどうか」は、全部の費用を見ないと分からないからです。まだ確かめていないものは「概算」と書いてもらい、何が出れば決まるかも聞きましょう。","s":"契約のあとで「こんなにかかるとは」となります","x":"不動産会社に一覧を頼んでください。元の数字は、司法書士・金融機関・保険会社の見積"},"b_baikai":{"t":"手数料の額と、払う時期を先に聞く","w":"買うときも、不動産会社と媒介契約（買う手伝いを頼む契約）を結び、書面を受け取るからです。本人確認も、ここで済ませましょう。800万円以下の家や土地では、合意すると、手数料の上限が高くなる特例があります。額を聞いてから決めてください。","s":"契約の直前に「手数料は聞いていない」となります","x":"頼んでいる不動産会社"},"b_kaitsuke":{"t":"申込書に、金額と希望を書く","w":"書くのは、金額・手付・ローン・引渡しの希望です。値下げを頼むなら、理由と、通らなかったときどうするかを先に決めておきましょう。申込みはまだ契約になりませんが、順番は重く見られるからです。","s":"返事を待つ間に、別の人に決まることがあります","x":"書くのはご本人。不動産会社から売主側へ"},"b_nissu":{"t":"本審査の日数を聞き、2つの期限を決める","w":"融資特約（ローンが通らなかったときの約束）には、期限が2つあることがあるからです。承認の期限は、銀行の返事をもらう日。解除の期限は、だめだったときに「やめます」と伝えられる最後の日です。同じ日だと、返事を聞いてから伝える時間がありません。銀行の日数より短い期限も、間に合いません。期限が1つだけの契約書なら、その日に何が起きるかを聞いてください。","s":"期限を過ぎてから審査に落ちると、手付が戻らないおそれがあります","x":"金融機関。期限は、不動産会社から売主側へ話してもらってください"},"b_an":{"t":"契約書と説明書の案を、前もってもらう","w":"契約の日に初めて読むと、分からないまま判を押してしまうからです。説明書は、重要事項説明書のことです。ローンを使うなら、融資特約の最後の一文が「解除できる」か「解除となる」かを、会社の人と読んでください。「解除できる」なら、期限までに、ご自分の「解除します」が売主へ届くことが要ります。書面で出しましょう。「解除となる」なら、承認が取れないまま期限が来ると、契約が終わるのが原則です。現金で買うときは、融資特約は付きません。道路・検査・災害の区域を、ご自分で確かめましょう。","s":"当日に疑問が出て、契約が流れることがあります","x":"頼んでいる不動産会社。文面に迷えば弁護士"},"b_jusetsu":{"t":"重要事項説明を、契約の前に受ける","w":"物件と契約の大事な点の説明です。契約が成立するまでに、宅建士（不動産取引の資格を持つ人）がする決まりだからです。納得できない所があれば、契約しないでください。","s":"大事な点を知らないまま、契約することになります","x":"説明する宅建士"},"b_re":{"t":"登記簿を取り直したか、契約の前に聞く","w":"最初に見たあとで、名義や担保が変わっていることがあるからです。契約の直前に取ったものを、見せてもらいましょう。","s":"売る権利のない人と契約したり、差押えに気づかなかったりします","x":"頼んでいる不動産会社から売主側へ。取る所は法務局"},"b_shinai":{"t":"引渡しまで「しないこと」を決めておく","w":"車・家電の分割・新しいカード・転職・退職で、ローンの承認がひっくり返ることがあるからです。するなら、先に銀行へ話してください。","s":"自分の都合で審査に落ちると、融資特約（白紙に戻す約束）が使えないことがあります","x":"ご本人とご家族。迷ったら金融機関"},"b_keiyaku":{"t":"やめられる期限を見て、契約する","w":"契約の日に、手付（先に渡すお金）を払うからです。手付の意味と、やめられる期限を、もう一度日付で確かめてからにしましょう。","s":"「気が変わったら返ってくる」と思ったまま、払ってしまいます","x":"頼んでいる不動産会社。売主と、売主側の会社も一緒です"},"b_honshin":{"t":"契約したら、すぐ本審査を出す","w":"本審査は、ローンの正式な審査です。契約書の期限は、審査の都合を待たないからです。足りない書類を、いつまでに出すかも決めておきましょう。","s":"ローンの承認が、期限に間に合いません","x":"金融機関"},"b_kinsho":{"t":"ローン契約の日と、金利が決まる日を聞く","w":"銀行の窓口は平日で、引渡しの日から逆に数えて予約が要るからです。金利は、お金を受け取る日の率になることが多く、申し込んだ日の率とは変わることがあります。","s":"引渡しの日に、お金が出ません","x":"金融機関"},"b_hoken":{"t":"火災保険を、引渡しの日から始める","w":"鍵を受け取った日から、家の心配は買った人のものになるからです。水害や地震を付けるかは、ご自分で選んでください。","s":"引渡しの夜に何かあっても、備えがありません","x":"保険会社"},"b_sorou":{"t":"引渡しの1週間前に、書類とお金を見る","w":"住民票・印鑑証明・実印・本人確認の書類・残りのお金。足りないと、当日が進まないからです。振込の1日の上限も見ておきましょう。","s":"当日にお金が動かせず、引渡しが延びます","x":"司法書士・金融機関"},"b_last":{"t":"残りのお金を払う前に、もう一度家を見る","w":"荷物・設備・約束した修理が、そのとおりかを見るからです。違う所があれば、払う前に会社へ伝えてください。","s":"払ったあとでは、言いにくく、直りにくいです","x":"不動産会社の人と一緒に"},"b_sai":{"t":"引渡しの直前に、登記簿をもう一度見てもらう","w":"契約のあとに、差押え（滞納などのために、家を自由に売れなくする登記）や担保が入ることがあるからです。司法書士がいつ見るかも聞いておきましょう。","s":"差押えに気づかず、お金が動いてしまいます","x":"司法書士・不動産会社。取る所は法務局"},"b_kessai":{"t":"当日は、書類の確認 → お金 → 鍵の順で","w":"司法書士が「登記できます」と言ってから、お金を動かすものだからです。その前に、お金を払わないでください。","s":"お金だけ先に出て、名義が移らないおそれがあります","x":"司法書士・金融機関"},"b_koujo":{"t":"住宅ローン控除の、最初の申告をする","w":"住宅ローン控除は、条件に合えば税金が軽くなる仕組みです。会社員でも、最初の1回は、入居した翌年に自分で確定申告が要るからです。家の性能・広さ・入居の年で、額も、使えるかも変わります。","s":"申告しないまま、何年も過ぎてしまいます","x":"使えるかは税務署・税理士"},"b_shutoku":{"t":"不動産取得税の分を、残しておく","w":"家や土地を手に入れた人に、あとから届く税金です。引渡しから何か月もたって届くことがあり、忘れたころに来るからです。軽くなって、かからない場合もあります。","s":"お金を使ってしまったあとに、納付書が届きます","x":"都道府県の税の窓口"},"b_fuguai":{"t":"不具合の連絡先と、期限を確かめておく","w":"契約書で、知らせる期間を短くしていることが多いからです。見つけたら、危ない所だけ止めて、写真を撮り、すぐ知らせてください。本格的な修理はそのあとです。","s":"先に直してしまい、何があったかを示せなくなります","x":"頼んだ不動産会社から売主へ"},"u_jizen":{"l":"事前審査が通らない","stop":"落ちたあとに、続けて何社も出さないでください","n":["理由を決めつけない。銀行は、理由を教えてくれないことが多い","信用情報（借りた・返したの記録）を、ご本人が自分で取り寄せる","借入れ・申し込む額・勤めの年数を、銀行の担当と見直す","家や土地の側に理由が無いかも聞く"],"x":"金融機関。信用情報はご本人","ng":"「カードのせいだ」と、確かめずに決める"},"u_saki":{"l":"ほかの人に、先に申込みを入れられた","stop":"あわてて金額を上げないでください","n":["2番手で受けてもらえるかを聞く","事前審査が通っていることを、売主に伝えてもらう","いくらまでなら後悔しないかを、ご自分で決める","同じ条件の、別の家も並べておく"],"x":"不動産会社から売主側へ","ng":"「今日決めないと取られる」と、急いで決める"},"u_nebiki":{"l":"値下げが通らない","stop":"同じ金額で、もう一度押さないでください","n":["その金額でなければ買わないのかを、ご家族で話す","金額のほかに、引渡しの日や残す設備で頼めるものを探す","売り出しの金額で買うか、見送るかを選ぶ"],"x":"決めるのはご本人。伝えるのは不動産会社","ng":"「もう少し粘れば下がる」と決めてかかる"},"u_kazoku":{"l":"家族が反対し始めた","stop":"説得しないでください","n":["何が心配かを、その人から聞く。お金か、場所か、家の傷みか","数字で答えられるものは、紙で見せる","一緒にもう一度、家を見に行く","決められなければ、いったん見送る"],"x":"反対しているご家族","ng":"「ほかのみんなは賛成だ」と押す"},"u_hantoshi":{"l":"半年たっても決まらない","stop":"新しい家を見に行くのを、いったん止めてください","n":["見た家を並べて、断った理由を書き出す","ゆずれないもの3つを、付け直す","予算・場所・広さの、どれを動かすかを選ぶ","買わない、借り続ける道も並べて見る"],"x":"ご家族で話して、不動産会社に伝えてください","ng":"「そろそろ決めないと」と、あせって決める"},"u_kiite":{"l":"重要事項説明で、聞いていない話が出た","stop":"判を押さないでください","n":["分からない所に印を付ける","書面で答えをもらう。役所のことは役所へ聞く","値段・工事・ローンに響くかを確かめる","納得できなければ、契約しない"],"x":"説明した宅建士・役所・金融機関","ng":"「みんなこれで契約している」と言われて、そのまま判を押す"},"u_honshin":{"l":"本審査で落ちた・減らされた","stop":"契約書を出して、期限の日付を見てください","n":["融資特約（ローンが通らなかったときの約束）の、最後の一文を読む。「解除できる」なら、期限までに、ご自分の「解除します」が売主へ届くようにする。あとで残るよう書面で。不動産会社に渡しただけで安心せず、売主に届いたかを聞く","「解除となる」なら、承認が取れないまま期限が来ると、契約が終わるのが原則。途中で延長の話をしていると変わることがあるので、もめたら弁護士へ","特約に書いた銀行・借りる額・期限と、実際の申込みが合っているかを見る。落ちた知らせは書面でもらう","減らされたときに特約が使えるかは、「全部または一部」とあるかを見る","別の銀行へ出すなら、期限の前に、融資特約に書いてある期限を全部延ばす合意書を交わす。決済の日も動くなら、同じ紙に書いてもらう"],"x":"金融機関・頼んでいる不動産会社。もめたら弁護士","ng":"「落ちたら必ず白紙になる」と思って待つ"},"u_yameru":{"l":"契約のあとに、買うのをやめたくなった","stop":"手付が返るか返らないかを、ご自分で決めつけないでください。今日、契約書を出して、まず「売主が不動産会社かどうか」を見ます","n":["売主が業者で、ご自分が業者でないなら、申込みをした場所と、やめられることの説明書をもらった日を、今日見る","その日から数えて8日以内なら、手付も戻る形でやめられる場合がある。説明書をもらっていなければ、8日が始まっていない可能性がある","やめるなら、電話だけで終わらせず、期限の中で書面を出す。引渡しを受けて全額払ったあとは、この方法ではやめられない。急いで宅建協会か弁護士へ","8日の方法が使えないときと、売主が個人のときは、ここから見る。契約書で、手付解除（手付のお金でやめること）の期限を見る","期限の中で、売主が履行（約束の実行）に取りかかっていなければ、手付を放棄してやめる形がある","過ぎていれば、違約の話になる","売主が業者なら、買主に不利な期限の約束は、無効になる可能性がある"],"x":"頼んでいる不動産会社・弁護士","ng":"「手付は戻ってくる」と思って進める"},"u_kuruma":{"l":"引渡しの前に、車を買った・転職した","stop":"黙ったまま、引渡しに進まないでください","n":["すぐ銀行へ言う","必要な書類を聞く","承認がどうなるか、返事を待つ","日が動きそうなら、会社から売主側へ早く知らせてもらう"],"x":"金融機関","ng":"「言わなければ分からない」と、そのままにする"},"u_genchi":{"l":"最後に見に行ったら、不具合や荷物が残っていた","stop":"お金と鍵をまだ動かさず、今日のうちに不動産会社へ電話してください。約束した決済の日（残りのお金を払い、鍵をもらう日）は、そのまま生きています。延ばすなら、ご自分だけで決めず、相手と書面にしてからです","n":["写真を撮り、付帯設備表（残る設備の表）と見比べる","契約書の決済の日を見て、その日のうちに会社から売主側へ知らせてもらう","直す・値引き・日を延ばすを、書面で決める","書面ができてから、残りのお金と鍵","決済の日までに書面がまとまらなければ、払う・止めるを決める前に弁護士へ"],"x":"頼んでいる不動産会社から売主側へ","ng":"「住んでから言おう」と、そのまま払う"},"u_ato":{"l":"引渡しのあとに、不具合が見つかった","stop":"水漏れ・ガス・電気の危険は、すぐ止めてください。本格的な修理は、まだしないでください","n":["水やガスの元栓を閉めるなど、応急の手当てをする。領収書を残す","写真・日付・場所を残す","契約書の期間を見る。民法は、知った時から1年以内に知らせる決まり。契約書で短くしたり、責任なしにしたりすることが多い","すぐ、書面で売主側へ知らせる","売主が知っていて黙っていた事は、責任を免れない。売主が業者なら、引渡しから2年より短い約束は無効"],"x":"頼んだ不動産会社・売主。もめたら弁護士","ng":"「責任なしの約束だから」と、聞く前にあきらめる"}};
+if(typeof module!=='undefined')module.exports={SELL_GROUPS:SELL_GROUPS,BUY_GROUPS:BUY_GROUPS,KINDS:KINDS,groups:groups,norm:norm,buildSteps:buildSteps,buildMix:buildMix,buildItems:buildItems,fee:fee,stamp:stamp,calc:calc,calcBuy:calcBuy,needBase:needBase,sellRoom:sellRoom,TROUBLES:TROUBLES,TALK:TALK,WORDS:WORDS,HOME:HOME,PH:PH};
+
+</script>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+var LINE={home:['https://lin.ee/8wVUuCW','TKグランクス']};
+var S,who='home',view=null,edit=null,at=null,opened={},phOpen={},started=false,tr=null;
+/* お客様用の選択肢の言い方 */
+var HL={proxy:'持ち主本人ではなく、家族が代わりに動いている',kaigai:'持ち主が海外に住んでいる',hojin:'会社の名義になっている',jisha:'不動産会社が、自分で買い取ると言っている',tasha:'もう、ほかの不動産会社に頼んでいる',many:'相続する人・持ち主が、2人以上いる',mi:'相続する人に、未成年や行方の分からない人がいる',over:'屋根や枝が、隣にはみ出していそう（隣からも）',jiko:'この家で亡くなった方がいる',b_tasha:'もう、ほかの不動産会社でも探している'};
+var HP={sell:['最初の日','売り方を決める前','不動産会社に頼む日','売り出してから契約まで','引渡しまで','引渡しのあと'],buy:PH.buy};
+function phs(){return (who==='home'?HP:PH)[S.mode]}
+/* お客様用にだけ足す段：会社がまだ決まっていない人のため */
+var KAISHA={sell:{id:'h_kaisha',ph:1,b:1,t:'相談する不動産会社に、声をかける',w:'ここから先は、役所の調べものや、値段の話に入るからです。何社かに相談して、値段の根拠を見せてくれるか、都合の悪いことも話してくれるかを見て決めましょう。相談だけなら、まだ契約はしなくて大丈夫です。もう契約した会社があるなら、ほかへ頼む前に、上の「もう、ほかの不動産会社に頼んでいる」を押してください。',s:'誰に調べものを頼むか決まらず、ここで止まります',x:'お近くの不動産会社。どこに頼むか迷ったら、LINEで聞いてください'},buy:{id:'h_kaisha',ph:2,b:1,t:'探してもらう不動産会社に、声をかける',w:'ここから先は、家を見せてもらい、調べものをしてもらうからです。良い所だけでなく、気になる所も話してくれるかを見て決めましょう。もう決まっていれば、この段は「済んだ」にしてください。',s:'見たい家があっても、誰に頼むか決まらず止まります',x:'お近くの不動産会社。どこに頼むか迷ったら、LINEで聞いてください'}};
+/* 重なりの注意の、お客様用の言い方 */
+function hm(t){return who==='home'?t.replace(/急ぐ約束を、買主にもしない。/,'買う人にも、急ぐ約束はしないでください。').replace(/債権者/g,'お金を貸している銀行や、差し押さえた役所など'):t}
+function lb(x){return who==='home'&&HL[x[0]]||x[1]}
+function blank(m){return {c:{mode:m},done:{},vals:m==='buy'?{price:null,base:null,loan:null,cash:null,keep:null,items:{}}:{price:[null,null],items:{}},sp:false,bf:false,ba:'',cn:''}}
+function fresh(){return {mode:null,sell:blank('sell'),buy:blank('buy')}}
+S=fresh();
+function cur(){return S[S.mode]}
+function esc(s){return String(s).replace(/[&<>"']/g,function(m){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]})}
+function track(){}
+function toast(t){$('toast').textContent=t;$('toast').classList.add('on');setTimeout(function(){$('toast').classList.remove('on')},2600)}
+function man(y){return (y<0?'−':'')+(Math.abs(y)/10000).toLocaleString('ja-JP',{maximumFractionDigits:2})+'万円'}
+function begin(){if(!started){started=true;track('order_start',{who:who,mode:S.mode})}}
+function save(){try{localStorage.setItem('tk_order_v1',JSON.stringify({who:who,S:S}))}catch(e){}}
+/* お客様用の言い方があれば、そちらを出す */
+function say(s){var h=who==='home'?HOME[s.id]:null,o={};for(var k in s)o[k]=s[k];if(h)for(k in h)o[k]=h[k];if(s.id==='touki'&&!norm(cur().c).naga)o.w=o.w.replace('③広さ。長屋なら、1戸ずつの登記か、1棟まるごとの共有か','③広さ');return o}
+/* いちばん上の一言。期限のある人には、期限を先に言う */
+function calm(nx){
+ var c=norm(cur().c),a=[];
+ if(nx.ph>=4)return ['','契約のあとは、日にちの約束があります。まず、契約書に書いてある期限を見てください。'];
+ if(c.dead||c.many||c.mi)a.push('相続した家なら、相続の放棄は、原則、相続を知ってから3か月が期限です。考えている方がいれば、今日のうちに家庭裁判所か弁護士へ聞いてください。');
+ if(c.sasi)a.push('役所・裁判所・銀行から届いた通知は、期限が書いてあることがあります。今日のうちに開けて、書いてある連絡先へ電話してください。');
+ return ['全部を一度にやる必要はありません。'+(a.length?'':'まずは、この1つからで大丈夫です。'),a.map(function(x){return'<p>'+x.replace(/3か月/,'<strong>3か月</strong>')+'</p>'}).join('')];
+}
+function steps(){
+ var L=buildSteps(cur().c).filter(function(s){return !(who==='home'&&HOME[s.id]===0)}).map(say),c=cur().c;
+ if(who==='home'&&!norm(c).tasha&&!norm(c).b_tasha){var K=KAISHA[S.mode],i=0;while(i<L.length&&L[i].ph<K.ph)i++;L.splice(i,0,K)}
+ return L;
+}
+function nextStep(){var d=cur().done;return steps().filter(function(s){return !d[s.id]})[0]}
+function label(){
+ var c=cur().c,n=norm(c),a=[];KINDS[S.mode].forEach(function(k){if(k[0]===c.kind)a.push(k[1])});
+ if(S.mode==='sell')NOWS.forEach(function(k){if(k[0]===n.now)a.push(k[1])});
+ groups(c).forEach(function(g){g[1].forEach(function(x){if(c[x[0]])a.push(lb(x))})});return a.join('／');
+}
+function words(t){return WORDS.filter(function(w){return t.indexOf(w[0])>=0}).slice(0,who==='home'?6:4)}
+function wordHtml(t){var w=words(t);return w.length?'<dt>ことば</dt><dd>'+w.map(function(x){return'<b>'+x[0]+'</b>：'+x[1]}).join('<br>')+'</dd>':''}
+function ask(t){return'<button type="button" class="askb" data-ask="'+esc(t)+'">分からなければ、LINEで聞いてください</button>'}
+
+/* 入口 */
+function seg(id,list,val,on){
+ $(id).innerHTML='';list.forEach(function(x){
+  var b=document.createElement('button');b.type='button';b.className='seg';b.textContent=x[1];b.setAttribute('aria-pressed',String(x[0]===val));
+  b.onclick=function(){edit=null;on(x[0]);go()};$(id).appendChild(b);
+ });
+}
+var BOX={mode:'q2',view:'qv',kind:'qk',now:'nowbox',cond:'condbox'};
+function name(L,v){var a=L.filter(function(x){return x[0]===v})[0];return a?a[1]:''}
+function picked(c){var n=0;groups(c).forEach(function(g){g[1].forEach(function(x){if(c[x[0]])n++})});return n}
+function flow(){
+ var A=[['mode',S.mode?(S.mode==='sell'?'売る':'買う'):'']];
+ if(who)if(S.mode){A.push(['view',view?(view==='steps'?'順番を知りたい':'途中で困っている'):'']);
+  if(view==='steps'){var o=cur(),c=o.c;A.push(['kind',name(KINDS[S.mode],c.kind)]);
+   if(c.kind){if(S.mode==='sell')if(c.kind!=='tochi')A.push(['now',c.now==='live'?(who==='home'?'今も住んでいる':name(NOWS,'live')):name(NOWS,c.now)]);var n=picked(c);A.push(['cond',o.ready?'事情 '+n+'個':''])}}}
+ if(!A.some(function(x){return x[0]===edit}))edit=null;
+ at=edit;A.forEach(function(x){if(!at)if(!x[1])at=x[0]});
+ for(var k in BOX)$(BOX[k]).hidden=k!==at;
+ var i=0;while(i<A.length){if(A[i][0]===at)break;i++}
+ var L=edit?A.filter(function(x){return x[1]}):A.slice(0,i);
+ $('ans').hidden=!L.length;$('ans').innerHTML='<small>'+(edit?'直している答えを、もう一度押すと戻ります':'選んだ答え（押すと、変えられます）')+'</small>'+L.map(function(x){return'<button type="button" data-e="'+x[0]+'"'+(x[0]===edit?' class="now"':'')+'>'+x[1]+'</button>'}).join('');
+}
+/* 次の質問へ：見出しに合わせ、上に隠れていたら戻す */
+function go(){var b=at?$(BOX[at]).querySelector('h3'):null;if(b){b.tabIndex=-1;b.focus({preventScroll:true})}if($('ans').getBoundingClientRect().top<0)$('ans').scrollIntoView({block:'start'})}
+$('ans').addEventListener('click',function(e){var k=e.target.dataset.e;if(k){edit=edit===k?null:k;draw();go()}});
+function drawTop(){
+ seg('mode',[['sell',who==='home'?'売りたい':'売却のご相談'],['buy',who==='home'?'買いたい':'購入のご相談']],S.mode,function(v){S.mode=v;tr=null;opened={};phOpen={};draw()});
+ $('q3').hidden=!S.mode;if(!S.mode)return;
+ seg('view',[['steps','順番を知りたい'],['trouble','途中で困っている']],view,function(v){view=v;draw()});
+ $('qs').hidden=view!=='steps';$('trouble').hidden=view!=='trouble';
+}
+function drawCond(){
+ var o=cur(),c=o.c;
+ $('kindh').textContent=S.mode==='sell'?'何を売りますか':'何を買いますか';
+ seg('kind',KINDS[S.mode],c.kind,function(v){if(c.kind!==v)o.ready=false;c.kind=v;begin();draw()});
+ var showNow=S.mode==='sell'&&c.kind&&c.kind!=='tochi';$('nowbox').hidden=!showNow;
+ if(showNow)seg('now',NOWS.map(function(x){return who==='home'&&x[0]==='live'?['live','今も住んでいる']:x}),c.now,function(v){c.now=v;begin();draw()});
+ $('condbox').hidden=!c.kind;if(!c.kind)return;
+ var h=document.createElement('div');
+ groups(c).forEach(function(g,i){
+  var n=g[1].filter(function(x){return c[x[0]]}).length,k='g'+S.mode+i,d=document.createElement('details');d.className='grp';d.open=opened[k]!==undefined?opened[k]:n>0;
+  var s=document.createElement('summary');s.innerHTML='<b>'+g[0]+'</b><span'+(n?' class="on">'+n+'個 選択中':'>'+g[1].length+'個')+'</span><i>'+lb(g[1].filter(function(x){return x[0]==='sasi'})[0]||g[1][0])+(g[1].length>1?' など':'')+'</i>';s.onclick=function(){opened[k]=!d.open};d.appendChild(s);
+  var w=document.createElement('div');w.className='chips';
+  g[1].forEach(function(x){var b=document.createElement('button');b.type='button';b.className='chip';b.setAttribute('aria-pressed',String(!!c[x[0]]));b.dataset.k=x[0];b.textContent=lb(x);
+   b.onclick=function(){c[x[0]]=!c[x[0]];opened[k]=true;begin();draw();var f=$('chips').querySelector('[data-k="'+x[0]+'"]');if(f)f.focus({preventScroll:true})};w.appendChild(b)});
+  d.appendChild(w);h.appendChild(d);
+ });
+ $('chips').innerHTML='';$('chips').appendChild(h);
+}
+/* 順番 */
+function drawSteps(){
+ var o=cur(),d=o.done,st=steps(),nx=nextStep(),names=phs(),hv=who==='home',h='',no=0;
+ names.forEach(function(name,ph){
+  var L=st.filter(function(s){return s.ph===ph});if(!L.length)return;
+  var ok=L.filter(function(s){return d[s.id]}).length,key=S.mode+ph,op=phOpen[key]!==undefined?phOpen[key]:!!(nx&&nx.ph===ph);
+  h+='<details class="phase" data-ph="'+key+'"'+(op?' open':'')+'><summary><b>'+name+'</b><span>'+ok+'／'+L.length+' 済み</span></summary>';
+  L.forEach(function(s){
+   no++;var tk=who==='pro'?(TALK[s.id]||{}):{},txt=s.t+s.w+s.s+s.x,oo=opened[s.id]!==undefined?opened[s.id]:!!(!hv&&nx&&s.id===nx.id);
+   h+='<div class="step'+(d[s.id]?' ok':'')+'"><div><details data-o="'+s.id+'"'+(oo?' open':'')+'><summary><h4><span class="no">'+no+'</span>'+s.t+(s.r?'<span class="tag">'+s.r+'</span>':'')+(!s.b&&!s.r?'<span class="tag c">'+(who==='home'?'あなたの事情で出た段':'この案件で足した段')+'</span>':'')+(s.g?'<span class="tag g">'+(hv?'ここが済むまで、'+(S.mode==='sell'?'売り出し':'申込み')+'は待ちましょう':'片付くまで'+(S.mode==='sell'?'売り出さない':'申し込まない'))+'</span>':'')+(s.p?'<span class="tag">ほかの段と同時に進めてよい</span>':'')+'</h4>'+(hv?'':'<p class="stop">飛ばすと：'+s.s+'</p>')+'</summary><dl><dt>なぜ先か</dt><dd>'+s.w+'</dd><dt>誰に聞くか</dt><dd>'+s.x+'</dd>'+(hv?'<dt>飛ばすと</dt><dd>'+s.s+'</dd>':'')+(tk.k?'<dt>そのまま言える一言</dt><dd class="say">「'+tk.k+'」</dd>':'')+(tk.m?'<dt>持っていく物・見る物</dt><dd>'+tk.m+'</dd>':'')+(tk.z?'<dt>ここまでできたら済み</dt><dd>'+tk.z+'</dd>':'')+wordHtml(txt)+'</dl>'+ask('「'+s.t+'」の段')+'</details></div><label class="done"><input type="checkbox" data-d="'+s.id+'"'+(d[s.id]?' checked':'')+'>済んだ</label></div>';
+  });
+  h+=ok<L.length?'<button type="button" class="allok" data-all="'+ph+'">「'+name+'」は全部済んだ</button>':'';
+  h+='</details>';
+ });
+ $('steps').innerHTML=h;
+ $('steps').querySelectorAll('.step details').forEach(function(e){e.addEventListener('toggle',function(){opened[e.dataset.o]=e.open})});
+ $('steps').querySelectorAll('.phase').forEach(function(e){e.querySelector('summary').addEventListener('click',function(){phOpen[e.dataset.ph]=!e.open})});
+ var i=nx?st.map(function(s){return s.id}).indexOf(nx.id):0,par=nx?st.filter(function(s){return s.p&&!d[s.id]&&s.id!==nx.id&&s.ph<=nx.ph+(hv?0:1)}).slice(0,3):[];
+ var cm=hv&&nx?calm(nx):['',''];$('due').hidden=!cm[1];$('due').innerHTML=cm[1]?'<b>先に、期限を見てください</b>'+cm[1]:'';
+ var dn=st.filter(function(s){return d[s.id]}).length,wd=nx?wordHtml(nx.t+nx.w+nx.x):'';
+ $('next').innerHTML=(hv&&!dn?'':'<div class="pg"><i style="width:'+Math.round(dn/st.length*100)+'%"></i></div><small class="pgt">全部で'+st.length+'段。'+dn+'段 済み</small>')+(nx?(cm[0]?'<p class="calm">'+cm[0]+'</p>':'')+'<small>'+(hv?'まず、これから':'次にやること（'+(i+1)+'番目）')+'</small><strong>'+nx.t+'</strong><p><b>なぜ</b>'+nx.w+'</p><p><b>誰に</b>'+nx.x+'</p><p><b>飛ばすと</b>'+nx.s+'</p>'+(nx.g?'<p class="wait">'+(hv?'ここが済むまで、'+(S.mode==='sell'?'売り出し':'申込み')+'は待ちましょう':'片付くまで'+(S.mode==='sell'?'売り出さない':'申し込まない'))+'</p>':'')+(wd?'<details><summary>ことばの意味を見る</summary><dl>'+wd+'</dl></details>':'')+(par.length?'<div class="par"><b>'+(hv?'時間があれば、こちらも':'同時に始めてよいもの')+'</b>'+par.map(function(s){return'<span>・'+s.t+'</span>'}).join('')+'</div>':'')+'<div class="bar"><button type="button" class="btn lite" data-nx="'+nx.id+'">済んだ。次へ</button><button type="button" class="btn ghost" data-ask="「'+esc(nx.t)+'」の段">LINEで聞く</button></div>':'<strong>全部に印が付きました</strong><p>空いているお金の欄と、まだ受け取っていない書類が無いか、もう一度見てください。</p>');
+}
+function mark(k,v){var d=cur().done;d[k]=v;if(v){delete opened[k]}var nx=nextStep();if(nx){delete opened[nx.id];delete phOpen[S.mode+nx.ph]}drawSteps();save()}
+$('steps').addEventListener('change',function(e){var k=e.target.dataset.d;if(!k)return;mark(k,e.target.checked);var n=$('steps').querySelector('[data-d="'+k+'"]');if(n)n.focus({preventScroll:true})});
+$('steps').addEventListener('click',function(e){
+ var a=e.target.dataset.all;if(a===undefined)return;
+ steps().forEach(function(s){if(s.ph===Number(a))cur().done[s.id]=true});delete phOpen[S.mode+a];var nx=nextStep();if(nx)delete phOpen[S.mode+nx.ph];drawSteps();save();$('next').scrollIntoView({behavior:'smooth',block:'start'});
+});
+$('next').addEventListener('click',function(e){var k=e.target.dataset.nx;if(k){mark(k,true);$('next').scrollIntoView({behavior:'smooth',block:'start'})}});
+function drawMix(){var m=buildMix(cur().c);$('mix').hidden=!m.length;$('mix').innerHTML='<b>'+(who==='home'?'一緒に気をつけること':'重なると、気をつける所')+'</b><ul>'+m.map(function(x){return'<li>'+hm(x)+'</li>'}).join('')+'</ul>'}
+
+/* 途中で困っている */
+function drawTrouble(){
+ var h='';TROUBLES[S.mode].forEach(function(g){
+  h+='<h4 class="th">'+g[0]+'</h4>';
+  g[1].forEach(function(x){
+   var on=tr===x[0],hv=who==='home'?(HOME[x[0]]||{}):{},t=hv.l||x[1],v=x[2],stop=hv.stop||v.stop,n=hv.n||v.n,xx=hv.x||v.x,ng=hv.ng||v.ng,k=who==='pro'?(TALK[x[0]]||{}).k:null;
+   h+='<details class="tr" data-t="'+x[0]+'"'+(on?' open':'')+'><summary>'+t+'</summary><div class="tb"><p class="halt"><small>まず</small>'+stop+'</p><ol>'+n.map(function(y){return'<li>'+y+'</li>'}).join('')+'</ol><dl><dt>誰に聞くか</dt><dd>'+xx+'</dd>'+(k?'<dt>そのまま言える一言</dt><dd class="say">「'+k+'」</dd>':'')+'<dt>しないこと</dt><dd>'+ng+'</dd>'+wordHtml(stop+n.join('')+xx)+'</dl>'+ask('「'+t+'」で困っています')+'</div></details>';
+  });
+ });
+ $('trlist').innerHTML=h;
+ $('trlist').querySelectorAll('.tr').forEach(function(e){e.addEventListener('toggle',function(){if(e.open){tr=e.dataset.t;begin();track('order_trouble',{id:tr})}else if(tr===e.dataset.t)tr=null})});
+}
+
+/* お金 */
+function inp(id,k,v,l){return'<td class="num"><input inputmode="decimal" type="text" data-m="'+id+'" data-c="'+k+'" value="'+(v===null||v===undefined?'':v)+'" aria-label="'+l+'"> 万円</td>'}
+function row(n,w,cells){return'<tr><td>'+n+'<span class="who">'+w+'</span></td>'+cells+'</tr>'}
+function drawMoney(){
+ var o=cur(),v=o.vals,c=o.c,h;
+ if(S.mode==='buy'){
+  $('mh').textContent='総額と、買ったあと手元に残るお金';
+  $('ml').textContent='まず、下の欄だけ入れてください。見積がまだ無くても、「ほかの費用が、いくらまでなら大丈夫か」が出ます。';
+  $('spt').textContent='800万円以下（税抜）の特例で、仲介手数料の上限を税込33万円で見る（課税事業者の場合。先に説明を受けて、合意したときだけ）';$('bft').textContent='仲介手数料がかからない（売主から直接買う）';
+  h='<thead><tr><th>項目</th><th>金額</th></tr></thead><tbody>'+row('買う価格','税込の総額。まだ決まっていなければ、見ている家の値段',inp('price',0,v.price,'買う価格'));
+  if(!norm(c).b_genkin)h+=row('借りる額','金融機関。諸費用まで借りるときは、その分も',inp('loan',0,v.loan,'借りる額'));
+  if(needBase(c))h+=row('税抜きの価格','売主が業者・会社なら必ず確かめる。建物の消費税を引いた額を、売主側の仲介に聞く。税がかからないときは、上と同じ額。印紙は、契約書に消費税の額を分けて書いたときの計算',inp('base',0,v.base,'税抜きの価格'));
+  h+=row('今ある貯金','この買い物に使えるもの全部',inp('cash',0,v.cash,'今ある貯金'))+row('手元に残すお金','病気・失業・急な出費のために、先に決める',inp('keep',0,v.keep,'手元に残すお金'));
+  var top4=h;h='';
+  buildItems(c).forEach(function(i){h+=row(i.n,i.w,inp(i.id,0,v.items[i.id],i.n))});
+  if(!needBase(c))h+=row('税抜きの価格','売主が業者・会社なら必ず確かめる。建物の消費税を引いた額を、売主側の仲介に聞く。税がかからないときは、上と同じ額。印紙は、契約書に消費税の額を分けて書いたときの計算',inp('base',0,v.base,'税抜きの価格'));
+  h+=row('仲介手数料（上限・税込）','自動','<td class="auto" id="f0"></td>')+row('売買契約書の印紙','自動。令和9年3月31日までに作る契約書の額','<td class="auto" id="s0"></td>');
+  h=top4+h.replace(/<tr>/g,'<tr class="more">')+'</tbody>';
+ }else{
+  $('mh').textContent='手元に残るお金は、全部そろってから';
+  $('ml').textContent='まず、売れる価格だけ入れてください。今の時点で言えるところまでを出します。';
+  $('spt').textContent='800万円以下（税抜）の特例を使う。上限は税込33万円（課税事業者の場合）。媒介契約の前に説明し、合意した場合だけです';$('bft').textContent='買取にも仲介手数料がかかる（買取業者へ直接売るときは外す）';
+  h='<thead><tr><th>項目</th><th>仲介で売る</th><th>業者が買取</th></tr></thead><tbody>'+row('売れる価格（税抜き）','仲介は査定書の額（その額で売れる約束ではありません）、買取は業者の書面の額。建物に消費税がかかるときは税抜で',inp('price',0,v.price[0],'仲介で売る価格')+inp('price',1,v.price[1],'買取の価格'));
+  buildItems(c).forEach(function(i){var x=v.items[i.id]||[null,null];h+=row(i.n,i.w,inp(i.id,0,x[0],i.n+' 仲介')+inp(i.id,1,x[1],i.n+' 買取')).replace('<tr>','<tr class="more">')});
+  h+=(row('仲介手数料（上限・税込）','自動','<td class="auto" id="f0"></td><td class="auto" id="f1"></td>')+row('契約書の印紙','自動。令和9年3月31日までに作る契約書の額'+(c.lease?'。借地権だけの契約書は、税務署に確かめる':''),'<td class="auto" id="s0"></td><td class="auto" id="s1"></td>')).replace(/<tr>/g,'<tr class="more">')+'</tbody>';
+ }
+ if(who==='home'&&S.mode==='sell'){$('mh').textContent='手元に残るお金';$('ml').textContent='まず、売れそうな価格だけ入れてください。今の時点で言えるところまでを出します。「仲介」は買う人を探して売る形、「買取」は業者が買う形です。';$('spt').textContent='800万円以下（税抜）の家や土地で、手数料の上限を税込33万円にする特例を使う（不動産会社から契約の前に説明を受けて、合意したときだけ）';$('bft').textContent='業者に買い取ってもらうときも、仲介手数料がかかる'}
+ $('money').innerHTML=h;$('feebtn').hidden=false;shut();$('sp').checked=o.sp;$('bfee').checked=o.bf;$('basis').value=o.ba;$('cname').value=o.cn;
+}
+/* 買う側：細かい費用は畳んでおく */
+function shut(){var on=!cur().fees;$('basisbox').hidden=on||S.mode==='buy';$('money').classList.toggle('shut',on);$('money').classList.toggle('two',S.mode!=='buy');$('cks').hidden=on;$('feebtn').textContent=on?'分かった費用を入れる（分からない費用は空けたまま、かからない費用は 0）':'細かい費用を畳む'}
+$('feebtn').onclick=function(){cur().fees=!cur().fees;shut();save()};
+function num(s){
+ s=String(s).replace(/[０-９．]/g,function(m){return String.fromCharCode(m.charCodeAt(0)-65248)}).replace(/[,，\s万円]/g,'');
+ if(s==='')return null;var n=Number(s);return isFinite(n)&&n>=0?n:NaN;
+}
+$('money').addEventListener('input',function(e){
+ var d=e.target.dataset,v=cur().vals;if(!d.m)return;
+ var n=num(e.target.value),bad=n!==n;e.target.setAttribute('aria-invalid',String(bad));e.target.style.borderColor=bad?'#9b2c2c':'';if(bad)n=null;
+ if(S.mode==='buy'){if(['price','base','loan','cash','keep'].indexOf(d.m)>=0)v[d.m]=(d.m==='price'||d.m==='base')&&n===0?null:n;else v.items[d.m]=n}
+ else if(d.m==='price')v.price[d.c]=n===0?null:n;
+ else{v.items[d.m]=v.items[d.m]||[null,null];v.items[d.m][d.c]=n}
+ drawRes();save();
+});
+$('sp').onchange=function(){cur().sp=this.checked;drawRes();save()};$('bfee').onchange=function(){cur().bf=this.checked;drawRes();save()};
+$('basis').oninput=function(){cur().ba=this.value;drawRes();save()};$('cname').oninput=function(){cur().cn=this.value;save()};
+function sellRes(){var o=cur();return calc(o.c,o.vals,o.sp,o.bf)}
+function buyRes(){var o=cur();return calcBuy(o.c,o.vals,o.sp,o.bf)}
+function resHtml(){var t=resHtml0();return who==='home'?t.replace(/手残り/g,'手元に残るお金'):t}
+function resHtml0(){
+ var o=cur(),h='',any=false;
+ if(S.mode==='buy'){
+  var r=buyRes();if(r.none)return'<p>買う価格が入ると、あと何を確かめれば総額が言えるかが出ます。</p>';
+  if(!r.base4)return'<p>あと'+(r.miss.length-r.unk.length)+'つ入れると、答えが出ます（'+r.miss.filter(function(m){return !r.unk.some(function(u){return u.n===m})}).join('、')+'）</p>';
+  if(r.unk.length)return(r.room<0?'<p class="bad"><b>今の数字では、ほかの費用を入れる前に、'+man(-r.room)+'足りません。</b>価格・借りる額・時期のどれを動かすかを、先に考えてください。</p>':'<p>まだ分からない費用が、合わせて <strong>'+man(r.room)+'</strong> までなら、残すお金を守れます。</p>')+unkHtml(r.unk)+'<p class="note">仲介手数料の上限と印紙は、もう引いてあります。費用がこの中に収まるかは、見積が出るまで分かりません。</p>';
+  h='<p>総額 <strong>'+man(r.total)+'</strong></p><p>自分で出すお金 <strong>'+man(r.need)+'</strong></p><p>買ったあと、手元に残るお金 <strong>'+man(r.left)+'</strong></p>';
+  if(r.over<0)h+='<p class="bad"><b>先に決めた「残すお金」に、'+man(-r.over)+'足りません。</b>価格・借りる額・時期のどれを動かすかを、申込みの前に決めてください。</p>';
+  return h+'<p class="note">ローンの利息は入っていません。借りられるか・控除が使えるかは、金融機関と税務署にご確認ください。</p>';
+ }
+ sellRes().forEach(function(x,k){
+  if(x.none)return;any=true;var L=['仲介で売る','業者が買取'][k];
+  var q=x.miss.length?sellRoom(o.c,o.vals,o.sp,o.bf,k):null;
+  if(x.miss.length)h+='<p><b>'+L+'</b>：手残りは、まだ言えません。確認中があと'+x.miss.length+'件です。</p>'+(q?(q.room<0?'<p class="bad"><b>ほかの費用を入れる前に、'+man(-q.room)+'足りません。</b>先に金融機関へ相談してください。</p>':'<p>'+(o.c.loan||o.c.sasi?'まだ分からない費用が、合わせて <strong>'+man(q.room)+'</strong> を超えると、持ち出しになります。':'分かっている分まで引くと <strong>'+man(q.room)+'</strong>。ここから、まだ分からない費用が引かれます。')+'</p>'):'<p>ローンの残りを入れると、続きが出ます。</p>');
+  else if(!o.ba.trim())h+='<p><b>'+L+'</b>：金額はそろいました。費用の下の「その価格は、何で知りましたか」に書くと、手残りが出ます。</p>';
+  else h+='<p><b>'+L+'</b>：税金を引く前の手残り <strong>'+man(x.net)+'</strong></p>'+(x.net<0?'<p class="bad"><b>売った代金だけでは足りません。</b>自己資金で埋める、住み替えの資金計画、銀行の同意を得て売る、貸す、今は売らない。できるかどうかは金融機関に確かめてください。</p>':'');
+ });
+ if(!any)return'<p>価格が入ると、あと何を確かめれば手残りが言えるかが出ます。</p>';
+ var U=[];[0,1].forEach(function(k){var q=sellRoom(o.c,o.vals,o.sp,o.bf,k);if(q)q.unk.forEach(function(u){if(!U.some(function(y){return y.id===u.id}))U.push(u)})});if(U.length)h+=unkHtml(U);
+ return h+'<p class="note">利益が出ると、翌年に税金がかかることがあります。税額と特例が使えるかは、税理士か税務署にご確認ください。不動産鑑定評価書ではありません。</p>';
+}
+/* まだ分からない費用と、聞く相手 */
+function unkHtml(u){return'<details class="unk"><summary>まだ分からない費用 '+u.length+'件と、聞く相手</summary><ul>'+u.map(function(i){return'<li>'+i.n+'<span class="who">'+i.w+'</span></li>'}).join('')+'</ul></details><button type="button" class="askb" id="mitsumori">費用の一覧を頼む文をコピー</button>'}
+function reqText(){
+ var o=cur(),u=[];if(S.mode==='buy')u=buyRes().unk||[];else [0,1].forEach(function(k){var q=sellRoom(o.c,o.vals,o.sp,o.bf,k);if(q)q.unk.forEach(function(x){if(!u.some(function(y){return y.id===x.id}))u.push(x)})});
+ return (S.mode==='buy'?'購入':'売却')+'にかかる費用の一覧をお願いします。\n今の段階の概算で構いません。概算のものは「概算」、決まっているものは「確定」と書いてください。\n\n'+u.map(function(i){return'・'+i.n}).join('\n')+'\n\nほかにかかるものがあれば、足してください。それぞれ、いつ・誰に払うかも教えてください。';
+}
+$('res').addEventListener('click',function(e){if(e.target.id==='mitsumori'){copy(reqText(),'コピーしました。頼んでいる不動産会社に送ってください');track('order_mitsumori',{who:who,mode:S.mode})}});
+function drawRes(){
+ (S.mode==='buy'?[buyRes()]:sellRes()).forEach(function(x,k){$('f'+k).textContent=x.none?'—':man(x.fee);$('s'+k).textContent=x.none?'—':man(x.stamp)});
+ $('res').innerHTML=resHtml();
+}
+
+/* LINE */
+function lineText(t){return(who==='home'?'売買のご相談です。':'案件のご相談です。')+(S.mode==='sell'?'【売る】':'【買う】')+label()+'\n'+t+'\n聞きたいこと：'}
+function openAsk(t){
+ $('one').value=lineText(t);$('line').href=LINE[who][0];$('line').textContent=LINE[who][1]+'のLINEを開く';
+ $('askbox').hidden=false;$('askbox').scrollIntoView({behavior:'smooth',block:'center'});track('order_ask',{who:who});
+}
+document.addEventListener('click',function(e){var t=e.target.dataset?e.target.dataset.ask:null;if(t)openAsk(t)});
+$('askany').onclick=function(){openAsk(!at&&view==='steps'&&cur().c.kind&&nextStep()?'次にやることは「'+nextStep().t+'」と出ました。':'まだ途中です。')};
+$('askclose').onclick=function(){$('askbox').hidden=true};
+function today(){var d=new Date();return d.getFullYear()+'年'+(d.getMonth()+1)+'月'+d.getDate()+'日'}
+function copy(t,m){
+ function ok(){toast(m)}
+ function old(){var a=document.createElement('textarea');a.value=t;a.readOnly=true;a.style.cssText='position:fixed;top:0;left:0;opacity:0;font-size:16px';document.body.appendChild(a);a.select();a.setSelectionRange(0,t.length);var y=false;try{y=document.execCommand('copy')}catch(e){}a.remove();if(y)ok();else toast('コピーできませんでした。文を長押ししてください')}
+ if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(t).then(ok,old);else old();
+}
+$('copy1').onclick=function(){copy($('one').value,'コピーしました。LINEに貼って送ってください')};
+$('line').onclick=function(){track('order_line_click',{who:who,mode:S.mode})};
+
+/* 紙 */
+$('copy').onclick=function(){
+ var o=cur(),ph=-1,n=0,t='【やる順番'+(o.cn.trim()?'：'+o.cn.trim():'')+'】'+today()+'\n条件：'+label()+'\n';
+ steps().forEach(function(s){n++;if(s.ph!==ph){ph=s.ph;t+='\n■'+phs()[ph]+'\n'}t+=(o.done[s.id]?'済 ':'')+n+'. '+s.t+'\n　→ '+s.x+'\n'});
+ var m=buildMix(o.c);if(m.length)t+='\n■気をつける所\n・'+m.map(hm).join('\n・')+'\n';
+ copy(t+'\n※一般的な目安です。ご事情によって変わります。','順番をコピーしました');track('order_copy');
+};
+$('print').onclick=function(){sheet();track('order_print');window.print()};
+function sheet(){
+ var o=cur(),m=buildMix(o.c),ph=-1,n=0,co='';
+ var h='<h2>やる順番'+(o.cn.trim()?'：'+esc(o.cn.trim()):'')+'</h2><div class="meta">'+today()+'　'+esc(co)+'<br>条件：'+label()+'</div><table><thead><tr><th>済</th><th>順</th><th>やること</th><th>飛ばすと</th><th>誰に</th></tr></thead><tbody>';
+ steps().forEach(function(s){n++;if(s.ph!==ph){ph=s.ph;h+='<tr><td colspan="5"><b>'+phs()[ph]+'</b></td></tr>'}h+='<tr><td>'+(o.done[s.id]?'☑':'□')+'</td><td>'+n+'</td><td>'+s.t+'</td><td>'+s.s+'</td><td>'+s.x+'</td></tr>'});
+ h+='</tbody></table>';if(m.length)h+='<h3>気をつける所</h3>'+m.map(function(x){return'・'+hm(x)}).join('<br>');
+ var has=S.mode==='buy'?o.vals.price!==null:(o.vals.price[0]!==null||o.vals.price[1]!==null);if(has)h+='<h3>お金</h3>'+resHtml();
+ $('sheet').innerHTML=h+'<div class="foot">2026年12月24日時点の一般的な順番です。使えるか・できるかは、役所・税務署・銀行・裁判所や、それぞれの専門家が決めます。<br>「'+TT()+'」TKグランクス株式会社／不動産レンタル上司</div>';
+}
+window.addEventListener('beforeprint',function(){if(S.mode&&cur().c.kind)sheet()});
+
+function TT(){return'家を売る・買う、まず何から？'}
+function draw(){
+ $('ttl').textContent=TT();$('footp').innerHTML=who==='home'?'大阪の不動産会社 TKグランクスの川原（宅建士）が読みます。<b>相談は無料です。こちらから急に電話はしません。</b>「何から始めればいいか分からない」の一言で大丈夫です。':'宅建士の川原が読みます。どの段で止まっているかだけでも大丈夫です。';$('askany').textContent=who==='home'?'LINEで聞いてみる':'LINEで聞く文を作る';$('askp').textContent=who==='home'?'文は用意してあります。コピーして、LINEに貼るだけです。お名前と番地は書かないでください。':'① 続きを書く　② コピー　③ LINEに貼って送る。お名前と番地は書かないでください。';
+ save();drawTop();flow();document.querySelector('.head p').hidden=!!S.mode;$('foot').hidden=!S.mode;$('out').hidden=$('jump').hidden=true;$('askbox').hidden=true;if(!who||!S.mode)return;
+ $('cnl').textContent=who==='home'?'この紙の名前（例：母の家）':'案件の呼び名（お名前や番地は入れない）';
+ $('trouble').hidden=view!=='trouble'||!!at;if(view==='trouble'){drawTrouble();return}
+ drawCond();flow();$('jump').hidden=at!=='cond';$('out').hidden=!!at;var pn=cur().c.kind?picked(cur().c):0;
+ $('jump').textContent=pn?pn+'個 選んだ。順番を見る':'選ばずに、順番を見る';if(at)return;drawSteps();drawMix();drawMoney();drawRes();
+}
+$('jump').onclick=function(){cur().ready=true;edit=null;draw();$('ans').scrollIntoView({block:'start'})};
+var arm=0;
+$('clear').onclick=function(){
+ var b=$('clear');if(!arm){b.textContent='印と金額も消えます。もう一度押すと消します';arm=setTimeout(function(){arm=0;b.textContent='最初からやり直す'},5000);return}
+ clearTimeout(arm);arm=0;b.textContent='最初からやり直す';S=fresh();opened={};phOpen={};view=edit=null;tr=null;draw();$('top').scrollIntoView();
+};
+try{var q=JSON.parse(localStorage.getItem('tk_order_v1'));if(q&&q.S&&q.S.sell&&q.S.buy){S=q.S;['sell','buy'].forEach(function(m){var b=S[m],v=b.vals;if(b.ready===undefined)if(Object.keys(b.done).length||Object.keys(v.items).length||(m==='buy'?v.price:v.price[0]||v.price[1]))b.ready=true});if(S.mode)if(cur().c.kind)view='steps'}}catch(e){}
+draw();
+})();
+</script>
+</body>
+</html>
